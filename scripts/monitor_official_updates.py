@@ -102,6 +102,7 @@ def main():
                 if key not in seen:
                     updates.append({"source":name,"source_url":url,"category":category,"title":"Official source page updated: "+name,"url":url,"detected_at":now,"type":"page-change"})
                     state.setdefault("seen",{})[key]={"url":url,"title":"Official source page updated: "+name,"first_detected":now}
+                    seen.add(key)
             parser=LinkParser(); parser.feed(body)
             candidates=[]
             for href, label in parser.links:
@@ -123,6 +124,7 @@ def main():
             for key,item in unique[:MAX_LINKS_PER_SOURCE]:
                 updates.append(item)
                 state.setdefault("seen",{})[key]={"url":item["url"],"title":item["title"],"first_detected":now}
+                seen.add(key)
             state.setdefault("page_hashes",{})[url]={"hash":digest,"checked_at":now,"status":"ok"}
             health.append({"name":name,"url":url,"status":"ok","new_links":min(len(unique),MAX_LINKS_PER_SOURCE)})
         except Exception as e:
