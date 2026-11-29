@@ -68,6 +68,11 @@ def main():
     except (FileNotFoundError, json.JSONDecodeError):
         state={"seen":{}, "page_hashes":{}}
     seen=set(state.get("seen",{}).keys())
+    # Migrate old per-source URL keys to global URL keys without republishing old cards.
+    for old_item in state.get("seen", {}).values():
+        old_url=str(old_item.get("url", "")).rstrip("/")
+        if old_url:
+            seen.add(hashlib.sha256(("url|"+old_url).encode()).hexdigest())
     state.setdefault("source_failures", {})
     state.setdefault("disabled_sources", {})
     disabled=set(state["disabled_sources"].keys())
