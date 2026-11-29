@@ -1,5 +1,11 @@
 name: Monitor official updates
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/monitor_official_updates.py'
+      - 'data/official_sources.json'
+      - '.github/workflows/monitor-official-updates.yml'
   schedule:
     - cron: "30 2 * * *"
   workflow_dispatch:
