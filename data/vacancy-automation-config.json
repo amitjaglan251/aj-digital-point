@@ -1,0 +1,22 @@
+{
+  "scope": [
+    "all_india_government",
+    "haryana_government",
+    "private",
+    "apprenticeship"
+  ],
+  "approval_required": true,
+  "schedule_ist": "08:30",
+  "publication": "pull_request_merge_only",
+  "source_policy": "Prefer official government recruitment pages and employer career pages. Search-result links are leads only; never invent vacancy details.",
+  "categories": [
+    "Central Government",
+    "Haryana Government",
+    "Other State Government",
+    "Banking",
+    "Railway",
+    "Defence",
+    "Private Jobs",
+    "Apprenticeship"
+  ]
+}
