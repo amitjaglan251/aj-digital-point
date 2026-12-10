@@ -38,4 +38,3 @@ jobs:
             **Before merging:** open every source link, confirm the original notice is genuine and current, and complete/verify vacancy count, qualification, age, fee, application dates, state and application link. Remove irrelevant or duplicate entries.
 
             Merging this pull request is the explicit approval step. Only merged entries are exposed on the public site. Do not merge unverified or incomplete entries.
-          labels: vacancy-review
