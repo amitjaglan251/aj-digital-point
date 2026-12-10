@@ -1,0 +1,41 @@
+name: Daily vacancy review queue
+on:
+  schedule:
+    # 08:30 India Standard Time (UTC+5:30)
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: daily-vacancy-review
+  cancel-in-progress: false
+jobs:
+  prepare-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build review-only candidates
+        run: python scripts/build_vacancy_review.py
+      - name: Open or update approval pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/daily-vacancy-review
+          delete-branch: true
+          add-paths: data/approved-vacancies.json
+          commit-message: "chore: queue detected vacancies for human approval"
+          title: "Review daily vacancy candidates before publishing"
+          body: |
+            ## Approval required — nothing is published automatically
+
+            This pull request contains newly detected recruitment links from the configured source monitor.
+
+            **Before merging:** open every source link, confirm the original notice is genuine and current, and complete/verify vacancy count, qualification, age, fee, application dates, state and application link. Remove irrelevant or duplicate entries.
+
+            Merging this pull request is the explicit approval step. Only merged entries are exposed on the public site. Do not merge unverified or incomplete entries.
+          labels: vacancy-review
