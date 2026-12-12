@@ -64,6 +64,14 @@ def main():
         except Exception as exc:
             errors.append({"category": key, "error": str(exc)[:180]})
         time.sleep(1)
+    # Never replace a working feed with an empty file when every source fails.
+    if not all_items:
+        details = "; ".join(f"{e['category']}: {e['error']}" for e in errors)
+        raise RuntimeError(
+            "All news feeds failed; keeping the previous published JSON unchanged. "
+            + (details or "No articles were returned.")
+        )
+
     # Stable deduplication by URL and title; keep newest first.
     unique, seen = [], set()
     for item in sorted(all_items, key=lambda x: x["published"], reverse=True):
