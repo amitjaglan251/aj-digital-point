@@ -31,7 +31,7 @@ RETRIES = 3
 
 
 def clean(value):
-    return re.sub(r"\\s+", " ", (value or "")).strip()
+    return re.sub(r"\s+", " ", (value or "")).strip()
 
 
 def fetch_xml(url):
@@ -50,7 +50,6 @@ def fetch_xml(url):
 
 
 def fetch_category(key, label, query):
-    # Restrict the search window so old headlines are not presented as today's news.
     search_query = f"{query} when:7d"
     url = BASE.format(urllib.parse.quote(search_query))
     root = fetch_xml(url)
@@ -72,7 +71,8 @@ def fetch_category(key, label, query):
             published_dt = published_dt.astimezone(timezone.utc)
         except (TypeError, ValueError, OverflowError):
             continue
-        if published_dt < cutoff or published_dt > datetime.now(timezone.utc) + timedelta(hours=12):
+        now = datetime.now(timezone.utc)
+        if published_dt < cutoff or published_dt > now + timedelta(hours=12):
             continue
 
         items.append({
@@ -101,7 +101,6 @@ def main():
             errors.append({"category": key, "error": str(exc)[:240]})
         time.sleep(1)
 
-    # Fail safely: never replace a working feed with an empty or stale response.
     if not all_items:
         details = "; ".join(f"{e['category']}: {e['error']}" for e in errors)
         raise RuntimeError(
@@ -130,7 +129,7 @@ def main():
     temp_path = output_path + ".tmp"
     with open(temp_path, "w", encoding="utf-8") as output:
         json.dump(payload, output, ensure_ascii=False, indent=2)
-        output.write("\\n")
+        output.write("\n")
     os.replace(temp_path, output_path)
     print(f"Published {len(payload['news'])} recent articles across {len({x['category'] for x in unique})} categories.")
     if errors:
