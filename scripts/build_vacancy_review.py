@@ -40,9 +40,9 @@ HARYANA_DISTRICTS = [
 def detect_district(value, state):
     if state != "Haryana": return None
     text = str(value or "")
-    aliases = {"Gurugram": r"gurugram|gurgaon", "Nuh": r"\\bnuh\\b|mewat"}
+    aliases = {"Gurugram": r"gurugram|gurgaon", "Nuh": r"\bnuh\b|mewat"}
     for district in HARYANA_DISTRICTS:
-        pattern = aliases.get(district, r"\\b" + re.escape(district) + r"\\b")
+        pattern = aliases.get(district, r"\b" + re.escape(district) + r"\b")
         if re.search(pattern, text, re.I): return district
     return None
 
