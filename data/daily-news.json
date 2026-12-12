@@ -1,0 +1,37 @@
+{
+  "updatedAt": "2026-12-12T02:35:29.709Z",
+  "timezone": "Asia/Kolkata",
+  "categories": [
+    {
+      "id": "haryana",
+      "name": "हरियाणा"
+    },
+    {
+      "id": "india",
+      "name": "देश"
+    },
+    {
+      "id": "schemes",
+      "name": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "education",
+      "name": "शिक्षा"
+    },
+    {
+      "id": "jobs",
+      "name": "सरकारी नौकरी"
+    },
+    {
+      "id": "farmers",
+      "name": "किसान"
+    },
+    {
+      "id": "sports",
+      "name": "खेल"
+    }
+  ],
+  "news": [],
+  "source": "Google News RSS; each item links to its publisher/story",
+  "warnings": []
+}
