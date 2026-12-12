@@ -12,24 +12,26 @@ concurrency:
 jobs:
   update-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.x"
       - name: Fetch and build Hindi news feed
-        run: python scripts/fetch_daily_news.py
+        run: python -u scripts/fetch_daily_news.py
       - name: Commit updated news feed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/daily-news.json
           if git diff --cached --quiet; then
-            echo "No news changes to publish."
+            echo "News feed is already current; no content changes to publish."
           else
             git commit -m "chore: refresh daily Hindi news feed"
-            git push
+            git push origin HEAD
           fi
