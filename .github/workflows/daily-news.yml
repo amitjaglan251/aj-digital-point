@@ -1,0 +1,35 @@
+name: AJ Digital Point Daily News
+on:
+  schedule:
+    - cron: "30 2 * * *" # 08:00 IST
+    - cron: "30 8 * * *" # 14:00 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-news-feed
+  cancel-in-progress: false
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Fetch and build Hindi news feed
+        run: python scripts/fetch_daily_news.py
+      - name: Commit updated news feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/daily-news.json
+          if git diff --cached --quiet; then
+            echo "No news changes to publish."
+          else
+            git commit -m "chore: refresh daily Hindi news feed"
+            git push
+          fi
