@@ -1,5 +1,10 @@
 name: AJ Digital Point Daily News
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/daily-news.yml"
+      - "scripts/fetch_daily_news.py"
   schedule:
     - cron: "30 2 * * *" # 08:00 IST
     - cron: "30 8 * * *" # 14:00 IST
