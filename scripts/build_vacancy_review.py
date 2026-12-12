@@ -32,6 +32,20 @@ def detect_state(value):
         if re.search(pattern,value,re.I): return state
     return "All India / As stated in notice"
 
+HARYANA_DISTRICTS = [
+    "Ambala","Bhiwani","Charkhi Dadri","Faridabad","Fatehabad","Gurugram",
+    "Hisar","Jhajjar","Jind","Kaithal","Karnal","Kurukshetra","Mahendragarh",
+    "Nuh","Palwal","Panchkula","Panipat","Rewari","Rohtak","Sirsa","Sonipat","Yamunanagar"
+]
+def detect_district(value, state):
+    if state != "Haryana": return None
+    text = str(value or "")
+    aliases = {"Gurugram": r"gurugram|gurgaon", "Nuh": r"\\bnuh\\b|mewat"}
+    for district in HARYANA_DISTRICTS:
+        pattern = aliases.get(district, r"\\b" + re.escape(district) + r"\\b")
+        if re.search(pattern, text, re.I): return district
+    return None
+
 def main():
     if not os.path.exists(AUTO):
         print("auto-updates.json not found; nothing to propose"); return
@@ -59,7 +73,7 @@ def main():
         added.append({
           "id":ident,"title":title,
           "category":"Private Jobs" if private else ("State Government Recruitment" if state!="All India / As stated in notice" else category or "Government Recruitment"),
-          "state":state,"source":source,"source_url":source_url,"official_url":url,
+          "state":state,"district":detect_district(hay, state),"source":source,"source_url":source_url,"official_url":url,
           "detected_at":str(x.get("detected_at","")),
           "vacancy_count":None,"qualification":None,"age_limit":None,"application_fee":None,
           "application_start_date":None,"last_date":None,"apply_online_url":None,"official_notification_pdf":None,
