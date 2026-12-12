@@ -1,7 +1,15 @@
 {
   "scope": [
     "all_india_government",
-    "haryana_government",
+    "all_states_union_territories",
+    "state_police",
+    "teacher_education",
+    "health_medical_nursing",
+    "electricity_power_utilities",
+    "district_departmental_posts",
+    "banking",
+    "railway",
+    "defence",
     "private",
     "apprenticeship"
   ],
@@ -17,6 +25,18 @@
     "Railway",
     "Defence",
     "Private Jobs",
-    "Apprenticeship"
-  ]
+    "Apprenticeship",
+    "Police & Uniformed Services",
+    "Teaching & Education",
+    "Health / Medical / Nursing",
+    "Electricity / Power Utilities",
+    "District & Departmental Recruitment",
+    "Forest / Panchayat / Court / Local Bodies",
+    "Central Employment Portals"
+  ],
+  "monitor_schedule_ist": [
+    "08:00",
+    "14:00"
+  ],
+  "source_count": 184
 }
