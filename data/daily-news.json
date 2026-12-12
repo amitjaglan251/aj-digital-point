@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:45:00Z",
+  "updatedAt": "2026-12-12T02:43:32.756581+00:00",
   "timezone": "Asia/Kolkata",
   "categories": [
     {
@@ -33,69 +33,636 @@
   ],
   "news": [
     {
-      "title": "हरियाणा विधानसभा ने महिला आरक्षण और परिसीमन से जुड़े प्रस्ताव को मंजूरी दी",
-      "url": "https://www.tribuneindia.com/haryana/amp",
-      "source": "The Tribune",
-      "published": "2026-12-12T02:45:00Z",
+      "id": "fWlZQNW5zN3lBOXJlajVQcmM3UThkVDNsakdSoc5",
+      "title": "तेलंगाना से लौटे सिरसा के 3 लोगों की मौत के बाद हरियाणा में निपाह का अलर्ट, पूरे राज्य में एडवाइजरी जारी - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaXhSeHlGRzE3RXFKVkUzX2ZqSzRjS3NlaW5qYWdUc2VmZnI2ZnlaWHkxeTVlZjFqOTJMaXVFd3lrMURCUFNYUTAwOHFlSk82SVFXazA4ODU5Z2NSbzBPaVVQbG5PLUN3VWliMkFSZzRzRVRoS2tPX1JFdWFQSGFybDRXSU5hSDVwVFJDSTVGUDl4WkhEcWlSYWFVVUhVOHYzZWFaYkkyYUVsOFBHVi1BR2dOMDRWWUVINjdyV1gwem56aTcxdTk2NF9aVlA1bnM3eUE5cmVqNVByYzdROGRUM2xqR1LSAeQBQVVfeXFMTWl4Unh5RkcxN0VxSlZFM19maks0Y0tzZWluamFnVHNlZmZyNmZ5Wlh5MXk1ZWYxajkyTGl1RXd5azFEQlBTWFEwMDhxZUpPNklRV2swODg1OWdjUm8wT2lVUGxuTy1Dd1VpYjJBUmc0c0VUaEtrT19SRXVhUEhhcmw0V0lOYUg1cFRSQ0k1RlA5eFpIRHFpUmFhVVVIVTh2M2VhWmJJMmFFbDhQR1YtQUdnTjA0VllFSDY3cldYMHpuemk3MXU5NjRfWlZQNW5zN3lBOXJlajVQcmM3UThkVDNsakdS?oc=5",
+      "source": "AajTak",
+      "published": "2026-12-12T01:50:33+00:00",
       "category": "haryana",
-      "categoryName": "हरियाणा",
-      "id": "seed-0"
+      "categoryName": "हरियाणा"
     },
     {
-      "title": "प्रधानमंत्री नरेंद्र मोदी कनाडा के टोरंटो पहुँचे",
-      "url": "https://newsonair.gov.in/category/national/?lang=en",
-      "source": "Akashvani News",
-      "published": "2026-12-12T02:45:00Z",
+      "id": "iXzFQUEw4bTVJOVUtazQtdjdpMEpGZmpRd3I2oc5",
+      "title": "राष्ट्रीय बुलेटिन - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TajlzVHFNMzMyUGV5MWJaUm42ZF9EMFc0Z3lMb1JhVFhPRmdjOGRiMFltdU5ac0ZHTUhkQWFyMGFySl9ScW1SMDJpQXRiXzFQUEw4bTVJOVUtazQtdjdpMEpGZmpRd3I2?oc=5",
+      "source": "News On AIR",
+      "published": "2026-12-12T01:37:49+00:00",
       "category": "india",
-      "categoryName": "देश",
-      "id": "seed-1"
+      "categoryName": "देश"
     },
     {
-      "title": "राष्ट्रीय सामाजिक सहायता कार्यक्रम को 2026–27 से 2030–31 तक जारी रखने की मंजूरी",
-      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2326529&lang=1&reg=3",
-      "source": "Press Information Bureau",
-      "published": "2026-10-14T00:00:00Z",
-      "category": "schemes",
-      "categoryName": "सरकारी योजनाएँ",
-      "id": "seed-2"
-    },
-    {
-      "title": "CTET दिसंबर 2026 परीक्षा 12 और 13 दिसंबर को; एडमिट कार्ड संबंधी अपडेट देखें",
-      "url": "https://www.business-standard.com/education",
-      "source": "Business Standard",
-      "published": "2026-12-10T11:10:00Z",
-      "category": "education",
-      "categoryName": "शिक्षा",
-      "id": "seed-3"
-    },
-    {
-      "title": "SBI में Rajbhasha Adhikari और अन्य पदों पर भर्ती अपडेट",
-      "url": "https://sarkarisathi.net/",
-      "source": "SarkariSathi — आधिकारिक नोटिफिकेशन अवश्य जाँचें",
-      "published": "2026-12-07T00:00:00Z",
-      "category": "jobs",
-      "categoryName": "सरकारी नौकरी",
-      "id": "seed-4"
-    },
-    {
-      "title": "सरकार ने 2027 सीजन के लिए खोपरा MSP में ₹417 प्रति क्विंटल तक बढ़ोतरी की",
-      "url": "https://economictimes.indiatimes.com/articlelist/1202099874.cms",
-      "source": "The Economic Times",
-      "published": "2026-12-09T11:08:00Z",
-      "category": "farmers",
-      "categoryName": "किसान",
-      "id": "seed-5"
-    },
-    {
-      "title": "भारत ने SABA चैम्पियनशिप में सातवाँ खिताब जीता",
-      "url": "https://newsonair.gov.in/category/sports/?filter_by=featured",
-      "source": "Akashvani News",
-      "published": "2026-12-11T08:15:00Z",
+      "id": "NQMlYzVTRqOXBET0F5UWwxYjhiZ3U3QTFqamcoc5",
+      "title": "खेलो इंडिया यूथ गेम्स का हैदराबाद में भव्य आगाज, पीएम मोदी ने युवा खिलाड़ियों से कहा - DD News",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcm5tbXVFSUhkMHFiWlFlWTRhYklzZzBjWk0tNS1oUjM1Q2gtVVFiWTJLMkttQTdNTnFLdkkwbWxXYUVDNjZtVmJZZnlIczJVT3ZXaC1VMVFmbWg3OFctNkM3SHVkZ0gzTDdhbjQ3Z0ZpVXI2SGpXa011dTFFRS1kOFN4VW5QTjlWVVExMHhGanprcjkzeGl3ckdBQ0prLUhKOVZQNVc0N1pVV09ORjdDeThnSm5fNmlLMzlMdE1nbnFCUVZzeVJNVGpwVURxZzNQMlYzVTRqOXBET0F5UWwxYjhiZ3U3QTFqamc?oc=5",
+      "source": "DD News",
+      "published": "2026-12-11T18:38:26+00:00",
       "category": "sports",
-      "categoryName": "खेल",
-      "id": "seed-6"
+      "categoryName": "खेल"
+    },
+    {
+      "id": "pRnFET084dVJLQU1LMEJsaFp1UEZ2V1RxOEJVoc5",
+      "title": "Bihar Ayush UG Counselling 2026: बिहार आयुष यूजी काउंसलिंग के स्ट्रे वैकेंसी राउंड-3 का शेड्यूल जारी - Careers360",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORkVoakh2a3FGSGFqMzhFTWVINXpFcU5CQlVHZkFjMl9VWDRiSmJkUkVSRWthaVQzd1IzSzJsSzBSLVcyS0xCd1Vqa09TblpUTjdIb3AtbmFUN1JlUDF2VVVFZm5MR19uVmZkcHZLbzFFSGNoRF9BMUktQnI3RTdBbDhwVVhpUG5ZWVlhNzJfdzRqZGY3ZGNhejA3dGlnSmhUaDlyU0hxV1lnelNDbnkxelNQRHNwMW05MnlETWZTZHFsLWtMZEptZE9ZOXk3bXRIZ1pUOXB4aTJhUdIB3wFBVV95cUxPY3cxSWltMTY2eGRLNHpjeHcwd3ZvekExQTFJR2pFakZkYmZWSkw4a2xQWUFrbkRHVFR2bmNkZVV6MlZ6QWgzWDNtT3hub1F5Zy1Eb0lQb04yeXFtUVV5ckZkbUpkbWJwQUZSVXVYMEVmTFdKbjJZRDFrRGhhUV9WOGdwYk9QUDNIOGNrdzhQeDljLXVPdHd4N0V3QnJmekpldEVELVYwUWswTy1tcDJrMlA2TmZneVA4YXFNVDZ4dlAtTU1pRnFET084dVJLQU1LMEJsaFp1UEZ2V1RxOEJV?oc=5",
+      "source": "Careers360",
+      "published": "2026-12-11T17:13:37+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "WlHMk53RUt5dklidU5WTDBPOWZ6OVRKYUZ4dwoc5",
+      "title": "केंद्र सरकार का अधिकारी बता पूर्व विधायक से 1.30 करोड़ की ठगी, साहिबगंज का जालसाज रायपुर से गिरफ्तार - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzNCRkpEQm04MTdBWkV6SWk5NlNZNi0zZmtDMmJISEZQa2Q2dUpVb2tLZl9kdUFMN2E5T0doaS04cGRnZS1SZDBjckRIaXRFWW12Vm1pdmtERkJPb3pHQTl2VW94N3pIWUxkaUJpZ2o5NmJhdHFtdHNUOExUV0YybS1KeU9uQUlERHd6MFJRQzVmUVBsSjc0ZEI0QWlHMk53RUt5dklidU5WTDBPOWZ6OVRKYUZ4dw?oc=5",
+      "source": "Jagran",
+      "published": "2026-12-11T14:33:00+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "Y4SkNGVU1uMlE1RUVYOVpCVnZMVWJPdWtlY1Eoc5",
+      "title": "भारत में बाल अधिकार, अंतर-पीढ़ीगत समानता और जलवायु न्याय’ विषय पर राष्ट्रीय : राष्ट्रीय मानव अधिकार आयोग - नवसंचार समाचार .कॉम",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNelZ2WHNkMlpDcFRQckVCQ29kZmdZVDVFT3ZFZEl6YTRyU1c5eTVLOWZqUVpObTNpS0hRakl4VmZWSjhEV29WOE16UDRtOXUtMXdTcE9jUU92alczU1ZIRXlRdnhOLUVUenA1RS1wNW9ndThDUXk4YXk1Y0d5MThJZGtIS1Zhd1RwbkJhc04xN3FselVSel8yWW1wWFNGWUd5VGUtSlMweTgyN2VtUlhyalZHYnZKTnV2SzNzbE13cVI4cUJYcWtldklvZkVmQjZuWklPeFJtWU9fMzZMdGFZQlZtNmVic3FfRmJLZUV0SDdKVE0zQ0E2eFhGNTAzV1VQa3pfX2hXNXlCbXZPWXF6bXFzU3hJZGhmTXppOURwMS1ydC1HMkcwN2F4M2xvNmY4SkNGVU1uMlE1RUVYOVpCVnZMVWJPdWtlY1E?oc=5",
+      "source": "नवसंचार समाचार .कॉम",
+      "published": "2026-12-11T14:14:16+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "k9WQ21lbGtmaDAxNDFOeEVQS1JRY1hSTjdiSQoc5",
+      "title": "हरियाणा में साढ़े 53 लाख खातों में आए ₹1866 करोड़: लाडो लक्ष्मी की 14वीं किस्त जारी, CM बोले-पंजाब की तरह च... - Dainik Bhaskar",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWhseVlUclhtV0kwOWtEd3Q3Z3E2T2R4emR5Nm1xcHllX3ZQZEhrUWZTV1l1RXNkLU51YWVLQ3AtNTFTTFZHZTBkc1JENy1pUUhXa3ByZVdPY2VPRVNTTXRvOV9melpkbmNJaDVVYzNxYjhrbnNsX2FLZDRmSHFVSjkyMVRjZWF0NnRfLXJtMFBENnlzNVJTN3NOcEsycE92N0Q4RENBUG1iVUdNYmpEV2hqNllwOEdCNldJemVR0gHDAUFVX3lxTFBKZTY2LTJkQlBjSzdEZHUwMlZiWExMTlVwYkFLdmprVlFoYnZVM2NGUk9zTWtxYUlRTWNwX2pyMkhYcDZiQTF3SE5Fbm8td3hldEZ0U0pBU09aLVZIcldiNWc1SzlMbWxmaDVJMWxQOXhsQm56QnRyNDR6Q2w5ZGhJeGg2aU5nNjViZ0p3dDJlQ0dYX3N0R29QX0o3Z0psWE5UVFNza2s5ak9WQ21lbGtmaDAxNDFOeEVQS1JRY1hSTjdiSQ?oc=5",
+      "source": "Dainik Bhaskar",
+      "published": "2026-12-11T13:09:50+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "IOUFsOHppTTdJbmpTX19NWWF0QXBRdlFIMXE4oc5",
+      "title": "सरकारी योजनाओं का बड़ा अपडेट: आयुष्मान भारत और राज्य योजनाएं | Jeevan Utsah News - jeevanutsahnews.in",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRlFaZmFsVjZlOWFSNlNGUkhQTXhYT19lUkVsSFJVekdYQ1cwT0FkSng0anBHNVlJaXk4YWtUNzRTeXJ0Ym5RLXZpa0huT1hXY0xrWGRseTNfbjdtY0w2bkdVdmRVRVM2cjFZZlVvdXhYT3FmMjJfS1puX1djbER3ZTVrWmNZNm0xUUVnNmJRdXptUmI3cE5ramR3UjBKZjFIOUFsOHppTTdJbmpTX19NWWF0QXBRdlFIMXE4?oc=5",
+      "source": "jeevanutsahnews.in",
+      "published": "2026-12-11T11:37:40+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "mt5T2F5MnRXZWQwdVdrTTc2UUV1ZzlBbGpRUQoc5",
+      "title": "हरियाणा के राज्यपाल प्रो. असीम कुमार घोष हरियाणा लोक भवन, चंडीगढ़ में भारत रत्न डॉ. प्रणब मुखर्जी की जयंती पर उन्हें पुष्पांजलि अर्पित करते हुए। - :: India News Calling ::",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QYnVZWGJCby1sM2c1QzE0Z0tFZG5za3c0MzRjcXJQS1R0c194WDN6TnJieHJvcXZUbHNHaWRteFRtSlBtNllNdmJkVmt5T2F5MnRXZWQwdVdrTTc2UUV1ZzlBbGpRUQ?oc=5",
+      "source": ":: India News Calling ::",
+      "published": "2026-12-11T10:22:10+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "hpbVpNYzNvRnZiSHJtOVRjaGo4aE45WFZMc0Eoc5",
+      "title": "GITAM ने पद्मश्री से सम्मानित प्रो. अमिताभ मट्टू को हैदराबाद कैंपस का प्रो-वाइस चांसलर नियुक्त किया - Entrepreneur India",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOTBpdHdPb1hRV21zNkdOYlVHTUVDVFM3OHM2WWpKcW1uUE1vSWpkQzJPam9wOW5JWnhUSVR5QXFSMy11blNXd2c0V293N2p1RnFYQ3R6TkVkYmtXdWpqSDVPZjVFbm9zcmRna19wSEFQRWFGV1VyN2txRDJZc3dKQ2dZZHc3NnBTdVhjVnJFZ1A0ekVBcGJWTFV1N0YwVHZlbkFZUXFtV0UxcV9RaGQ0QVp6ZmxBcUhpbVpNYzNvRnZiSHJtOVRjaGo4aE45WFZMc0E?oc=5",
+      "source": "Entrepreneur India",
+      "published": "2026-12-11T07:31:42+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "VkVnVUTjRKSkpoU0xIV2R0MWV6ejdfeEJoUnEoc5",
+      "title": "सरकारी योजनाओं का बड़ा अपडेट: आयुष्मान भारत और राज्य योजनाएं | Jeevan Utsah News - jeevanutsahnews.in",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQkkzV09PeEk5OGJrZm5RTWtEdkQ4RWRRdmNnVnM5YzNtdjF1aWNNZ2VRSzFuM0YyT05JSC1Kc0FxZUNjSldZelVVNnNUdWU0S0VVNHJYZkx5MWZ5cEhXS192UnJvZHZqeEFrZ3VNbFdVemh1QWVkVnVUTjRKSkpoU0xIV2R0MWV6ejdfeEJoUnE?oc=5",
+      "source": "jeevanutsahnews.in",
+      "published": "2026-12-11T06:33:45+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "0x4TzJOTVhvTzJwa2xybHoyb2pTSk5JUGp2OAoc5",
+      "title": "झारखंड स्वास्थ्य विज्ञान विश्वविद्यालय को मिला नया रजिस्ट्रार और OSD! जानिए किनको मिली कमान? - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVjU3WGF3ZVhKQUZfSUlGVlU3Q2V5aW5VN1hMbkRTb2tDOUJreFJMYW9yZXVyb0NLS0pSUjVkaHo0UlZBMzNkZ0d5TmJYZEdoeUN3RXItM2hpQU9wWmR3UmRGYnl5NENabk5nelEtM05UZ3lnSGtBVXhZeEpXUndVVEsybjBWcV9JT2tVb21KQzVxeHhSd1pZdFY0TkM4ZTkzRC1vZG9VVmdrQkhTOHY2XzA0OWwza1ZXVWRlc3VybFpLakVBLWc1aUhYUXdxMHdjbHNOYVpDVEVHQ2k2Nnkxbnh30gHnAUFVX3lxTFBsN3ozNnBaSUhZQWlHQkx6OGtPaElvNXU2WlJSbDBnVUtGQkEyUUdWMkxSOHVTV1gzOHVfbmpPOWJ1S3NrdmY2bThNX1F5N0ZrWTQzbHl3alRpeWItdlc3ZG5sQWFMeEJnOWp2ZzhkVW1JNHBrUmpZU3I2eEdzS2dyNVFTSUg3TnFzcTZjSDZyWFZQaWJkNExDdTVyVHdRd2dDd1VfMHZhekcxM2NSSDhxMW5GSjliNF81YjdjOHk5ODZad3NRbmNmS0ZtR0x4TzJOTVhvTzJwa2xybHoyb2pTSk5JUGp2OA?oc=5",
+      "source": "ETV Bharat",
+      "published": "2026-12-11T03:58:14+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "FB6RF91c2o0cXByanNaaU9VLS1BaVQ1bzZ3dwoc5",
+      "title": "BSEH Exam 2027: हरियाणा बोर्ड 10वीं-12वीं की परीक्षाओं के लिए छात्रों की चेकलिस्ट जारी, त्रुटियां सुधारें - Careers360",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEJ0a3JXdFZFajVCV3NDNkVkRG82azFPUWZldVdNVlFjQU4yd1QtSEV2M1cwd3FCWEkteWJKSndyNGdCWGMzOWZBdTJCN0RCaHRHMkhvYm5PcTFhc0pOc29xb2xOckwzOFpSR2tieHluWkpKemd5NUZGN3pGRU8wTmV2UU43SWdfck1FUXB1OEdVYlgxX2NVc05PZ2ZOUV9CWC1COVV3Y3RKVk9ieXFiMzlSVElsLW0tVEdzV9IBwgFBVV95cUxNMFI5NXlEaG9lRlFOZk9NaUNoUF9EVWN4bkxIdTZJa1pvengtdy12MmJWUW5xSThHdzRSUW91aGg4WEdMR245bUt4Zmo3Nm90S25tRzk1ZXc1NlkyeE1veF9jd3N3WXVRNXZBYXpEMjIxWElPam1sRk1vMk9NV0VFSk12Skk0eHhYUlJMVmdFdXJGX01ZalZyelpmMHlsdVBOaDl3c2dDNFB6RF91c2o0cXByanNaaU9VLS1BaVQ1bzZ3dw?oc=5",
+      "source": "Careers360",
+      "published": "2026-12-10T17:13:57+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "UWE44Y3R6QmhZU1htNUprNWVka0xJUUh5WVVVoc5",
+      "title": "प्रधानमंत्री धन-धान्य कृषि योजना (पीएमडीडीकेवाई) - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JT3Z6U2NZV2R4dWtLd1pWbjBFRm9zZHA1X053M0F0SzRweFJ4QXg1TnJrUDhuM3ZxYWoySU9CS1E0cW9RLUxRbUVtMmZ3ZDNKakM4M01oUllrMmZUWE44Y3R6QmhZU1htNUprNWVka0xJUUh5WVVV?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-12-10T16:52:01+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "FPWEtOd2ljQ3pDcnRpdHA2b0tpVy0tOUtHVmsoc5",
+      "title": "BHU: बीएचयू का 106वां दीक्षांत समारोह 12 दिसंबर को, शिक्षा मंत्री प्रल्हाद जोशी होंगे मुख्य अतिथि - Careers360",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbHJLZHN0TkFrREpDUms2bGJoUVdkUHg1eUVjWjRIeDNJYWN4MW9mR1ZUTDNVMTlpNkVZZlFCaTNpanM3Vm53aVA2bDd6dTRFT3pCZlZfVjEtbmtKN3RGa3JhWFQ0c24xSm55VXlVRnN4Q051cmgxdl9wRHQwd2tEdURwaHlwRzlQQTU3M1c4MXFsbmx4WDRVTHRRaURKWndaWndnTUZXYUV1V1Rvcm1iNTZ0ZGRpeFJnRWI3ajN3eEQ0ZHVSSWVqLUNFSEd5aDRKbmYwaFhDdVh0SHl6WmgxSmVJWmo4aFFwLVHSAe8BQVVfeXFMUFk5SzR2NjRqWG50SDVJVmdNVFRUVmVSbEo1VXc4SGJvYWZYVmJjWTkxSWNZWURieXBFTnNoenlMUmlURGNPWXBOUi1MY2VmUk9kbTVCalk3VV9zSHRyRUN5VF9nQ1IxMEctZ21oV3BIam54YjBUQ2R3U09COWpZbmlzWkNEV1RnbGhlb1F3YU5pRTZwN1lpLVRkZTVobEs0aDh3Rkh6QXV3MUFCMkZwLVF5ZVhaN29lZzlVQkREZTgzSEc0SllEbnhPdlQ1amU0c3hObGFPWEtOd2ljQ3pDcnRpdHA2b0tpVy0tOUtHVms?oc=5",
+      "source": "Careers360",
+      "published": "2026-12-10T13:32:02+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "XJwTElqWlhSQnJ5U2VuWmJXdUk2bFFNTHJUQQoc5",
+      "title": "भारतीय कार्बन बाज़ार को छोटे किसानों को उद्योगों के लिए उत्सर्जन पर लीपापोती का तंत्र नहीं बनने देना चाहिए - Ideas for India",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYThyQmhwdGJJOVdVcTVqOWNyTEpKMTV6WGpNZjhHMXNKNEZvN1NkajFSTDBnMW13cmJvVTVmYkRNUzV1VzdyaGJJNThTd0R5OF9jZXRMQzJSb0t6S0NQRnZBaHNJdmh6VFJxUG5HWG5UeW5DWlpzXzVEZlFRQjRscEhkWlJ3RTZLZXYtVXRhNEp1QVh1c2ZCXzQ4WXotT01CZjYxM0lUbWRqVWR6WTVMbm9xSXJwTElqWlhSQnJ5U2VuWmJXdUk2bFFNTHJUQQ?oc=5",
+      "source": "Ideas for India",
+      "published": "2026-12-10T13:11:04+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "1JNMWkxd2lMLU83Y0M2eS1qTjdteU9PbUxJeAoc5",
+      "title": "एचपीयू शिमला: 23 दिसंबर से शुरू होंगी बीएड की परीक्षाएं, दो सत्रों में 5 जनवरी तक चलेंगी, डेटशीट जारी - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbWdYR1BLR2RwVGZodFIxalNYck9UWldUenoxczlIVUJtZ2RqYnVsV3JXTlk0bkNxTTZwUWFXYXFYc3h4dEpPTmwyc2tJNnRWZDYzc0l1YWZmNXBPNmlYX2gtTkdlYUgzUEVxNm42Nl9GUnVoaGJFQ096YVJJaVZKUzBfMmdfencyZURQSWVmUkpxLVFwQTMtUWRWT2UzMWI3dVpINGdILTZFTTYzeTZkdk5DVzVfYUl5eWVmT0tBZkI4b2ZSclZXTHczeG5ZTkZ0QjhxVFVoZm9ZY1dRN0NfcTdzbWpRaV9tTXRJTm54TldOZ9IB-AFBVV95cUxNbmZPVXFaV3puUm5pSTl0UmNmakczanpBUWtnclg3UzE4VTBTZUJpS2M3WnE5ZFNZbDdvNTlMUU1FR20taDJPY3R0ajZGRmU4S0Q0bDBQNzVXa0Y3NlUtU0liWUJNd3hDMWNkUDI4Nng3MG56QXVpS2xFWDRwd1NPWHJVMDhrb2Z5M0hMOF8yUnNQZ09pcy1FQUVQT2ppVDJsUnJvQ1hzaS1YZkh1OFBMaUhNXzh2czh2eTN6YnhlSkw5YjI2MTMzaVJPcFBOMGdHVy01SWhXUDNpaE9kM1JNMWkxd2lMLU83Y0M2eS1qTjdteU9PbUxJeA?oc=5",
+      "source": "Amar Ujala",
+      "published": "2026-12-10T12:39:14+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "tQnpsRVBBZDhuTGEyajhzQ2RjeFNyQ0k2VUJBoc5",
+      "title": "अब घर बैठे KCC लोन के लिए कर सकेंगे आवेदन, KRISHIKA ऐप से आसान हुई किसानों की राह - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XbVFMbG56aV9oRXZPSDQ4djdnQWxqWHZtQnpsRVBBZDhuTGEyajhzQ2RjeFNyQ0k2VUJB?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-12-10T12:12:48+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "56QUtJV18yRjVSN2V2Zkc1NTFXU1BvZmpsd0Eoc5",
+      "title": "खेलो इंडिया यूथ गेम्स 2026: भारत के युवा खेल प्रतिभाओं की चमक तेलंगाना में बिखरेगी - पूरा शेड्यूल जानें और लाइव देखें - Olympic Channel",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUndJZXpKbzE3ZEdqNnppdjRGS3VxVW5uTHgzUG9McEhwRERQcWNsS01WU25Rb0ZITUc5S3NHTGJvUno1REZWX3FpdTM0blFYbEtpSk1tcFFnQ3Z0TWl6ZDRpV0Qxam5ZSUk0amY2dG5XMHduNnZiWnhHLTVpMUNfQ0JpYTFQN056QUtJV18yRjVSN2V2Zkc1NTFXU1BvZmpsd0E?oc=5",
+      "source": "Olympic Channel",
+      "published": "2026-12-10T12:03:00+00:00",
+      "category": "sports",
+      "categoryName": "खेल"
+    },
+    {
+      "id": "TMxTENQeGp2NURTSzN6TUhsXzNEeEVhNzR4RQoc5",
+      "title": "भारत की अध्यक्षता में ब्रिक्स युवा और खेल मंत्रियों की दो दिवसीय बैठकें विशाखापत्तनम में होंगी - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU3ppTVc3YndRTnVXZ2J3emhNU0FTcFlkb1hlZUlNSS1JN29TSnFqT2RVSVhyTjVUSXBUd3FFTXdnT0Fkak4zZUdOdFNNZWRKYVZwTG4tQ0l1TTlBNGtCc3BnazUtU18zeGg0dGpDcnRuWnNINXhTV0Nkby1OVnZENlkxN3NNQWVQN01TRzNMX2NWRnl2ZEdLcmRHZ1dYLThHclJEMHVOdEJUUDFCdUxaLTMxTENQeGp2NURTSzN6TUhsXzNEeEVhNzR4RQ?oc=5",
+      "source": "DD News",
+      "published": "2026-12-10T10:38:38+00:00",
+      "category": "sports",
+      "categoryName": "खेल"
+    },
+    {
+      "id": "RpdmpPdDZMVDJrRXNaeF93UzRZLWxaMUZieFQoc5",
+      "title": "CWG 2026 में भारत के 39 मेडल जीतने पर खेल मंत्री ने जताई खुशी, कहा- ‘खेलों में बढ़ रही गहराई’ - DD News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV2xJYzJXQ0Rfdk9qZ3N4MUM3ajFDZUZBUDkwZ3ZaWU9xb2txRW1jbFlHejF1RWpCSmZ6bWJTSnFsX0tid0s0UVdURTVlcWxoQmVKTVE1bEx2SWZxMTAxU0tUeVhkS09tWUEweWQ1cDk5YUNUTUdMTWFLajVmWW1QaWo1ck1hX2ZqZVdVa3FSRUlzN294cjYtRC04YXp0UGhLaXhPaWxGVFJGa2MtVVo4cjc2bEVIa1JlU3lfSTRpdmpPdDZMVDJrRXNaeF93UzRZLWxaMUZieFQ?oc=5",
+      "source": "DD News",
+      "published": "2026-12-10T10:30:33+00:00",
+      "category": "sports",
+      "categoryName": "खेल"
+    },
+    {
+      "id": "1FZelN2bFBwSzI0bnF3WFlBUWtObnhXNXBKawoc5",
+      "title": "विश्व नारियल दिवस : खेती से उद्योग तक करोड़ों लोगों की आजीविका का आधार बना नारियल - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3p6a3BrdHBjb3RXRjFPWWluTFNzR1BWNFFFZUpDOVZzalhmX21KbXdLSGJPdl9SOThpLTJUY2ZMXzJzREUyRU1FTVRWVlJMSFNsSjk0R1g3Q2pDU3dobjJqZ1hvQm1ZaHRWNHRwZGlodkJibnNKZlNHNWFsUnQzeUlma2tEV1ltQ1Rad3pjeS1NRGJHSlliVUszOHFfdjFFd0JHVWo4aTN4ZzdHUG9rc1FZelN2bFBwSzI0bnF3WFlBUWtObnhXNXBKaw?oc=5",
+      "source": "DD News",
+      "published": "2026-12-10T10:24:36+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "Jzc3pCVWxYUTFsR3VzZEx4YUI4cG4zVUdzcHcoc5",
+      "title": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने नारी शक्ति वंदन अधिनियम के अंतर्गत महिलाओं के अधिकारों पर जोर दिया - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWlpdll1U0huUU1sTnZiZ2RvNEp5U2dOcmtXblh4bjNaQndDcFk5NDRNUXdIOTRTX3FraExnbkVrSWRuTERpUGVDOHJTcGExc2d6WUI3NFU1RHFidl91YzQ4TUZqZktYemRqbkREdzJzc3pCVWxYUTFsR3VzZEx4YUI4cG4zVUdzcHc?oc=5",
+      "source": "News On AIR",
+      "published": "2026-12-10T09:56:27+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "mZXQ0NoNzloMFgzNFk0OUd2QTk0QVFPTndyQQoc5",
+      "title": "दुनिया के सामने बड़ा संकट, ऐसे समय भारत की पांच प्राथमिकताएं क्या, एस जयशंकर ने बता दिया - Navbharat Times",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPckpSTFh4MTNoSUJpZ0NXLXQ5c0h2aDE5Q2w2M25UbWR1OFdMNUxqMzdLR1RyNE9oMWR5Zko0Qzh4d3RJTDBzTUI1Um5JWHJUWVFCNmRKUkhyem1nR21TbnB3amEwM1Rnbm1YWWpWX3lMVlZzMldiT21IVU5qX2tmWE1OTkJUUDhySWFZblJkbDhRZUhaVWtVX3NiYURjTTk2aUZudU1yNzB2LXlLWlJYM2lJUjlpZjNmaWdnUHMza1BSMTZ1WW5VNNIBzgFBVV95cUxON3ROTkNqSlRkY3lCS3ZMS1U3eU1ZSEpvSDBRYmpSQ1owUk5MNWRUS1U4eTYxbzJwOHZ0RzVsa2xRYXJJOXBWdnFEOWVFZkJ3LWs3Yy1HdjRqbDZPR1h4TWRjRldnQnhNX0U4MGVla0pINHB2TTE2RVBvNGlCTXNRSWV2cTRQZFVwNURDUEdKYi1tRlFLMUhtOFlyWENYLV9hV2pySHNkUG5OZnFmb0dVWndTdmZXQ0NoNzloMFgzNFk0OUd2QTk0QVFPTndyQQ?oc=5",
+      "source": "Navbharat Times",
+      "published": "2026-12-10T09:25:14+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "9lbEEtTmtpMmRtTkVlcDhtYlVETU4zNkFfTngoc5",
+      "title": "NHRC ने हरियाणा के फरीदाबाद जिले में सीवर टैंक की सफाई के दौरान जहरीली गैसों से दो भाइयों की मौत की घटना प ... - insamachar",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbjkzcHZBV0JnSmJEdmt3QlVuXzZRNGJwTTlnRGdmSXAxVlMyazA4WS1nREFxTDRfbDR5ZWlwWU9vZTc3dldRQ1E4SDlPU3dVYjlUQWlxQ2ZjRjVCdERod2NFZDNqUlVPM2NwR3BuSXNrUVZMVnhDWnctVFlMcnFNandVbENPbVJPR19KSG1wcllaaFk1dXJhMGZGUmcweUFHcDVmMWl4eTNOWC1FN3BHY1daTkVIa0FHNFpob1FXWVQ2Q0hlZXAtcVlpTGN0VDlMZFM3RENjOF9WZ3Y4X3diMVViaVZIYU4zd0hncTB0eVNvZWxBLU5raTJkbU5FZXA4bWJVRE1OMzZBX0540gGMAkFVX3lxTE1uOTNwdkFXQmdKYkR2a3dCVW5fNlE0YnBNOWdEZ2ZJcDFWUzJrMDhZLWdEQXFMNF9sNHllaXBZT29lNzd2V1FDUThIOU9Td1ViOVRBaXFDZmNGNUJ0RGh3Y0VkM2pSVU8zY3BHcG5Jc2tRVkxWeENady1UWUxycU1qd1VsQ09tUk9HX0pIbXByWVpoWTV1cmEwZkZSZzB5QUdwNWYxaXh5M05YLUU3cEdjV1pORUhrQUc0WmhvUVdZVDZDSGVlcC1xWWlMY3RUOUxkUzdEQ2M4X1Zndjhfd2IxVWJpVkhhTjN3SGdxMHR5U29lbEEtTmtpMmRtTkVlcDhtYlVETU4zNkFfTng?oc=5",
+      "source": "insamachar",
+      "published": "2026-12-10T08:00:00+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "GwzQ3VmRXhnaFRfMnV2d3NrN0dST2UtZGRDRQoc5",
+      "title": "अकराबाद में किसानों ने समस्याओं पर सौंपा ज्ञापन: भारतीय किसान यूनियन टिकैत की पंचायत में कृषि और स्थानीय मु... - Dainik Bhaskar",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUo1NUx5QlJiczM5dHRiODAwTnlXaG9kUUkwQ0RMTzJNX3pJZnNRbVJnMlF3Uy1laW9jY3ZURUJXOGZXSGJCV3ppZDZhZXlMYnd2cEZIWnYzZk44UG95aXhFYl95bXh4TnVKN2I4aTZXelVQS3owYlNldEJkcVRUbUlkcVdCekkzOXZ6cm9uS3h1NDNPNjNWU2JPLVdzR25naGhSSWhseXlSSldEWG1pc2xITXRBT3lTVHJCQlhNSFBHdjNLZGJ3eVY2clRNNE4tWklTeHZ30gHbAUFVX3lxTE5rbUZ5ZkZQRzJIZGhxWkI2el9IaEpuNEM3RHJBdG5qMDZuMGpXZlVRcDU5ZDhVcFd1YkN6MDlYLUFNSU5LTTdaY1VaWFlYNXZvOEt1eEEzOTFNWk15cjVtOWVoX1dXT2gwOXJGX2oxS0QtcjlPVjdfVmRBSFp6WFZsQ09DbFZQbTd0MjhFb2dSWGtjcFhjU2EtY0dLOUR6TmtzM0s2RzdSVUoybF9kbkt4UGZONFBOTlNObzBYU05PSGwzQ3VmRXhnaFRfMnV2d3NrN0dST2UtZGRDRQ?oc=5",
+      "source": "Dainik Bhaskar",
+      "published": "2026-12-10T05:59:43+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "tTWDVpaE12VmROdWdHbUJFRnZSLURSYkh4eEEoc5",
+      "title": "MPSC उम्मीदवारों को मिलेगी फीस वापस, महाराष्ट्र में भर्ती प्रक्रिया को लेकर देवेन्द्र फडणवीस का बड़ा ऐलान - Navbharat Live",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQS1DeFA5cEdPb2RfRnYzUUtKNzBlMDJkMzBhU3d6ZEdEVFhKc0dTVU9iZlJwZ3JXdF85VHZ3bGNNakJzazNCbGw1ZmZ2dGcwOHhSbmR6bklFbUg5MjhoYUxja3BSeXExNGdJcTQ5ZVJ0TmhqTzQtY2lKU0Q3QzhtdGlvbXhjbHdDU2dHVkx5ZTRkQllTTTJya3lVUVFmMEJZMzEwVVdzeEpSZGtwV3F6WGNpWEUtMnRhTERta1BlQkFXdFdOd2dkbzU4eDnSAdoBQVVfeXFMTWdHbndBa08zSjBUckxyMHYtTjBfczE2WkNkUkxoUlgwdHNaWDRIcUlWUU5BVlkwTDJKTzRUQmdzNDBwWUoyQ0pTMjZVbkwtdE9iM2dPMjhJaVdVaXh6eFVSN25BNDdTLVhmVnNiM0p3YmlZeXNibl81NG1nUG9LRzRTdW9jYU1QQWtXejAwaWVjWHVHSFJULXFXTi0ycnVwU1lmenhfRjBNVE5SRndiMzFvNUxjY3JUUFFOQ0V0SktTWDVpaE12VmROdWdHbUJFRnZSLURSYkh4eEE?oc=5",
+      "source": "Navbharat Live",
+      "published": "2026-12-10T05:27:38+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "XdkVma0JGTEJfNmtSSERKazBmLWNqWXRIY0d3oc5",
+      "title": "GDS Result 2026 Date: खत्म होने वाल है इंतजार! जीडीएस 2nd मेरिट लिस्ट इसी वीक हो सकती है जारी; ये डॉक्युमेंट रखें तैयार - gds result 2026 date the wait is about to end the 2nd gds merit list could be released this week keep t - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVHZRRDR3M29LZW5iLTZibGNSenZJeTRfMkVVYkhndmcyZWI4U3ZNTUZ1Y1R4SFR0NTliV21BdGV3N3hvZmwyTVE3My1NX2lIa1JMUV8xNE1zTHdWa2MwOFA0QWhPUzlEWHJXNlduUk9tMDJ4Zjd2X3ZPa2NqdnhEUzBjS0F4QUpnbDh2NkxvdVNmU2VBc2I5dFdOWkhzYjQwS1ZnUFhlVHZGaFdwZXRUMnVHcmZPb0ZXRlJyeGoxZ0RyNVkxbUEzWWtFRTBxVXJXQ0ZfajI4b21XSDFMdlAxOUxuWnFZM2VUZzBXdkVma0JGTEJfNmtSSERKazBmLWNqWXRIY0d3?oc=5",
+      "source": "Jagran",
+      "published": "2026-12-10T05:22:00+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "ld1BNTjhIYnRsZUlzbm9LTWNVQ3BzakZGMVRjoc5",
+      "title": "हिंदी पत्रकारिता दिवस : शब्दों से स्वाधीनता तक, जनजागरण, विमर्श और राष्ट्र निर्माण की अमर गाथा - DD News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmhqMWp3SG1yVTRaUnpaUC14SHltSUFIeXNzSlluRVp0Sk5UVDM5dTBkcVg1V3lmYXU2ZEhvX2pLaW9vbTBZWVh0TjZyVk9tTG1ZUXItOTlhZHVrSzcxejBNd2R0UlN3VHhyOG95MlF5MW1HSThGMDFBa3dkNUFJRW5XZEFDSXJfQ3diMllEc3ptXzdCRjhIeEhQd2xDUzFrejFPWUdzVXppbkM0cmNMV21JX2x4Zjlld1BNTjhIYnRsZUlzbm9LTWNVQ3BzakZGMVRj?oc=5",
+      "source": "DD News",
+      "published": "2026-12-09T18:41:15+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "3ZpYXN2MHFKVDh5VDdBbHUtTzlXSnJfeVNKZwoc5",
+      "title": "‘खेलो इंडिया संवाद’ से देश की खेल संस्कृति को मिलेगा नया जोश : मनसुख मांडविया - DD News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUNKeWxMUlFmTTc2SkJwRm1CV0tETlhVdk1vYWFsMnlJRkI3UmI2U3FFVVBrQmZrYUxmWEJ4UUxtLVpLNHRxRXNWQ09EcVJwR25rMHRYcktjdUFnWkVNeGYwc1pMeXRtbUpRam11dldkcGZuMl91SlB5dHN5SzkxbTU5QnBCbzNHNURWd21xbk1MNXctcWx3VkdSc3ZpYXN2MHFKVDh5VDdBbHUtTzlXSnJfeVNKZw?oc=5",
+      "source": "DD News",
+      "published": "2026-12-09T18:17:11+00:00",
+      "category": "sports",
+      "categoryName": "खेल"
+    },
+    {
+      "id": "HFwNVplNTJZd2ttLURqVnF0by1ab2l0dGdNZQoc5",
+      "title": "भारत-रूस के बीच रणनीतिक साझेदारी पर मंथन, वैश्विक मुद्दों पर चर्चा - DD News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0FjczJWWXZld09kRFN6NDdaeS1FM1IwQTUzaEJCd1d4QUU1eldXVnkwSTEtNE5kT1dPNFdVX2NyTXQ3N1dlZ05RMnZzdmVDTmZ6UWRGVDdNMGFWeEg0QklueS1VQzAzQVNUUjg5WlZ0MThKcHc0Y3VYRWdtcHFwNVplNTJZd2ttLURqVnF0by1ab2l0dGdNZQ?oc=5",
+      "source": "DD News",
+      "published": "2026-12-09T18:13:44+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "09wQ056cXEzOEdyMTVvSEpsU3FFZ1NGX2FIUQoc5",
+      "title": "एशियन गेम्स: भारत ने मलेशिया को 5-1 से हराकर हॉकी गोल्ड जीता, पुरुष टीम ने हासिल किया ओलंपिक टिकट - DD News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWprN2dVd1o0WXJMMG9CSnEzR3RwcVVsU2hNSmJlUmgxR0ctMjNCc1AwMk05X044UTJMYUNsZDBBcDByNEpfNEVPbXppOUZaZFZrQVRmWUo4eVZvOGxKN0xzVkpIX2RNUXNyelFNdjZFMHBVQS1zQnQzeUUwUFhsWHh1VTdBaE9SdmZCYndVcnJYUE9qcDRjRlpuT09wQ056cXEzOEdyMTVvSEpsU3FFZ1NGX2FIUQ?oc=5",
+      "source": "DD News",
+      "published": "2026-12-09T18:09:00+00:00",
+      "category": "sports",
+      "categoryName": "खेल"
+    },
+    {
+      "id": "2aGM5MW1rd3pzTzd0MExlNWo1MWtscFpFaWVXoc5",
+      "title": "खोपरा के लिए न्यूनतम समर्थन मूल्य 2027 - www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIaE1WdkdjaFBGM0QzZkNFSG9teGtvcHpEcHVmbjBvdXJzQUwzeXRTRUpYUGhmTXJHdXowT2tKdko5elEtdU9FdFRrSUl2aGM5MW1rd3pzTzd0MExlNWo1MWtscFpFaWVX?oc=5",
+      "source": "www.pib.gov.in",
+      "published": "2026-12-09T13:00:00+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "VBV05zYzJhNXRjdVp6Y0R6RGhjdE9kSTVtckEoc5",
+      "title": "कैबिनेट ने भारत की विरासत के स्वरूप को बदलने के लिए राष्ट्रीय विरासत सार्वजनिक-निजी भागीदारी नीति को मंजूरी दी - PM India",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQTm9vQVFrcF9vX2VDeUMxMTdXZG9TS1hzS3B2R2JoQWVuVy1DaUNPTXdoM0pQN3pUT3B1U2dsdHRIR2FGRDRYZ0hmT0dFdFNyaUFrX3p2MXlrbTlZRkxKQVIzYWtGeWVybmJyLW5oTXdlcjR1RHVJcFV0VkNmeEVWZF9MMDBDbVFPQjd3NTRuLXpjQkN5RE1Sek5mWFFjQzJ4eEhlSF9uTWVGLU11X3NXeWRKRVpHRklJZW8xQ1NyaldGX0V3MTVPYkZmREowS29CaURyQjNYc0hpdnJSbHJrTG54SmFaX0dqRExXUDdkNVFtNC1hb0tnNldfT2RkV1QwS2FhT1FKengyT1pvWGZTRjdlSzhJT0dKSU0yMzRaLXpKOEk2WFBkV2ZYUVlfMjRxYjI2djhkRzVYRUtKeUJHOW5CMnNRNTFqWG02NmMxN1RKX3VBV05zYzJhNXRjdVp6Y0R6RGhjdE9kSTVtckE?oc=5",
+      "source": "PM India",
+      "published": "2026-12-09T11:24:06+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "h3ZXBWV1U5UjBUX2RUM3A0Q3NHOEZhNW1icFEoc5",
+      "title": "भोपाल में 10 दिसंबर से 77वां वाणिज्य सम्मेलन का आगाज, तीन दिन तक होगा आयोजन - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVVxRnktSWt2WVhkdWJQVWc4aDk2YkxSVVFOM0tMRjM0ZG85Y21ZYlhaUjN0ZUV2Y0JWZ0VNVE5ldWFBVkJfMEJLNEliTmtyb1BxRXNiMWNZT1V0ZVNRSENjemNvRHdsRkdEZDdxdTlnOFo1VVh5NHUxQ3hDZlUwdlpBbFc4NHJ3Zzc1QlJtTkNTZXJPTV9VQ0c1Zm94Q0otamZxd1NobTBFSkhPLThfcmZ6UG03c1dyN0xqdtIBwwFBVV95cUxQX2dVUVA3cDhPNGdrWDdickxFM1BaVWFnb3k2aXhBMXZiX2dzckhydjNuczNGdGJ3RW1OQ2FVOEFWSElEZjktOTdvWHZiVXdVLWdVSm1LUmtFVFcwOURwMVc2b1NwU0lHbnY1RnB4ZXBRdUxiRmxMQmYyYUJzUFRQX0xXRkJwdXVkMlZIUWcxTURlMjRNb2dNa0VSbnBxMmNtQjZ2aWt4Rnh3ZXBWV1U5UjBUX2RUM3A0Q3NHOEZhNW1icFE?oc=5",
+      "source": "Jagran Josh",
+      "published": "2026-12-09T10:55:08+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "VfeXlZeEQyQXB0c2ZscUhWTGZlV21ReFdXTncoc5",
+      "title": "महिलाओं के नाम पर जमीनें और खेती बढ़ी, सरकार के सर्वे में खुलासा - ABP News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3o4STVVLVFGYlQ0UTFjTFloTFpyR1lkalROel9PVUFTN09XYWdRc2lzUmlUYXhuNjlaQkw2S3RDcW9oWTZjalRwNnhubllDT1hiWjlNMkpmZk05ODdSZVJBcy1LLVBUNHl5ajVYVXJ3LTc4aUZzclhCZ1RaTnppQTRiYVF3dEdRQjZQcFlXTTZHTURuVDVqNzRkMFpHWmJvXzBpWnZWakVtUjB1dGRMS1pnMUx4LXRz0gG-AUFVX3lxTE94YVltZVZzdVFyVmZ5UVZrWEVUZmJBTG9HZmhWTldlU0NQb3ZJZmZEb0dTVzVNMXJGX0NBcVAyMm9UNzAwX2ZXWEZNWW1SSS1sSVZBNUdLYWFLczVheXl3c1VSWGVxdHNyTmxlTkdVRWc1UE1YTzgxeXQ0ZDFVS3ZLaFNqb19aX2xJRXRHNDk2UWFmMm13Y2NabkRHSUpmUFROWkVfeXlZeEQyQXB0c2ZscUhWTGZlV21ReFdXTnc?oc=5",
+      "source": "ABP News",
+      "published": "2026-12-09T09:06:36+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "mUlc1WlAzdWlQZ0ZlcFY3U25LdV9ISjNPWGJGoc5",
+      "title": "नवीनतम कृषि गणना के अनुसार भारत में फसल का रकबा, सिंचाई और महिलाओं के भूमि स्वामित्व में वृद्धि : सरकार - ThePrint Hindi",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWXprR19qMlFjbHpoSW1aM3NERE0zTVlNR0ljb01ScWNfaG9yaC03d0UzOTRleXdmM2Fnc2tmRkFFcnlGUERuUm1raEpTS3dRVW1nR1dOMDdhQzBjTGUyek00SU5PMjZDOTF1QmhpSzdQRTU1RWFncUV5Z3RKcU00RTlGODlIZFc2RktoZnlYYVlGbGdPNTZ5Sk93RzR1RUMzMHY5cDZ2ODNBdTVwYXhhUzZ5WDI4Nm9GOTItYUFULVpvakRERzB4TkVBRmtiajRydW56Rm1aRC1TTmJfcGFnc2ZmT0VCZ0g0YVh5VE16RdIB9AFBVV95cUxQUk9pUkE4WEdESHl2bENmdkV3M2ktWXpFZFZGbEdKZjBNVVJrZ0p6em1iQ01MZTVOcGx0ckdMU0NkMHdyMVNHZlFiMlNldjBOMFJBNWxBQmlxYkc2RnlWLURoSjMwbFR1TGJ2dkdRbzBfVXR4WjJ2NWdRZzlhaUhpYkpMRS1LM09neElBbkFqeG94U1kyN0JHZWl6VUlsRnk0OW9USFk2MzdUdENrbnBvYmVzOVdtYzM1bzFWY2JnS3lfWDJTdjhKcjlHZnlOUURtYmxNVUdBTllmUlc1WlAzdWlQZ0ZlcFY3U25LdV9ISjNPWGJG?oc=5",
+      "source": "ThePrint Hindi",
+      "published": "2026-12-09T08:05:07+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "MyeEdMV1J0R1pUdjhPaTk1NGhhLXdMelE3Vmkoc5",
+      "title": "Haryana Police Conviction Rate: 7 Big Facts Behind the 72% - News Watch India",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RYnU3cHVRak5yNV9BdmU4OVJhakFoQ3YyQk9GbWhYRk9Ta2xWOHRJdXpyWW9ISi1VYnRZeWl3Q1dOT3BGWE81TFRsMldocHVlQzM0am5GdFcxa04xelBuVzMyeEdMV1J0R1pUdjhPaTk1NGhhLXdMelE3Vmk?oc=5",
+      "source": "News Watch India",
+      "published": "2026-12-09T07:37:41+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "m5TcWJ3WU4zY25KTGdFeVRGemR1NHg0dWUxZwoc5",
+      "title": "राष्ट्रीय सहारा की कमान अब औपचारिक रूप से भारत एक्सप्रेस के हाथ, जागरण-अमर उजाला में छपी सार्वजनिक सूचना; उपेंद्र राय बोले- यह सहाराश्री को मेरी श्रद्धांजलि - Bhadas4Media",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ0VGMmNmVHJGNzBxTW9xVmJscEFEc3piLThYRmhveUdteE04Qk9WWTgxME4wTVhQSXFnM0xCUGtXZ3ZSeTdXWVZRVDlyczV5NDR4Tms4QnNkMmh3UEp0bVBZOWttdTRjbTc4cDJST3hEN0RPZDlQQUNKWkQyMDU2SEhtZTQwWmk0VkoyaGwxcm5TcWJ3WU4zY25KTGdFeVRGemR1NHg0dWUxZw?oc=5",
+      "source": "Bhadas4Media",
+      "published": "2026-12-09T06:22:54+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "aTWZyLVBBeTRaX3hvSVVjRTZoM2JZVXdNb2tnoc5",
+      "title": "आगामी सरकारी नौकरी 2027 (Upcoming Government Jobs 2027): एमटीएस, एसएससी, आरआरबी, बैंकिंग, लेटेस्ट अपडेट जानें - Careers360",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFFscEJjWHpjM3RhVE0tY2c3MHVycWlQQUo4SkE2cFVscVY4U0RVT0ptc3luY0NRS20wMkpyS3NxTndscTNuazBUMjExOVdBN1VHM0hWOTlDMHltam16bWgwRFFZSkxaTWZyLVBBeTRaX3hvSVVjRTZoM2JZVXdNb2tn?oc=5",
+      "source": "Careers360",
+      "published": "2026-12-09T06:08:00+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "BQOVA3QXQ5enZaaElhNkNLUHg2QVVMcldsalAoc5",
+      "title": "अमेरिका के साथ ट्रेड डील पर हस्ताक्षर न करें पीएम: किसान संगठनों की प्रदर्शन की चेतावनी - Satya Hindi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbjAxc1lfNWRUOUFCRjNpTkROR2NSSFpRbF9XcXR3V3VaUHAzX1NMaHdWODRxUzR2UXFJVnNvZEV0SXkyblRGdk45TXhoU1EzYzRwZjB2cTVKOUg4ZkNrWFc0YVY1ci12V1Ftb0JTMWQ1Q2dxdDdqWWhlS09tS2cwR3hMSWdaNGZVWk9jNVVVaDlMWWltbUcwUkhaX2EwUDlQN0F0OXp2WmhJYTZDS1B4NkFVTHJXbGpQ0gG4AUFVX3lxTFBuMDFzWV81ZFQ5QUJGM2lORE5HY1JIWlFsX1dxdHdXdVpQcDNfU0xod1Y4NHFTNHZRcUlWc29kRXRJeTJuVEZ2TjlNeGhTUTNjNHBmMHZxNUo5SDhmQ2tYVzRhVjVyLXZXUW1vQlMxZDVDZ3F0N2pZaGVLT21LZzBHeExJZ1o0ZlVaT2M1VVVoOUxZaW1tRzBSSFpfYTBQOVA3QXQ5enZaaElhNkNLUHg2QVVMcldsalA?oc=5",
+      "source": "Satya Hindi",
+      "published": "2026-12-09T05:15:08+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "5LT3MtLTNaX0ppQnNGYnc4dE1QUEVJUHJjV1Eoc5",
+      "title": "आगामी सरकारी नौकरी 2026 (Upcoming Government Jobs 2026): एमटीएस, एसएससी, आरआरबी, बैंकिंग, रेलवे नोटिफिकेशन - Careers360",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SN0FfcVBybFhnaEpYV0xyM2xJVE55OTg1T3l0VF81Qno3X1pHa3NIM0EyTUxJaEVZSHJOV0NyZHpjX0QxaVh4dU90TEhlYnFRM2VlQ0hKc1ZaeG5LT3MtLTNaX0ppQnNGYnc4dE1QUEVJUHJjV1E?oc=5",
+      "source": "Careers360",
+      "published": "2026-12-09T05:12:00+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "EIwQ2Jlb2thY0lSbXplSURHaXl5a3pVZ3BkUQoc5",
+      "title": "डीएम-एसपी ने पीसीएस परीक्षा केंद्र का निरीक्षण किया: सिकंदरपुर के भारतीय शिक्षा सदन इंटर कॉलेज में सुरक्षा - Dainik Bhaskar",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTjN4NGticV9hckxqb09JU19OaUNqOGtHM2FPQ2h4QmZWMVJOREtoaGI2OS12Wkd6RHBBcjFjeHpIcjZ5NC1MdHdFVjFVYTJDaWlzVVVVcHFIRHJQTVFhWWdSUUpVWnRzQ3lTRjNuRVJ4YU9Xc1k1aGZJeVBRSGlBU1BRQXRFR3pYbGxScnZvRTczV0NmczhmY0ZCNXBRRTlUNVU5eTJlZjNyY1prcDI4cFNmWi0tY0xrTDhwel9oWUZGUy1KSjJOTmR3WVdYcnp5Rzl2ZDk4Rkg0TVB3QnM2NdIB5gFBVV95cUxPMEdoZGw2eWkzRXNkLUJJQVJDSV85WUZfWms2dmc2QTgzTkxvM0h6d1NvTFRJaFpVRmxBV2U3Rm5fOWJ3a3hXeEVkZVZKckQ1aUNVZC1vYkJVSFZNYUtvUzhsUUlWbWRrMllfX2FaenRWVlY0TkFGNnNzSDJYTlBwSjFZUUhEaDhPeGNXZEYzZkhyTk9IYlNHekQ5aEhjcWNjR2d5R1UzZ1hpa0lFeDY4UjdxUVVERmg5aWhiU25uNHl1M0FJVlRwZnhhUEIwQ2Jlb2thY0lSbXplSURHaXl5a3pVZ3BkUQ?oc=5",
+      "source": "Dainik Bhaskar",
+      "published": "2026-12-09T04:55:20+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "qWDFzMmdVQmF1UkNiZ3hTazNaSExNSEdPYXN3oc5",
+      "title": "भारत भर में आयोजित विशेष ग्राम सभाओं में 2 अक्टूबर को परिवर्तनकारी शासन सुधारों पर चर्चा की जाएगी; साथ ही 'सबकी योजना, सबका विकास' नामक जन योजना अभियान 2026-27 का शुभारंभ किया जाएगा - pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4WGhyQm96LWFXOTUxcUpfS1J0MVJJa2tuSXlqLS1menlNU1ZOaTJ3MFoyRnIxRlBnblI5UVNlTkNocHVJRDN4QzBBLS1MZDhqWDFzMmdVQmF1UkNiZ3hTazNaSExNSEdPYXN3?oc=5",
+      "source": "pib.gov.in",
+      "published": "2026-12-09T00:36:43+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "nN2FpSUFrZHpHTWVFSFQtSDFQQmNPTWdjSFlWoc5",
+      "title": "यूपी के मुख्य सचिव एसपी. गोयल का आदेश, एक हफ्ते में फैमिली ID से जुड़ेंगी सभी सरकारी योजनाएं - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQm1qVmF3LVlnVkdUSlJSVm1TYW5kaXFwWjd5QmVMZ0d0WUMwNms3X3lDY0RlWDRHSzlyMU1IZmkybmFBcjNTeEtVdXROVDJBYy0zOFM0NzY2c0U2emQwLVl4cmhPaktSNnRhcWp3X292eXBSRTAyMjliR2RMSkZOeTU1OXliNjNEUFpFYnJoS1lMbXJRcHJhMlI0R0tHUjNkbE9zX3hHb3l4YnBSY3ZPQkNDSzdXc1RacXNBLV9wQ09pRUFfRWpMTi00TWw0NjVWYWQwYWZlMElKMXhxSzd0V1pGb9IB6AFBVV95cUxNQlVIS2stV2VTYUpleWNtUVY5dXpFaTU2RUVQbl9kTENWdGs4Rmc4ZFhKdkMwX0hJRUJOd25GZkdXVWhjcDFEeE9nTm80MjNqZTZyNm4zWTBtbW5pdE5PY0I3b2FMcktwWGRvb2wyV3czaEVPU1lVNElFT0Ywd2tIR2llTS11REFEdFk2Y2xmeFFoRGRMaWZGX3BfUHBxczh5VEZuMjNEWmxfX0ktQXQzNkxBWUF6UWVKemVuUXNjUHFYbjBlaThuazRhMUxnN2FpSUFrZHpHTWVFSFQtSDFQQmNPTWdjSFlW?oc=5",
+      "source": "ETV Bharat",
+      "published": "2026-12-08T14:40:35+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "ycnJqVU1XRjhVbi1UR1cwMmpLWHdPcUxSa2c0oc5",
+      "title": "एशियाई खेल 2026 - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fUk1TZDhwRlRUT09QWW5heHVPWG8yRHdsQUxOQWRBaDlMZ2ZPZC1SaTBBWVo0SXByNnZ0bWlJb3kxellIUmYzaTZLR2k4YkoycnJqVU1XRjhVbi1UR1cwMmpLWHdPcUxSa2c0?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-12-08T13:12:15+00:00",
+      "category": "sports",
+      "categoryName": "खेल"
+    },
+    {
+      "id": "VYWpWVS1ld0xwU2plVEFveTRUazZSWUtSSTI0oc5",
+      "title": "केंद्रीय खेल मंत्री डॉ. मनसुख मांडविया ने दो वर्षों के भीतर 1,000 मान्यता प्राप्त खेल अकादमियां स्थापित करने का लक्ष्य रखा - www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vV0RhUXRvR0g5UThHNDRJdzduVjZQUVJOY0dka185S0dWV0JCd2RGb0pYN1JEUkVtTERrVTNZbXVnS0ZXWUJ3UE5YSWJVYWpWVS1ld0xwU2plVEFveTRUazZSWUtSSTI0?oc=5",
+      "source": "www.pib.gov.in",
+      "published": "2026-12-08T11:31:00+00:00",
+      "category": "sports",
+      "categoryName": "खेल"
+    },
+    {
+      "id": "mZzUWEyT2EweEJKSWI3T1VNUjFRZkd1cFpDSQoc5",
+      "title": "इंडिया पोस्ट पेमेंट बैंक में बिना परीक्षा सरकारी नौकरी पाने का मौका, 45 साल तक के अभ्यर्थी पात्र - ippb vacancy 2026 an opportunity to secure a government job at india post payments bank without an examination apply s - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQkRyTXlQMzBZQl85NU9URkJMcXduVDQ4TVlXQ3RPdlR0ZFVkTE1uZ3A3eVpYZHFDZEJTYTZCa0pDUGtQdm5DbENFNlIxWVV2bVlyYXcwVy1la25XbW41d2lsNFBUVEtDbkJxd01acDBoc01qVVhjQWNNbmJzTVFPamt6LUxBZFZ2cVNEZFBiOHlKd1hjTG0zWHdYdnpnM0VWbnJlNzBxUnVUMXF0TmZjcTlMQjRUTXprUkxUd3locG5hX1FBVWJUd1dhcmN1X3FJTHNrMFFWcnZ1dmNTckU4bmZzUWEyT2EweEJKSWI3T1VNUjFRZkd1cFpDSQ?oc=5",
+      "source": "Jagran",
+      "published": "2026-12-08T10:47:00+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "FM1WE1HcWQ4MHdfaUI3akVEYXFqX29BenA0dwoc5",
+      "title": "प्रधानमंत्री मोदी ने किया नालंदा विश्वविद्यालय के नए परिसर का उद्घाटन, भारत दोबारा होगा ज्ञान का प्रमुख केंद्र - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQR2xSd3VlRGtFT29taVA2Zzc3Mm9BX0d0TUdFRFppM21vLUZWMnhZTDhHY0Q2NVJZUmp0Wl9XUjNWRnFwbzNjUXpiRkY5NE9vazZpWE5kUzB1SWI3MTlnRlhoY18yS0FfQnZzUDNpeFJSVUtLM21IbC1QYzEtTndEdHRsMnJQMWQ4anR6N201dUlHTy00QmduS200V0hXY0tsVlBFRW5aUHlNTWRyaVZfbzV1d1pkV2xGbnVHUlJZZVc3dXZtYk1uTmZIOHd2d0x0ZmtRbGQtX2RncDlvRzNfV0ZmTm45UG5XWnlqNk4tSVF2Y1B3RWlkTzNQaDZtV0FtalZNddIBigJBVV95cUxOOExoUnZqWXNsdmdsTUFrc2JtS045T3NUa3NpS3pDR0lQVDZsWmJ3WDh1ZUZyeHJUOGxFUkdmdFZBYmQ4eDhESmxaVkdKeWZ1eGJCTmRmbFo5d0tFMmU0allhUk9QWXlrcGRrMXFiZWhqWWhCdEZ2SDlaSHFTTUo3cWlLRGdZUUpIaUlLOEZLMk5KM1dNRWhOa19LUnNManBfVkFlQnpRYTM4Ql9xcWQ3alNCWWRCLUpncFlERXVDNUs1M200UENjRGQtcGJHNUhlMUF2dlZ3SkVVMWFxWDI4RW55YmlSOXRwcll0Rkk4TFM1WE1HcWQ4MHdfaUI3akVEYXFqX29BenA0dw?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-08T08:26:00+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "aZ3JrZ0dVNEFRWExMUlI4T2x0SlJfR0VqMWlnoc5",
+      "title": "Rural Startup Business Models: आयुष्मान भारत से आजीविका मिशन तक, सरकारी योजनाएं कैसे खोल रही हैं गांवों में स्टार्टअप के लिए रास्ते - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeDFVQ01Vd3h4ZFVSUHNJZHZ4cExlSWdMejJmOVA1TmtlX096OGtpYWVvMXJZek9yNWlVbzNGcnZTVWxMa0RnWHhnMDVjRV83aXhFeUxrVmNrX1I1SWRnaXNtNm5yeWU0TUs2b0Z1M25wSWV4bGlraHhSVXdleC1xaW5ScGROa2RBUWROakR3bHo3QlVBMFBvZE1KSlJNY2FQZFo3RElnaWRfSjhQM1hWVXc3cFFWY2JMUU1EY21zODlfSTVJajZzS0xrcnZkUdIB0wFBVV95cUxOa2xQOWo5bmMzMFUyWHVRdmoyaXJJQVhMeW5ReGhVd3prZGhSekRENlVFXzF0aGNlNWRlUmdJbDhOQk81OVZMZDBwbGdMSTJlNDNDaE9PbmZzSDFqcTFleFBSd21pSUljOHBnRTJOX1ZrS2dkMW9rWjFIcHZ1dHNPcFk0a01USGF5S3JaT3Ixd2VKNzh0WDRTMUstWHBtaV85aV9Ba1NmRk1hdG9ueGxWTFYzTWtqUlhaZ3JrZ0dVNEFRWExMUlI4T2x0SlJfR0VqMWln?oc=5",
+      "source": "Business Standard",
+      "published": "2026-12-08T01:55:59+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "0FNU0NoSFpmQWhrRmlEdVJOblhGSndyaTVPUwoc5",
+      "title": "टॉप 100 यूनिवर्सिटीज में भारत क्यों नहीं? NITI आयोग ने सुझाए बदलाव - ABP News",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWHhzZkxGWUVsQllncThGT3NmU2szcHgyZ3RsWXlqc09OcVZhazl1Q1owbEdtOUg5aDZYUF9EV1QwRnRPdXJDRUdGSGR6cU5NVnp0X2o3U0NUSVBzR2xIY085cThLUHNoclNwT1dPY0dycFc2RWgweXFmblg3V2NOdk1LME14T3MyUXRYS0ozb3JDUi15OVVjZ0ptTlR3SHVBOEtJUDlmcjhiamVaUjkyM0lhZnFPMkE3cmtSal80ajRtNF82dTdjLUlLMXVaOGRGYXdOaTBRcGhuNlZqakNnUVYxb1RhN3Z3dFpZ0gHwAUFVX3lxTE8xOGJGUlJXZWdlSDItWm04Tk1VazY3clNpUUxyS1lFcnNvMDR1eXNheTlpQ0tSN3ZiYU9ES1psVFZlQmZwZXZ5ejNremFuZGxjWl9ZU0lfWjBPXzl3anNTQjRMNnJLTl9CSURTY202NEVORXU5WVMzd2U5T1dKNG9KZnI5RUVCdlpsUlVsRURJRTBlNGF2cnI5RlVRSlVURlNkZzkteWxPRlZuTHAxTTZUWm9WcXp3ZFZUR3ZKaUtWYUVDWVpGWEFILWRYRkpBMWRTMlJkT0FNU0NoSFpmQWhrRmlEdVJOblhGSndyaTVPUw?oc=5",
+      "source": "ABP News",
+      "published": "2026-12-08T01:25:02+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "1pGdm5WV2xjRUtQV0tOd010eVlsdU5rbEdDdwoc5",
+      "title": "विकास का बढ़ता दायरा - www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRkZpcDNhcE40T0QycWV3SWh5MUVaQlM2NVFzSnhycXFCcEdoQXNSOXFLa2FoS2FLZUg2cHhHWDhWcnJkQ0lnalJwNUlJU1N1dm9XZ3ZZTzYtUjlNVHhrb2tlcTI0ZTFOMTBkV1pGdm5WV2xjRUtQV0tOd010eVlsdU5rbEdDdw?oc=5",
+      "source": "www.pib.gov.in",
+      "published": "2026-12-07T21:17:45+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "Qa25xc2xheW9oS25TNWRFczJCVVBndUN5Wnpvoc5",
+      "title": "चंडीगढ़ में गन्ने के दामों पर किसानों की CM नायब सिंह सैनी के साथ 3 घंटे चली बैठक, 20 दिसंबर को फिर होगी बातचीत - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOejdYRTRBZnpHTkREcU1CLTZTUzF3QnpvbmhqR2Q1WnFGSXV4eFVhd0IwRVY1ZlBzaVNRWWIza1BRU1VTVUdaM01hTHMtWEFwQTZ6OGVZOUh6bkIwOE5USlFXdzVFRXhhV0dibFNiZUxSbnlGMThPZkVQaFNZVDRoSS1HMnUtNmF4dXZPNUN2cGJvQk5Qa25xc2xheW9oS25TNWRFczJCVVBndUN5Wnpv?oc=5",
+      "source": "Jagran",
+      "published": "2026-12-07T19:30:00+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "RX2Q0VDlUTGdjTURCNk5uUU9yN2dyaV9VMFd3oc5",
+      "title": "भारत में वित्तीय समावेशन: हर नागरिक को बैंकिंग सुविधा, प्रत्येक परिवार का सशक्तिकरण - pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORW1maG1ab3FlQmtpZklpcWpaZG40eDZza2FsNUxxREVHRXJ0S0RlcVJtRTh2a0p6am9pT0dDcVpraHZzMUI1MXBmaWhUaGpxUkh6LXNPZ0hndHdKa0hLMVRMd2RuMmdXazQ2WTB2WTJkaXVyXzQ3aVBqdmpmVGlRX2Q0VDlUTGdjTURCNk5uUU9yN2dyaV9VMFd3?oc=5",
+      "source": "pib.gov.in",
+      "published": "2026-12-07T15:29:31+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "FWVmoxcGtrZlZtV1QycXBXbi02b0ZVcG5Qcmcoc5",
+      "title": "बिना BTech किए मिला 5 करोड़ से ज्यादा का पैकेज, IIT खड़गपुर के छात्र ने कैसे रचा ये इतिहास? - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTW9rdTU0eU14WHB4RUpJbU9tZHhUNmhjZUdsMXBTNTJ0OWxadmIxSEJsQ0NzcENwQWJlcWRMWUtiVVNQSHo1WmN0dDNINmEySll3UlNNXzFhckFBeDZTVVVUc1VLdy1PcVViMkRVc3YzMWlUb2J0QWJzdi1yOHcwNEVITG5CSlhhelhWNlNJRk1OaW9XbFEzWS1ROUhfd2VmT2o3NHhyd2pBVlZqMXBra2ZWbVdUMnFwV24tNm9GVXBuUHJn0gHEAUFVX3lxTFBNb2t1NTR5TXhYcHhFSkltT21keFQ2aGNlR2wxcFM1MnQ5bFp2YjFIQmxDQ3NwQ3BBYmVxZExZS2JVU1BIejVaY3R0M0g2YTJKWXdSU01fMWFyQUF4NlNVVVRzVUt3LU9xVWIyRFVzdjMxaVRvYnRBYnN2LXI4dzA0RUhMbkJKWGF6WFY2U0lGTU5pb1dsUTNZLVE5SF93ZWZPajc0eHJ3akFWVmoxcGtrZlZtV1QycXBXbi02b0ZVcG5Qcmc?oc=5",
+      "source": "Jagran Josh",
+      "published": "2026-12-07T13:28:52+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "xndjFqMHAteG1mM2dza1BuWURSdk92dXhfTFEoc5",
+      "title": "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना ने 50 करोड़ आयुष्मान कार्ड बनाने का ऐतिहासिक पड़ाव हासिल किया - DD News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMUVKTFJkR1EzMDlmdTZ3TDc3OS1FQVB6ZV9sRG82MlRMQ3RwYnJDRUpQcUpNTzdGZjRIUlJBU3VVNE9rWVVuUS1TbEsyX0d6eVZub0xVYkRJTVNzOFlLYVBQQmhyZ2RmalY0SjFJRk1VY04wS1FhM29ZTEk1cFpwN2dHSzNsUXdjNkpUSV9ob3JtR0VldW1ZZGhfbmtEVjJ3QlpKdi1qUnNLMXVwaGJ1UWVGRi1CeUV4enBtbTZKQmxndjFqMHAteG1mM2dza1BuWURSdk92dXhfTFE?oc=5",
+      "source": "DD News",
+      "published": "2026-12-07T06:56:00+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "p5TV8yVk9UTjVXTHhROVFXSW5UbzB2WG9QT3coc5",
+      "title": "हरियाणा में बड़ा प्रशासनिक फेरबदल, 24 IAS-HCS अधिकारियों के तबादले… देखें लिस्ट - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSWJKcGZFcUpLcjFtNUlpaV9zMGxyRm9Kb29lN3dlMFR1M1R2VEQxV2luWXl5OTFXOGNjam5OMTRtWFMtLWQ1RWt6a3pHVURwVGJTYmQwMXBRc3otWm12cUFUNmZiQUJCUTR2U0VKMHhNb3U0a0lXZVlVME43Z2xWS19OeUlGcWl2a0dKYWN5TVVVX0dlUS1wTXpyZHdrRE5XdE5QcUpoaUhuTFU2ZXVnUTBlVUpsZV91eGNnWFhIYVpIWmtULWU5bXNtb1RkZEIzVG9XOWJnX3ZUUFFqLVlZVk1DcW5sNWhZ0gHuAUFVX3lxTFBxWHVZbWM1R1NEY3d5cFJFa0hLV2FpUWwtX2JQSnRBU1JFVXk3RlkxM1NFWlAzeExsMUU3SGNjUHhtM1FjMXdha2lQWEpoWlJ4V0RnUHNFdzZfbk1Iak9sNEFkbUVQcVZpYWlJQ2ZwVUU0TnZEM3ZuWTBGZ2pmSFJSSlVVYU9BbFN1TUVEaC1IN25XN3JrMWhRRHJGUGl1cUF3Z0p2cUJncVhyUUZyVGxMMlowbGlqVEdXMHZnckw5LUNIQ21yai11VmlFbEY4RkV0bHp5TV8yVk9UTjVXTHhROVFXSW5UbzB2WG9QT3c?oc=5",
+      "source": "AajTak",
+      "published": "2026-12-07T02:43:37+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "1eklKcU9LS3R5amEyU1pLY1pvMnFfUzUzSjl0oc5",
+      "title": "राष्ट्रीय बुलेटिन - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mdGFwNThkalhrTndMRFVfeHFpYkYwbmtULWlzRVBTMUhjVHRVSHdOZGR2Rm9YMThyQlhyTHQxVWY2X2NQQlBabXF3Yll1eklKcU9LS3R5amEyU1pLY1pvMnFfUzUzSjl0?oc=5",
+      "source": "News On AIR",
+      "published": "2026-12-07T00:46:00+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "BUMF9Fci1SM3FsRUczd0o2Q0JFaGRGUlVtMjAoc5",
+      "title": "Today School Assembly News 7 December 2026: आज की प्रमुख खबरें - Prabhat Khabar",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGRjeVB2UmdIdW9FdGNuNWNKV0NnSTBjeUtRa2JQWXJKNEFlS0M0cG8xSUwtNmt6a0FEbFo1bTNFQ0xxYVRMVnUtR2RfMVpvUzJGTjhCMkZuTWQyS2llSlcxaEVGWk5IdmpxTGJ1OWJYaGpzRjRqZ0dyLVY4X3c2VnZXNGYzLXYwQkZaZldxZV9tazBJT3AwZWpRZ185YTd5MlJBeG1xVmtScjBOYmhhODNnQnM4NThsTWfSAb8BQVVfeXFMTTFZazFoakVjYnJjeHJJQTlJN0FkMjN0enpNT25IZDgxcmw4YnFpYVBwbW53ZnQ2YXl4V0hPbklmb2RBNXhINHljaUJ3NDE0dXF1bDJfak9qaGFkQlJUWGxJZVplenZmSU90YUtFd3l4TWJMMnJmODZHWjA1MHhlVWF4YnBNRHd0T2JZaWNVZVd4anlKVXgwUEM4bnJVM1NneTI1LTBUMF9Fci1SM3FsRUczd0o2Q0JFaGRGUlVtMjA?oc=5",
+      "source": "Prabhat Khabar",
+      "published": "2026-12-07T00:30:00+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "Qa2hGYUR0YTMyWHZwY1hxUzVhcnB5U3ZaMUtnoc5",
+      "title": "भारत में महिला सशक्तिकरण: सरकारी योजनाओं और सामाजिक बदलाव का विश्लेषण - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMHhwZVFCWEZCSXJWSTkxOU9ZaFdqZW0xOGdESDhBY1d0cmRGVVZsN25JRGc0bm01dll5Q29UQzNsY3RhMEhycGdveG1sdHo2alFJaGQza0xSNkdaYWE2OE4zRmxLT3hod2pZdGNuOThic1NOMUpFbnlmaUZGMzhkWEpoSFVVdVBVMk45eU9WSEhISl8wT0NVbk5Ed1Z2d2hYbU82XzRkV0hDZk5vX1NTNFpIZlVsSjQwdDhESGR6OXZzMWQ5c0pWNnZCMNIB0AFBVV95cUxNWEE3MnVYVk1CQXdpVkxIZnAxYkY5dDNoaDljQlFLRU9yYVdBZ0JlejVsZ20wc0RUS3BrdlQzb0p1WUswTWk2UWV2R3YxSlNVZzdrT3VtUGY2TktxZmtNenk2S2F1dTFleTRmR1RuYk1lR2FTLVRpYTFKUUxLT3JXSk9OX3dxazIwTnFBZ2tJc2MzbGVyYXA1NFdsa29oU0xwM1lwc0ZDZFlNVEI3N1otWUlTOFlQa2hGYUR0YTMyWHZwY1hxUzVhcnB5U3ZaMUtn?oc=5",
+      "source": "AajTak",
+      "published": "2026-12-06T17:40:07+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "pTcTI2RW56WVFjdTZoRktDR0FQcTV2bnlwdGsoc5",
+      "title": "शी-लीप्स : लखपति दीदियों के लिए डिजिटल सशक्तिकरण - pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNVhJWDNYQVg4NlBzUDFzZVlnZnYzcWdMRmRmTFRDa19VNldZUkxpY3JpdkV5T1A4eDZ5ZEI1NTFidzlqNXlUUGFHLUZfdEh1S0loVDY3MEltUXkyQUpuYVJOVk1QckZXTVV5N2pTcTI2RW56WVFjdTZoRktDR0FQcTV2bnlwdGs?oc=5",
+      "source": "pib.gov.in",
+      "published": "2026-12-06T12:45:09+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "g4cHZVSW1yOXBaaW1tUE1VSnNOVDVLOXlzYXkoc5",
+      "title": "खेल अकादमियों के लिए खेलो इंडिया नेशनल कॉन्क्लेव 8 दिसंबर को आयोजित होगा - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tNy1GaXk5MUhDVWNPb2VjU1JvZC1Jb0NFdmkza2RoVk42djROQlRBbDdxaGFhT0c2eExOclF3WVlmaW51bWQ3a1F3V1FSbWJKX2VqWlg4cHZVSW1yOXBaaW1tUE1VSnNOVDVLOXlzYXk?oc=5",
+      "source": "Press Information Bureau",
+      "published": "2026-12-06T11:03:00+00:00",
+      "category": "sports",
+      "categoryName": "खेल"
+    },
+    {
+      "id": "BLWGxDajJ3YUxDbmVKNUZoZFFfbkJCZE9WSTEoc5",
+      "title": "आयुष्मान भारत योजना ने रचा इतिहास, देशभर में बने 50 करोड़ आयुष्मान कार्ड, उत्तर प्रदेश सबसे आगे: केंद्र सरकार - DD News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSEVlTl9UcHNaLXhVTV92VE5hTnE4bWdWUGh6N2dQeWNwN3BaamV3dHAwMlRQbFg0YlVra1gzVlhxMVBjY2JRSnNNQlhlNmgtLW1nZzRldTNVcjZFRjh4MVpUTThhMEZIeG1NVTBGUXpBSDhPMFF6RnBDSlZ6ZlhBek9QVlRDUjJ1c3BtNVJYVlJlbjNUYWZ4Q0RrOWFqWG92dE5wYkliT1M0SnFyeW51ekhRVGdyV1N5VmNHVGtqVE9VLXBCRWFOSm55U2hxSHViM3k1MzBLWGxDajJ3YUxDbmVKNUZoZFFfbkJCZE9WSTE?oc=5",
+      "source": "DD News",
+      "published": "2026-12-06T10:36:00+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "V0bGJBenNVNm5OY2FyUVVBcXJpakEycV8tdW8oc5",
+      "title": "कलकत्ता विश्वविद्यालय के 150 कॉलेजों पर प्रशासन की सख्त नजर, गिरते रिजल्ट और कम हाजिरी की होगी जांच - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlJKaGNzOVpwak9BMzVTTlpKd0VTbDVVSndDQlhYc2UyUHRtUi12NWF5VTJYYzhFamJ4cTFJaGtWZy1rR2FKbDBuSzlmb3ZpbGoxbDZuZU9uQV80QzlmUlpocTF6bllQemZib25wNF9yRDg3QkRJNVFUdmx4NEhyRi1NM0tBaE5PWFhrLXhUaTVWeFpvMEY2b2V0bGJBenNVNm5OY2FyUVVBcXJpakEycV8tdW8?oc=5",
+      "source": "Jagran",
+      "published": "2026-12-05T18:30:00+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "VIdnhzY2pZQmZTanRIeXVRcFMwS01fVzczb0Uoc5",
+      "title": "राजमहल जैसा भारत का अनोखा स्कूल, 300 नौकरों के साथ पहुंचा था पहला छात्र - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFXeUJWbzh5eUg4WEZfZDBmVUk5Si1oa3dkYk5YYmJZX2tvc3JncEFjdzJvR01CUjhuTENXRUVxVXlCang3M1VRelRDQml0b2x3V1MxbHFMdjhZU1J6ZVI5TzNOZlpOZXVOS04xbWh0UGJmNDI0OG9wRVhybzRUanc5ZlNMZlNUVTdtYXgtNlJMR2dIemZYeXdIQld4SGlZemVwMkpxTmNqWVcycVJlamtVdktNcHoxbVdqbmprdWw2VTNqT2RDU3Z0REdXY3gtdFdsdE9Td0VGcXhWRmdWNdIB5wFBVV95cUxNVVZPRURrUlJwajF0eEJwd3hqdXkyMU5RWFhpYWR2T3pSTjI5aFNPc3FWMWhzbDNoS1RPNU11ZTlYeHkyN25rSUdncVpwVVFRNGZVUlQweEZPTFR4YlRvbjczclpvU1lfYTlQTGJfYjdKc0R5RVJhRUM4clJjM0xTeDNxdFJEellxbHoxUVpQUE1XM2taVlBQTjhHM2JBUmpoelVVdnNxWW14MjNSODB4UHNiUzNXZXItdHJsbnRTekdLdkRKWHlRRkxXQ0VIdnhzY2pZQmZTanRIeXVRcFMwS01fVzczb0U?oc=5",
+      "source": "Jagran Josh",
+      "published": "2026-12-05T14:13:42+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "msxYkYyUEtKcUZtMXdQSDBaZloxZFdSVXUwRQoc5",
+      "title": "कॉमनवेल्थ कुश्ती चैंपियनशिप 2026: भारतीय टीम, शेड्यूल और लाइव मैच का समय देखें - Olympic Channel",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOam1oRXZ2ZG81cWdkTzU4akEwMzYxREV4Zlh0WjAxRmtIRF9IbndvQmxWWm5Jd3JyTC1jaUg5RkdEa0NORXdXMTU4Z1N1QTFnQXRrUFdtTVZ4VmplZU00Z0ctUnJ2NFN6XzNuQkhyTEo0elRCbWUzQXdFYVVmM3YzRmsxYkYyUEtKcUZtMXdQSDBaZloxZFdSVXUwRQ?oc=5",
+      "source": "Olympic Channel",
+      "published": "2026-12-05T12:13:00+00:00",
+      "category": "sports",
+      "categoryName": "खेल"
+    },
+    {
+      "id": "0TTZ3ZDVVWjRYZ2l4bzFTdTkzWE9SNXJXT3droc5",
+      "title": "सरकारी कर्मचारी और पेंशनर का परिवार भी बना सकेगा जॉब कार्ड, हिमाचल में वीबी-जी रामजी योजना का लाभ मिलेगा - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREdZZV9KV3VRMFhEa3p5ODl0YVdtSDI0dk9DUEZQZXpwRlhvaTlLSzRuYUppZFhQXzRYUFNIR3lhT1ZVYjJsUnlCWURMSlRFT0xVMEtQNzF2Y1pMblFVWGMxRHB0UHkzRGZZc1ZpMlVsUmpEY1pTa2IzMlNBRUhNMUhqT3l1bmRrQmw2V0ZhNGhvQWJBZ3JfN09FYnFQQmx0TTZ3ZDVVWjRYZ2l4bzFTdTkzWE9SNXJXT3dr?oc=5",
+      "source": "Jagran",
+      "published": "2026-12-05T09:00:00+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "kRGR19rMTNNdzhWZEtmYy0yM3JuQUItZ1lONAoc5",
+      "title": "World Soil Day Celebrated at ICAR-RCER, Patna - Indian Council of Agricultural Research (ICAR)",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVVU9neFphUlJva0Z6OEZkZGMzc1c0TGs1Y1JWTS1UWlFHVzNTMkRGR19rMTNNdzhWZEtmYy0yM3JuQUItZ1lONA?oc=5",
+      "source": "Indian Council of Agricultural Research (ICAR)",
+      "published": "2026-12-05T08:00:00+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "c2cV9ZcDdndWVRY0ZKSG1HZ0lZRFBRZmFMc3Moc5",
+      "title": "इलाहाबाद में सुलगता छात्र असंतोष : फीस वृद्धि से भर्ती विवाद तक, आखिर क्यों सड़कों पर उतर रहा है युवा ! - janjwar",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWHQ0aFJhSEhRZ044WTBjLWo3S1l4NXdIZHRyLXVPWHRZZWNURXB3OGFKcm9UQXc5TFQxUV8xRXdsR0xPVkVoc0hNLUVfYWs5Q2RETFNuRXZDaktMdFQteXkxZmtpdkxkcVBFcGRyMmpacmQxcUl3ajNXakZVZThyLXNVR3h2MG03dld0aXg2S1pFTDRaY1dkYVFhUUZmRDVRNmN2S3lTS0hCR2dVUGc1eW16cnlPZlA0VTR5T1E2Q0J4YTVDdExfeTllVzUyRzh1cU5MMWpkNTdRM3BaRU84dE5ZREVVRmlsX2tEX0NiZnkyd0V2UUhkcU1Lb0tjazB6dC1LTlZxd1AtSXPSAZACQVVfeXFMTWJYU1dXTHlTeHhaWHdWZG9nV1R2TDNROUZabV9fbHR4WTBhRHZIaDU4cEZpdTJvQlFzWW1sTE9faVlRblFRTlE2TkFEWWJBS3BLQXlTcDV2cmFzZUJxQVpOWDJESk1heXUzUTh3aXF4MUJZLUVZcHU5X21NQzNxM0R3RmlPem5kdWF6Wnl3RmRxdHlxd2xhLU9faGpJWkdpYjZ0VW5nNklEWGJsZHFEdGYzZWZDQU5YRldsUWc5bDZqTWtoeGtpSUprMmNxTWZ4Q09ZbGwxaWxmNjRKWGNibTFIR3hNU0czVVJzTmpIa2d2bmtYa2c2cV9ZcDdndWVRY0ZKSG1HZ0lZRFBRZmFMc3M?oc=5",
+      "source": "janjwar",
+      "published": "2026-12-05T06:35:13+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "oazU3bXY1bV9VcTlvdm1wR1lDODMxYVZIZWdVoc5",
+      "title": "आज से हरियाणा के कुरुक्षेत्र में शुरु हो रहा है 11वां अंतरराष्ट्रीय गीता महोत्सव - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjFFREpENlJ3WGpVdW5DVDJGZE1YY3g4WVRpeWxXeEh2dm5IS2RLTERWcFlYM1BnY1NuY0hkcXl5TXd0VklYdVFqaDZObUExT2JwUmFwMXFYMnZHUVhzQ2hLdV9ZYVhqcGpLaDNSei1Ha3NhcE14TWpQZWtSNlJ1SDdVZEZaWUZoazU3bXY1bV9VcTlvdm1wR1lDODMxYVZIZWdV?oc=5",
+      "source": "News On AIR",
+      "published": "2026-12-05T05:28:00+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
     }
   ],
-  "source": "Initial headlines compiled from publisher and official feeds; automated RSS refresh twice daily.",
+  "source": "Google News RSS; article links open the publisher's story",
   "warnings": []
 }
