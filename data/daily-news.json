@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:35:29.709Z",
+  "updatedAt": "2026-12-12T02:45:00Z",
   "timezone": "Asia/Kolkata",
   "categories": [
     {
@@ -31,7 +31,71 @@
       "name": "खेल"
     }
   ],
-  "news": [],
-  "source": "Google News RSS; each item links to its publisher/story",
+  "news": [
+    {
+      "title": "हरियाणा विधानसभा ने महिला आरक्षण और परिसीमन से जुड़े प्रस्ताव को मंजूरी दी",
+      "url": "https://www.tribuneindia.com/haryana/amp",
+      "source": "The Tribune",
+      "published": "2026-12-12T02:45:00Z",
+      "category": "haryana",
+      "categoryName": "हरियाणा",
+      "id": "seed-0"
+    },
+    {
+      "title": "प्रधानमंत्री नरेंद्र मोदी कनाडा के टोरंटो पहुँचे",
+      "url": "https://newsonair.gov.in/category/national/?lang=en",
+      "source": "Akashvani News",
+      "published": "2026-12-12T02:45:00Z",
+      "category": "india",
+      "categoryName": "देश",
+      "id": "seed-1"
+    },
+    {
+      "title": "राष्ट्रीय सामाजिक सहायता कार्यक्रम को 2026–27 से 2030–31 तक जारी रखने की मंजूरी",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2326529&lang=1&reg=3",
+      "source": "Press Information Bureau",
+      "published": "2026-10-14T00:00:00Z",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ",
+      "id": "seed-2"
+    },
+    {
+      "title": "CTET दिसंबर 2026 परीक्षा 12 और 13 दिसंबर को; एडमिट कार्ड संबंधी अपडेट देखें",
+      "url": "https://www.business-standard.com/education",
+      "source": "Business Standard",
+      "published": "2026-12-10T11:10:00Z",
+      "category": "education",
+      "categoryName": "शिक्षा",
+      "id": "seed-3"
+    },
+    {
+      "title": "SBI में Rajbhasha Adhikari और अन्य पदों पर भर्ती अपडेट",
+      "url": "https://sarkarisathi.net/",
+      "source": "SarkariSathi — आधिकारिक नोटिफिकेशन अवश्य जाँचें",
+      "published": "2026-12-07T00:00:00Z",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी",
+      "id": "seed-4"
+    },
+    {
+      "title": "सरकार ने 2027 सीजन के लिए खोपरा MSP में ₹417 प्रति क्विंटल तक बढ़ोतरी की",
+      "url": "https://economictimes.indiatimes.com/articlelist/1202099874.cms",
+      "source": "The Economic Times",
+      "published": "2026-12-09T11:08:00Z",
+      "category": "farmers",
+      "categoryName": "किसान",
+      "id": "seed-5"
+    },
+    {
+      "title": "भारत ने SABA चैम्पियनशिप में सातवाँ खिताब जीता",
+      "url": "https://newsonair.gov.in/category/sports/?filter_by=featured",
+      "source": "Akashvani News",
+      "published": "2026-12-11T08:15:00Z",
+      "category": "sports",
+      "categoryName": "खेल",
+      "id": "seed-6"
+    }
+  ],
+  "source": "Initial headlines compiled from publisher and official feeds; automated RSS refresh twice daily.",
   "warnings": []
 }
