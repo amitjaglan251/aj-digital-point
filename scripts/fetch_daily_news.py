@@ -23,7 +23,7 @@ BASE = "https://news.google.com/rss/search?q={}&hl=hi&gl=IN&ceid=IN:hi"
 HEADERS = {"User-Agent": "AJDigitalPoint-NewsBot/1.0 (+https://amitjaglan251.github.io/aj-digital-point/)"}
 
 def clean(value):
-    return re.sub(r"\\s+", " ", (value or "")).strip()
+    return re.sub(r"\s+", " ", (value or "")).strip()
 
 def fetch_category(key, label, query):
     url = BASE.format(urllib.parse.quote(query))
@@ -83,7 +83,7 @@ def main():
     os.makedirs("data", exist_ok=True)
     with open("data/daily-news.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-        f.write("\\n")
+        f.write("\n")
     print(f"Saved {len(payload['news'])} articles; category errors: {len(errors)}")
 
 if __name__ == "__main__":
