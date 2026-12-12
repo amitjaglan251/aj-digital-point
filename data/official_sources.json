@@ -1,6 +1,6 @@
 {
   "generatedBy": "AJ DIGITAL POINT official-source monitor",
-  "note": "Monitor only configured official-source pages. Detected links and page changes are leads, not independently verified notices. Add sources only after confirming ownership. State PSC and UT administration recruitment portals added for broader daily coverage. A scan detects links only; verify each original notification before publication.",
+  "note": "Monitor only configured official-source pages. Detected links and page changes are leads, not independently verified notices. Add sources only after confirming ownership. State PSC and UT administration recruitment portals added for broader daily coverage. A scan detects links only; verify each original notification before publication. Added dedicated national employment, banking, apprenticeship, defence, medical and Haryana departmental portals. Coverage remains limited to public pages accessible to the monitor.",
   "sources": [
     {
       "name": "UPSC What's New",
@@ -841,6 +841,86 @@
       "name": "Dadra and Nagar Haveli and Daman and Diu Administration Recruitment",
       "url": "https://ddd.gov.in/",
       "category": "State / UT Government Jobs / Recruitment Notifications"
+    },
+    {
+      "name": "Employment News — Government of India",
+      "url": "https://employmentnews.gov.in/",
+      "category": "Central / State Government Recruitment"
+    },
+    {
+      "name": "National Apprenticeship Training Scheme",
+      "url": "https://nats.education.gov.in/",
+      "category": "Graduate / Diploma Apprenticeship"
+    },
+    {
+      "name": "SBI Careers",
+      "url": "https://sbi.co.in/web/careers",
+      "category": "Banking Jobs / Recruitment"
+    },
+    {
+      "name": "India Post — Recruitment",
+      "url": "https://indiapost.gov.in/",
+      "category": "Postal Department Recruitment"
+    },
+    {
+      "name": "AIIMS Exams / Recruitment",
+      "url": "https://www.aiimsexams.ac.in/",
+      "category": "Medical / Nursing / Health Recruitment"
+    },
+    {
+      "name": "ESIC Recruitment",
+      "url": "https://www.esic.gov.in/recruitments",
+      "category": "Health / Medical / Staff Recruitment"
+    },
+    {
+      "name": "Haryana Police — Official Portal",
+      "url": "https://haryanapolice.gov.in/",
+      "category": "Haryana Police / Constable / Department Notices"
+    },
+    {
+      "name": "Haryana School Education Department",
+      "url": "https://schooleducationharyana.gov.in/",
+      "category": "Haryana Teacher / Education Recruitment"
+    },
+    {
+      "name": "Haryana Health Department",
+      "url": "https://haryanahealth.gov.in/",
+      "category": "Haryana Health / Medical Recruitment"
+    },
+    {
+      "name": "Haryana Power Utilities",
+      "url": "https://www.hpgcl.org.in/",
+      "category": "Haryana Power / Engineer / Technical Recruitment"
+    },
+    {
+      "name": "Haryana Public Health Engineering Department",
+      "url": "https://phedharyana.gov.in/",
+      "category": "Haryana Departmental / Technical Recruitment"
+    },
+    {
+      "name": "Haryana Forest Department",
+      "url": "https://haryanaforest.gov.in/",
+      "category": "Haryana Forest / Field Staff Recruitment"
+    },
+    {
+      "name": "Delhi Police",
+      "url": "https://delhipolice.gov.in/",
+      "category": "Police Recruitment / Department Notices"
+    },
+    {
+      "name": "Indian Army Recruitment",
+      "url": "https://joinindianarmy.nic.in/",
+      "category": "Defence / Army Recruitment"
+    },
+    {
+      "name": "Indian Navy Recruitment",
+      "url": "https://www.joinindiannavy.gov.in/",
+      "category": "Defence / Navy Recruitment"
+    },
+    {
+      "name": "Indian Air Force Recruitment",
+      "url": "https://agnipathvayu.cdac.in/",
+      "category": "Defence / Air Force Recruitment"
     }
   ]
 }
