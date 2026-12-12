@@ -310,7 +310,7 @@ main.wrap{width:100%;padding:20px}
   const districtNorm = v => String(v||'').toLowerCase().replace(/gurgaon/g,'gurugram').replace(/mewat/g,'nuh').replace(/[^a-z0-9]+/g,' ').trim();
   const districtMatch = x => {
     if(!districtParam) return true;
-    if(normState(x.state) !== 'haryana') return false;
+    if(!stateMatch(x,'Haryana')) return false;
     const wanted=districtNorm(districtParam);
     const explicit=districtNorm(x.district);
     if(explicit) return explicit===wanted;
