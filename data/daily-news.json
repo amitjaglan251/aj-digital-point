@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:59:33.918895+00:00",
+  "updatedAt": "2026-12-16T03:50:41.537847+00:00",
   "timezone": "Asia/Kolkata",
   "categories": [
     {
@@ -33,29 +33,65 @@
   ],
   "news": [
     {
+      "id": "TAweXVOaWc3Mm1UTGRvSWMxZFBUUFByTXdNNwoc5",
+      "title": "हरियाणा पुलिस के एनकाउंटर में कुख्यात बदमाश अमन बिहारी ढेर, दोनों तरफ से कई राउंड फायरिंग; गोली लगने से हेड - India TV Hindi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDgycTZ0dnpYanZHVlVBS3kzWlU1NmdESmt2emlnTkVqMzNhM2NYaVVUYU5WdmNXS2NqcHpfdG02dG9fQTFKWHNHTnB1VjNQRTBuVHd3aGpJMWhBeXpwX2Vza1otVndHeW9MVmFMUUowcUZEdndSbV9wZHpIOFZoOHA1YUN3OTVyWWg5RjhZTHUydnczN0lLa2JjR251bzRmV3cwRGNQZElYYW94R2lNeDFYOVNzVXBuXzNR0gHAAUFVX3lxTE94UWRNekZtODJObW1JN0RCWnVIbTd0RzlEOHFuTGREZlpyOWtkYjlOWE5xOUNDdEVHVjM0eXBRejBqUV9hNWR4NG5uUUMxNzNBbE5teGtuRnhBTzlOaG0xaFlMQXpVX054T2FiSHFDbk9hVXR0QmhabGtvbDhiLWo4eUk2RDc3azY2SkdSeEtTQXQxbjEzaHhUUzRvTTdSX2hDT0pLRTAweXVOaWc3Mm1UTGRvSWMxZFBUUFByTXdNNw?oc=5",
+      "source": "India TV Hindi",
+      "published": "2026-12-16T02:57:21+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "fNzVnSDNGOHRHVEdQWDlUU3NTdzB4ODN6dkJJoc5",
+      "title": "सरकारी योजना या नौकरी के नाम पर कहीं फर्जी वेबसाइट पर तो नहीं जा रहे? इन 5 तरीकों से करें असली-नकली की पहचान - Navbharat Live",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaWc2ZDRrb081aVE3SHJfTlZ5QlozUXg4LWU5Z0JPcS1UOVhyTGFfYTdOb2duYmF6VDRENVdYNzBKUVdNQzl4TTVyTW1uQmRfQ2pCVXNLUGdvUVJ4a3lXQzFFZzZfbHNGcE5fbVRTSU0tWHUydk1wTGp1ZHFEQk9CSnVkNHJBbVpTRDM4V0Y0NTVtenl4NEo1MFcyVVRzVnZLaXppMklEU09weUd2eURGUDIwbjZhRWNvdWJSdkY4Z0p0TFE1SXpKeXN0emt0MFNHU3ZKQ2tB0gHjAUFVX3lxTE16RFZJS1cwTE81ODRoWDFzMXpmczdXSS1LVElmRmxVNFl2Zzh1Q2ZTU0ozVTBYLXJNMEVvTjhFOUlZclBYa1VhYTlqdDIyU1J0VmtHV0phemc0MGx5Zi1yODZTOVdVOGNjWmFrelZyRlRibzN3bENvOEx0SHY2UUUxRU1LUmI1ZkpqVy1MRnpSZnFxMWFfUjNadTh0dC1aalcwUC1ucWVSTXk4T1NkNm9oYXAyeUpfOWduOFhnbmJHZlZLUTBDWjNfNzVnSDNGOHRHVEdQWDlUU3NTdzB4ODN6dkJJ?oc=5",
+      "source": "Navbharat Live",
+      "published": "2026-12-16T02:00:00+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "Md0kyZktRZG1ONUtkSC1YZGloY3M4QUJYeUU0oc5",
+      "title": "एनडीटीवी इंडिया लाइव टीवी - NDTV India",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4wTHZ0cGpxZ3VUNE5SVml1OGFWR2pqOUVzaFZ5bE5Jd3E0UFdMd0kyZktRZG1ONUtkSC1YZGloY3M4QUJYeUU0?oc=5",
+      "source": "NDTV India",
+      "published": "2026-12-15T18:39:00+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "YVnc4WkxGZkcxZFI1MlZSbjM3d3pManVCcGh3oc5",
+      "title": "Rewari News: भारत-अमेरिका व्यापार समझौते के विरोध में किसानों ने फूंका पुतला - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX0FWSWhUaU41WTJXb3Z3M3l3eDVybC1tUXZPMUNuOXhKWmtKSVVlelZHOFY1UzlTWnVRSmpRaUVkTGNVTjZDY0dTVFJQTDExSjBGNlNmY05zS2d3SkRHV3dBT04xQXRnRWxIdkw0VVlaVEdpcnlwempiMkR1WTh6TmVITWE2M2g5QVc1R2RMNGE4NXExMWVPNHVCcHhCaDBBOHl5Z2tvZjg0aVp0TzJVSDFOakNmalJpVTM2OXg1MElPM3BjZXpLQWZjQkVGQmVlOGhETGg1NXhPMWtWTGpCRXlGNUNXSGx6QnFINVU1ZVPSAfYBQVVfeXFMTkZXcWNRbFV6cGpnNU9CSFVnZjF3X2dZaGdzV1ZYeW1pVEdvOEQwcVVheGtPX3Z6cVFFV1pVeElJX0lZa2NwS2dxOWJISmVDVzVTZW55d3AwQW91QVBmcjdicVRlbFhlQS1wUndKMmhSR1BhRWw2RzRhOHZwQjhtbGEtcTJSWTFKQVlkamFGVXN3VFQ5TE0zRVB4REJmUTAxZEhSSUJ0N0hjZ1pNVWs4QnlCdG9JSDRJcC1BU0xORC0zM0pzVVkxbUw0cDNVVXhQdjhzaDM0blM3b1BYVnc4WkxGZkcxZFI1MlZSbjM3d3pManVCcGh3?oc=5",
+      "source": "Amar Ujala",
+      "published": "2026-12-15T17:49:51+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "1VyTk1ETy1XVGdkR0tNbGw3QTRaVEpNSTJhUQoc5",
+      "title": "ज़ी न्यूज़, नवभारत टाइम्स, पुणे मिरर ने फ्रेंच आर्मी के जवानों को सियाचिन में ड्यूटी कर रहे भारतीय सैनिक बताया - Alt News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjAwNUJFUi00QXB4YmE4ZVpjOFNHUEQwd3ZzM3hkbEh0aUFxR3VQR29pMTJ1Qm9rZ05nMWU4TExnQWJfMHN4Y3hjTUlhc2JpaUZPQXN3dGZ0a2pSX0xqSEhsRUxXamFkazZGX0VvYzJtT1BmLWZuWWdxczZjbk1CdTlkbk1nR3JOU3lFdnZad1c1T3hobnJ4UTZBak54cV9ZbjV1N1VyTk1ETy1XVGdkR0tNbGw3QTRaVEpNSTJhUQ?oc=5",
+      "source": "Alt News",
+      "published": "2026-12-15T17:26:10+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "hlak5WdjBuLVRTdVpiZnJSYmVxUnp5ZmZkVDAoc5",
+      "title": "भारत-अमेरिका ट्रेड डील भारतीय किसानों के लिए नुकसानदायक हो सकती है विजय वडेट्टीवार - दैनिक भास्कर हिन्दी",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLXdvS183ZWRvWDZKR1VCQ3VWb2JZRzJEQlQ2aG9GVnN4YXlEYjRvc1JJMnl1LTJuclNOWWdiSmU1TjZJVmZXU2taWnQxU1ZsZG16dUVhaDRNZFNCUjZZYjl4N2FuUDdzbjBjUEhia1hISVZyOW5hWWw3c1NvVU14WWpNXzhWZUNxZVF2eEJ0ejJuZllGZWxnTWFwX2VZSnp0UHg3dUNrMXFYYXRlRy0tUnJvQUhlak5WdjBuLVRTdVpiZnJSYmVxUnp5ZmZkVDA?oc=5",
+      "source": "दैनिक भास्कर हिन्दी",
+      "published": "2026-12-15T15:47:05+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
       "id": "NpOXJiRV91a1dFaEZ3LVpxTU9OdjhqSUtCclQoc5",
       "title": "ट्रेड डील में भारत ने सुरक्षित रखे किसानों और पशुपालकों के हित; कृषि, डेयरी और पोल्ट्री सेक्टर को रखा बाहर - Jagran",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU1BUelNoelpVNUJRRHFNVm1QNmpDZGhWV1hhRG9TOFo2b3hJZTVYeUViRnBTT09yTlZLQURORTBNMk44UHh3UUVubkVMaEpNZEluN2thVGJwY251QmpFd0NHWjEzVF9rMExLa2ozVFo1NlZ2SmwwRFpoa0RFVW8yeWtyOHBaQWRYNjBDMUNpOXJiRV91a1dFaEZ3LVpxTU9OdjhqSUtCclQ?oc=5",
       "source": "Jagran",
       "published": "2026-12-15T15:43:00+00:00",
-      "category": "farmers",
-      "categoryName": "किसान"
-    },
-    {
-      "id": "UWE44Y3R6QmhZU1htNUprNWVka0xJUUh5WVVVoc5",
-      "title": "प्रधानमंत्री धन-धान्य कृषि योजना (पीएमडीडीकेवाई) - Press Information Bureau",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JT3Z6U2NZV2R4dWtLd1pWbjBFRm9zZHA1X053M0F0SzRweFJ4QXg1TnJrUDhuM3ZxYWoySU9CS1E0cW9RLUxRbUVtMmZ3ZDNKakM4M01oUllrMmZUWE44Y3R6QmhZU1htNUprNWVka0xJUUh5WVVV?oc=5",
-      "source": "Press Information Bureau",
-      "published": "2026-12-15T13:47:16+00:00",
-      "category": "schemes",
-      "categoryName": "सरकारी योजनाएँ"
-    },
-    {
-      "id": "9uMzk1SWNodHQ5YU80NE4wMk9hTnF0ZjRwRXcoc5",
-      "title": "भारत-अमेरिका अंतरिम व्यापार समझौता: खेती से लेकर फ़ार्मा सेक्टर तक क्या होगा असर? जानिए सात बड़ी बातें - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4SzNzR19LWjEzaWtCYzA5YnBhazNULVl1dDFZbjFLV05kN0N2ZWxhU3dHRmphZXdfOWducTI4cjQtMWtQVjJGQXBDcU1lM2k0Ml82eHVGbGk1NEc30gFiQVVfeXFMUFRZS1BqTkxtMWR6N2hST2VSMl82YUlfNFNuODRSM1N1aC1GSGRPNFZ3M1IxcVZNOHRSSkRPeUxmZGo2SjVRel9uMzk1SWNodHQ5YU80NE4wMk9hTnF0ZjRwRXc?oc=5",
-      "source": "BBC",
-      "published": "2026-12-15T13:08:27+00:00",
       "category": "farmers",
       "categoryName": "किसान"
     },
@@ -69,11 +105,20 @@
       "categoryName": "किसान"
     },
     {
-      "id": "TdW1RWmJ4UGUtOFpiOXZVTzh3YzE2OG1nMHpJoc5",
-      "title": "'बर्बाद हो जाएंगे भारत के किसान', भारत-अमेरिका ट्रेड डील पर बोले किसान मोर्चा के सरवन सिंह पंढेर - AajTak",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNEVNbUpxczhVV2V6M0dkRUJZc2ZHc2JLZndnM0NnckFZVDR4aGlYcUFTbmNTaFg4amttQnRmNmdtQlhqLXI2XzJaSjVia3FKNVRyQkhMVUsybjluZkF1VHVHRjNOZzVwSUFqaDcydV9ZT1pra2R0MG9oeDhVWUJYOVBBTkExTFFlRjNqNm5JUmkzdkNha29rVHRVdW1OQTBjNFdjVUtqZTRqalA2Qkxoc3lpQ3RqTkJQTFdncUk5TTd0bC00X19UcmQ2NFFqd9IB0wFBVV95cUxNQXJMOUY1SDNyekZrc3lWVHJTQzF4dG9MWGxkclhHYjViN2NWNzVVZDJIbkhhTDFaUG9DSFBfYnJmRVBSYUxRRU96Y2tFRmpPYlhfbUN5ZW1tVmhmUmxpOFNpLW5MNDBRNXA1NXE3eWYxZmVudEt2TzdkQ1ZOLUtDWlhnNHU2QWpOQ2JCWkUwUTZ3bnZSNVU5QVVFWm5hcjFCdXlBMk1KVVFNVGhqbGRqYVRqYy14X0JTdW1RWmJ4UGUtOFpiOXZVTzh3YzE2OG1nMHpJ?oc=5",
-      "source": "AajTak",
-      "published": "2026-12-15T10:48:22+00:00",
+      "id": "jZDTC1wbDY3X2dCSnpQbEdSXzZTOWszRWJOaQoc5",
+      "title": "भारत-अमेरिका ट्रेड डील भारतीय किसानों को कर देगी खत्म - राहुल गांधी - The Federal Desh",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUy10VmVrTTdqUFdBNUxLQ0pQT3BPQ3hNSGEyTmhJaVJOYmdyLXZGU2Rnd1pNS0hFYXQyQXpjTHRNY0hBT05VTGNLeGVEaTBIcV9WQU9uakZDalk3cVJBMk5xLWxQNHFJLWFxdk4wSXFzajZDTC1wbDY3X2dCSnpQbEdSXzZTOWszRWJOaQ?oc=5",
+      "source": "The Federal Desh",
+      "published": "2026-12-15T10:59:38+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
+      "id": "JlejhKSlhuU194eUJtLWNBNWIzWnlJSWdTRUEoc5",
+      "title": "‘किसानों के हित सुरक्षित रहेंगे…’, भारत-अमेरिका ट्रेड डील के समर्थन में उतरा भारतीय किसान संघ - Jansatta",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmFURUFzTUFrdjFXMTQxM2RRSTZCWXg0WU1VbFdBMWFGNmxsMUQza3lEcEs1Wlpkc0hyd1l4M3dEb2dqbkQzOXRuNzI2alhpQk9RczA5ODZ5a2xlV290LW02eEhBVEJtYkVzN2J4TjZmZjJmdHJlbFAtMGo2ZGtRRDhseVlOUnRXUDYxMkZHSC1KSXowQ1RCeGVieWY5RVRDV2FNY3hoLTliYlVFb1VhaEJLMWpRY0RqY1piMFdPZ0k1ZjVhSGdmSWptbjhQUUpRUWFzNDNXNmRDT0JwT1BINDF30gHoAUFVX3lxTFBtR2VnMktMREpYclBMUi1lakNXVGZEY2xudTNoenZPeHRYektNMVJ1M1ZZSzFCaHY1bW4yNzlfazFEbkFZdGNXTldJZ0FwcmFnTzBpcE9KbTE3YUJXX3o5bUdRY0l1Y0VJOG9XbExQZjdvUTFudHFPeWNCblhpRWU0UjFYYUFvNXhucGhfT3hoeHh0ZjhtSjR4ak5zd0ctUjItcjhFSHlLdnBaU2xxLU0zSlRTZUl1aXhQaWFpdHJUbll3Y1ZIMEFJNUc1UjJlejhKSlhuU194eUJtLWNBNWIzWnlJSWdTRUE?oc=5",
+      "source": "Jansatta",
+      "published": "2026-12-15T10:45:26+00:00",
       "category": "farmers",
       "categoryName": "किसान"
     },
@@ -96,15 +141,6 @@
       "categoryName": "शिक्षा"
     },
     {
-      "id": "jBqZXIzVndPbXAtQUUwMWtodXpPR2JqWmRpdwoc5",
-      "title": "भारत-अमेरिका ट्रेड डील के विरोध में किसानों ने जलाई प्रतियां: बोले- अमेरिकी कृषि उत्पादों को छूट मिली तो घट... - Dainik Bhaskar",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdWY3TUZkTVUzTEpBWVFyamYyeUIzZm1RR3ktNW9tSlVsSFZlc3M2X3kzNmpLcENRc25GcHRSUGxsZHE3OXZtUjZ4djlvVUwzaW1NR3YzbHByZDhFOVU1aU1yVFB5dmNlQXlzNWtkUURZbTlIaXZodG9fMVZGdnMwVTNwcXFEeWE4TzZiNzctcUkzR0E2dl9qb3h0aFphTDVpaFBBVlFWM3pMVWpiSjhjVUI3RFRyQW5lWkdxNEtRaE1UODd0dFVNaU5R0gHPAUFVX3lxTE5qVDNrMGpMRXVrR2YwMTFoaEJ5cThEX09FYlVTdTdxRVl1SkVodUliS2RnRC15ZUc0MkpVY3dZdWxQYlJPSGUtNjVVQmVaT2lBTXh2VTRfQ2lCUzlNWWptYmNWRXAzZVRXTmQ5eEJKV095T19ObnptMkc0ZEl1dWFNS0dfNnd6YllJY0hlU0tGTFhQbnZ6VXUxQUlsVGNjTDN2aUJHMk40RVZKZnRRTnIydExvVjBqZXIzVndPbXAtQUUwMWtodXpPR2JqWmRpdw?oc=5",
-      "source": "Dainik Bhaskar",
-      "published": "2026-12-15T09:00:50+00:00",
-      "category": "farmers",
-      "categoryName": "किसान"
-    },
-    {
       "id": "g5cFhmYnRjZGhfYy1PN21GZUFjenpRQ2FhaDAoc5",
       "title": "भारत और अमेरिका के बीच ट्रेड डील पर लगी मुहर, देश भर की बड़ी खबरें - AajTak",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOEJuM0YwbmdfTDFJSlFaMkJLR29hWW01cERhUE4wd2VFNW9ZUlJDSjFVWHJJRnNITlBhVkQwTE9UTUZoX0phZ1p3S05QaUE4bjFsenB2bVpXMVlfbHRxTmNDUGtITnNjYlZQVmtuNl9FYm5LREpkOXFuTjZPZGQydHN6U2lNTWJuVE9KZmtCUUVGRzJKcnZUeGU4N2ViZnhNZ1BIOVBsN2ZkQ1NzVS1xVzczQWUyQjRVenZqb245bkpXN2htdTM0MG9YSjJGbEZiVHF6N1dJdDlGS044UDB2MUNEaHJXMGgxdndSSUUwMWVmWDjSAfgBQVVfeXFMTlVDU21kamJPSDJKb3k3cFNrVjQ0eDBZaU0yNTVpLU9UU2FycDY2dlBRZVpjeFMteEJxUFd4LUItVUhkR2RKNjZWUDA2VFBpdlgzeUM2dzY4V0NTUDlfWmVCUW13Mko5UnV1eDc0R3RrUHE5UkFVUWdlWUFpUGhSM1NwQVVhN3htS0J2VmxpbXlsRWJuS0Q1alNlUXo3U1haelB5Q3hwY29kTGdZa0t0RzNLX2xmUG9MSVg3eTRrRVJQT2ZTazM2bkFhTzBuejRuM0Q1R3hNRzRBVEVRZzg5cFhmYnRjZGhfYy1PN21GZUFjenpRQ2FhaDA?oc=5",
@@ -123,6 +159,15 @@
       "categoryName": "किसान"
     },
     {
+      "id": "VdmdE5MOHlWdXZoSXFlYmxZOC1jbGQxQXA2QQoc5",
+      "title": "भारत-अमेरिका और कनाडा से कृषि व्यापार समझौते रोकने की मांग: चढूनी बोले- विदेशी किसानों को भारी सब्सिडी, भार... - Dainik Bhaskar",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQVgyMmR4RE1aU1lkdlEzNElBcFVPRHViYXRPQmdCWWlONnVLcnJ5bDRMWm54eFJFMC1ZUmJOZ2hrdzE3RlNTcXR5UFBVQWFKdlhKSUZ3SFhBTUhVS0tzelJQM09WdlpfdVRzRFEwYXBPWlVfdy1VbTltWXA5R3ptV0QwLVVsc2lLN2VlcUNZYzlZYldNbjBWSXUtVk9tWFluUWJWZTJuQWg5Q2RWZWE3QlVkdGhBUXRXMzZsQXJmR1hZUjVlc1VVdtIBzgFBVV95cUxQMUFPOWx3dlRtVFY2TnZVYjYyU3lQVXd2NEF3YjBJYjFQQ0tVcTBFaXA4aUpweXRsSExKSTN0dDB1bmdiRkJGSlB5a3djTlE3TDVmREJXWThVaEJleHZKTGFlZl80dW1NVkdRMkt2TV9Lc1A5bzhkbENEdkx2RkhUalhPY2FxNzN5bDFHaGJCS2NqeGRlaVpsbHBSQVMxNlZHRzNSNzJqS1dNeUpQYmM0UGE2dVdmdE5MOHlWdXZoSXFlYmxZOC1jbGQxQXA2QQ?oc=5",
+      "source": "Dainik Bhaskar",
+      "published": "2026-12-15T06:39:39+00:00",
+      "category": "farmers",
+      "categoryName": "किसान"
+    },
+    {
       "id": "WJqZjFKaDc3RWpIU3pYdzlaNnVZT3pvSXlfNAoc5",
       "title": "हरियाणा: जगाधरी जेल में कैदी बने रेडियो जॉकी, भजन व खबरों से बदल रही बंदियों की दुनिया - Jagran",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcnFReEpGTVZWZy1LTEZCR3hoVVRmVzNYT3BRLWNtWGp3OHFhNkN6MGJTdk1uN0gtUlQyMGRTWDJucWdEMklGSjFZMWYxMHJJVlRUUC1uaUdIeVlDbU1mZGJFdTI3NVpQQnZySW5naGFFQnV1UzZCSFp6aWdoS3hQc0lZNWd3WjBqaF9JTXh6U3Fwb252ZU1IdGs2YlFjQ3Y2b1JybFZ5RXZoX1pTUURXWDhRLUVpYVNHNWJqZjFKaDc3RWpIU3pYdzlaNnVZT3pvSXlfNA?oc=5",
@@ -132,15 +177,6 @@
       "categoryName": "हरियाणा"
     },
     {
-      "id": "U50U0tfWGYwQ0tGZWJYWkEtZFFlQnRDN2dZQQoc5",
-      "title": "रहुई कॉलेज में 183 विद्यार्थी मौखिक परीक्षा में शामिल: नई शिक्षा नीति के तहत तीन दिन चली परीक्षा, सभी विद्य... - Dainik Bhaskar",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQek5Danl5NTRJNElfaVdPUENCYkhmVVpWYjNtRmFERUtiYUxRY2JmbGNJLVhUY2t0WmRJQmt6NHpJVXJReXVqbGNMcTBBbFFJTl9ZUzYwMEVrUHBZbXRwYUdPR2pOeGhheHZkWHVoTC1HSXlWY1JZX3E1eVJVNnRMUHdGcjlfaVhRMEItUmwtb29jT2xYTFJhdTVPSHgxLXFWQjFodmluSlZYbmp5WDdLX2MzMEYzUU4wOTcxQmNoc290UGpQT0JQd9IBzgFBVV95cUxPaUlQd21Db0UzUk1SWE1LY25qZUFoOFhKY3g0NU1xOGN1Y0ZOeEhJQ0V2VUk3ZWpwZGEwY3lhZkVtY19FaWdxRmZ4cThpZHl3S00wTXl3amd3REt1U3Bza3hVSUJ3aWl4TDlXTHEzLXRsOWNmSHlIcC04dmZteEgxUk1pUERzNl9rVjdlQWJ5WXNXSjFNVWVORlJrOEl0RFNmQnltdUlVanBvdnhYRzdvdFZ4QU50U0tfWGYwQ0tGZWJYWkEtZFFlQnRDN2dZQQ?oc=5",
-      "source": "Dainik Bhaskar",
-      "published": "2026-12-15T05:15:30+00:00",
-      "category": "education",
-      "categoryName": "शिक्षा"
-    },
-    {
       "id": "jLTgwdTlFLTlJQW1uaXpsaVoyRXVYVlRqRXNRoc5",
       "title": "Allahabad High Court News: परीक्षा को हरी झंडी, रिजल्ट पर रोक, इलाहाबाद हाईकोर्ट का बड़ा आदेश - News Watch India",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zZTJCcXIxSFJQSC1xSUhka2VYS3BiNUhLVmctaERQZmgxTmtIZ3lOMWxMeWp1VkwxWWJFYWYyQkhMWHRHUnVkazFCbi1wTERrNTdjLTgwdTlFLTlJQW1uaXpsaVoyRXVYVlRqRXNR?oc=5",
@@ -148,15 +184,6 @@
       "published": "2026-12-15T04:37:19+00:00",
       "category": "jobs",
       "categoryName": "सरकारी नौकरी"
-    },
-    {
-      "id": "VhHVjZnSEFwRWxQQTVHUVZ6ZXFjdUZLRnJzdgoc5",
-      "title": "Mumbai University: परीक्षा से 30 मिनट पहले बनेगा पेपर, मुंबई यूनिवर्सिटी का नया प्लान - ABP News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWlFBVTh4dWFFMV80MU1JbzNEMnFNV1pkMlFSMXhKSWEtblR0OUNJRTZ6akdRMG1BV2VjWVY2cnVhNWZod1h2R0hLTGY0QXFzel84Um1sNmhpak5MRmdIQkhDdGdhUkZJMnJDMVNIaC1vS2I1bVd0bVNCNVVZNXg2WE4xb0swcWtVVUY4UUhxTy1oWWk2YURQSkNudUlQTDJJbUZJd0RFZlhRZUwxbGdPXzZILXE3Q25VNkJWTVE1aUZxazhSSmxlOWtIWW92UndsOWtHU2hjaHN5aml3RDdoWXEyWWkxR2lTNUlV0gHwAUFVX3lxTE5jaTVRRHFoamIxcVRnUTR2cHg4QXpmaUwtandpcmhZcmlwa2hKdTFSQTdKeVlhbHBZdTkwSGtTVVpVUTlVZnJYWVpQVXdDZlR0SkFqSGhPYnV5NE1ELTZBbHJUN210RGNQNXlmOFdrcDlKRzNnMGRWdERuRFVDUTdvYmVWR05qN0JJTmhjTDlQbGNmSzN5Sl9fNURKTmJycWZQWEtUMUNqSXJVQUxZbXZQdFpSX19iZ2ZlZWRWYWpLMDVRdlJkOXJYQS1BR1VWZVdhakx2OVhHVjZnSEFwRWxQQTVHUVZ6ZXFjdUZLRnJzdg?oc=5",
-      "source": "ABP News",
-      "published": "2026-12-15T03:05:01+00:00",
-      "category": "education",
-      "categoryName": "शिक्षा"
     },
     {
       "id": "zEwZjVzU015ZVZPYjNmWVhCXy1zbnE0dExnMwoc5",
@@ -182,15 +209,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd054OFFPeUljT215QkZXaF9qLUFyNTh2djY0Z2xwb0ZhUVM3aElGOE5jdWJIdi13bjk1QTVqd0l3WWJ1b1lEUDZNelkyRkItRXk4b1l5eGZNRDQ2dGttek9RR0FyUEpDWUNDeE1Vc1hCbDFtRXFnOHE1XzBsLVZMMXRoREdPTUt5aERTcTdXWEpzdVBJVTR1WnJNRE0yc3pUbzc1VmZXczNOcXFVV1JuZEstbFdRRUVyRkx0bmFGVElOTjZFbnFSRXBfUDJ1bVFVR09lVGdJVmZ6V1A4eFHSAeMBQVVfeXFMUGVtbkxUZmJtT2NlcUtTXzhsMlloNHVyZEh1SXFqWGR2NGxqVGVuSk9nQ0ZHN2ZVRWtCMmNrZjdrQy05ZEZteFdiZmgwM0YwSHBrMlN6aTFIQ1laNE4zTFhtYzNneVdUaTRRZXRya0pJZXNLaGdza3JWVl9lSXpmeFE0ZEdOblRmZWlKOFlvN0d5b2k4a3hfcm9UdTRSR0J0MF9IbEVpeG1Mck9sLXlnSVFLYldHdDVqUEFZQm1HeVNGVzVvMjN2UG1xaXljaFhjYThXb0JCOWtMalV6QjF3Z241Qms?oc=5",
       "source": "AajTak",
       "published": "2026-12-14T23:24:39+00:00",
-      "category": "india",
-      "categoryName": "देश"
-    },
-    {
-      "id": "PWEpRVW1kcXI1M1B0OHVWMzN4T1ZSN0h2RFVBoc5",
-      "title": "राष्ट्रीय बुलेटिन - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sMHlaTnhvTzBTbk1FUTItSUJjSWpRb281X2pPZ3FhdHAtZVBFNVhxVjBlSlZ0bmxEaktLeUNPalV6UVhaOTRyLU5LOXRPWEpRVW1kcXI1M1B0OHVWMzN4T1ZSN0h2RFVB?oc=5",
-      "source": "News On AIR",
-      "published": "2026-12-14T22:11:35+00:00",
       "category": "india",
       "categoryName": "देश"
     },
@@ -231,15 +249,6 @@
       "categoryName": "खेल"
     },
     {
-      "id": "lwbnNpXzVGWHVJN3NiVzdZWWF0YnNXdnlUa0Eoc5",
-      "title": "Ramnath Goenka Award: 19 कैटेगरी में 22 पत्रकारों को मिला रामनाथ गोयनका अवार्ड, CJI सूर्यकांत ने किया सम्मानित - Jansatta",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSVJDVHdBd1FsUFpvTkdCejhoVEtyQUN6TmE0bUFobjNLeF9fVzFGQS1YbWxFNThGVXNBbndJNV9ieGFIakd2YWQ0VTJUdFpNbFBhdjNURVNpbHhPVnVnMnJVZHB5MGJGclRtVlRCMzA5REhkaWxkcUQ0WDVtYmxlNV9iRjFfc3RuZVFiaERva19IY05pTlFGX1VZSkVEWjNYamo5VWk4aHRZX1hDdkVuR1FxbXYtUk9SME9sSnZzUFVoRnlwbnNpXzVGWHVJN3NiVzdZWWF0YnNXdnlUa0E?oc=5",
-      "source": "Jansatta",
-      "published": "2026-12-14T13:55:00+00:00",
-      "category": "india",
-      "categoryName": "देश"
-    },
-    {
       "id": "RpdmpPdDZMVDJrRXNaeF93UzRZLWxaMUZieFQoc5",
       "title": "CWG 2026 में भारत के 39 मेडल जीतने पर खेल मंत्री ने जताई खुशी, कहा- ‘खेलों में बढ़ रही गहराई’ - DD News",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV2xJYzJXQ0Rfdk9qZ3N4MUM3ajFDZUZBUDkwZ3ZaWU9xb2txRW1jbFlHejF1RWpCSmZ6bWJTSnFsX0tid0s0UVdURTVlcWxoQmVKTVE1bEx2SWZxMTAxU0tUeVhkS09tWUEweWQ1cDk5YUNUTUdMTWFLajVmWW1QaWo1ck1hX2ZqZVdVa3FSRUlzN294cjYtRC04YXp0UGhLaXhPaWxGVFJGa2MtVVo4cjc2bEVIa1JlU3lfSTRpdmpPdDZMVDJrRXNaeF93UzRZLWxaMUZieFQ?oc=5",
@@ -276,47 +285,29 @@
       "categoryName": "देश"
     },
     {
-      "id": "FTURHQ0dEeGVhcWxYX196a25tbUo4YVpucVFZoc5",
-      "title": "दर्जनों गांवों में किसानों ने ट्रेड डील की प्रतियां जलाईं: भारतीय किसान यूनियन ने अमेरिका-भारत कृषि समझौता ... - Dainik Bhaskar",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWV3VVp1QzdTQzIwQkxseW5DS3g0RnVsUXNISUxSdFZwU2JvTDJSS1lzbFptS0xoLWFnZTZHRE1yZXRGaGFFdXBoakhmMUVLVl81ek45eVFUNWtUZGhFOXl0ZXlHY1R2OWRQaWppa1c1WnlzRktCMjJDRHJxckluZHR3SG4tZnUwYUNnUFVJWkM0Y3BEeHVUN09iY0FtYktESFQ5YXVXNENWbUNKSG8zajJaSEZid0VtNHJyc2RJb3ZkcG5TZXdicms5alBtYmtXbTlLS3YyWEl6RjZrQ0ZySFo4SdIB6AFBVV95cUxNM3FwUnZYLVdVTE56UGQ2QmZqN0pZOFhmM3RWMWRkbTJXRWtibUZrWm4zd3RPdFhOdDAwZmpEOVBwYktRRjBTS215c0FmQ2dOVVZMLWRhR0ZoZmd2QVpXektBU1NUaHZZMnljYWZ0MUlHX3I0RTVCTHZ4TmZQY0M1QkdhcjdLdEp3MVRNSzc1T0Jfb21udk1TOXJheG9SUjBqZG1KVWhPZjJiRGdlb01oVEZPUzdwOVVNNG5rNnZGS0VzaHI4dWNveXRoekJFTURHQ0dEeGVhcWxYX196a25tbUo4YVpucVFZ?oc=5",
-      "source": "Dainik Bhaskar",
-      "published": "2026-12-14T12:34:42+00:00",
-      "category": "farmers",
-      "categoryName": "किसान"
-    },
-    {
-      "id": "jNUFfSEM5c085R3pPNVRwM1dUUlVHSHpKQXc4oc5",
-      "title": "बेगूसराय: भारत-अमेरिका प्रस्तावित व्यापार समझौते के खिलाफ किसान मोर्चा का प्रदर्शन, मसौदे की प्रतियां जलाकर जताया विरोध - Prabhat Khabar",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYXBzWHZUZzRYeEhBQ2x3UUd2cjN4RWY2NlhYeHZsQUpsYjA1Tk02TGNmY3FweVduWGlfMzBHN004bGdpTXJIUG1QVmFmTnJJQ2hSZVVybHlLYVZiUkdUOHoyUXZ3Ri1RemV5WGRLa0Fvb25mQTB1TUdDcjI1aWVUc2l6NGVDbC1GVmRfM1JuUHVjaE5CTU1XOWR2VzRFMzNyVXA3RGVhR0lEZ9IBrwFBVV95cUxPSUZEZ2F1MWM4T1RETU1tb0FWNko1VjJjUGFoRVM0ZlBFU2lQR2VwQnNhVzRwTXVjdGhGTVk1S2pobEpHM2E3ZUh0ZVJRMGN4QnVPOXRNMk1iUTBHNGNvcjd2eEhUcmJuckRiMWJtSktTdWpmZjR3RWoyLVExQ29DTVUxQ1E2SDMteWVOLXQ2eWJrWUZjNUFfSEM5c085R3pPNVRwM1dUUlVHSHpKQXc4?oc=5",
-      "source": "Prabhat Khabar",
-      "published": "2026-12-14T12:12:22+00:00",
-      "category": "farmers",
-      "categoryName": "किसान"
-    },
-    {
-      "id": "TMG8tY1lqVGhEeURDc2N1ZGljY3lfQVZZc253oc5",
-      "title": "हरियाणा की कैबिनेट मंत्री श्रुति चौधरी की कार का एक्सीडेंट, पायलट और पुलिस की कार भी भिड़ी - India TV Hindi",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNM0haUVFlbDdsZVVTTWMzRnB1dnl6QTdKcnVzdGo5ZmtnX3ViTWhkdDYtXzFnN09BTW1jckpWLWhyVmhKYjNlOVY2TnV3MUZ3YWRPcHptLVBOUFRrSElBVEZzNi1ValhFTDVjNGs2Y2lRZWtzZGZtV3Y5SDBEY1czUjZpLS14UFNUOG1BZ2RYTXBUcnoyUlc0M05XSXVXTzhjSlhuQVpOT1VURHlsTy1Eck9tVU1pSkVUa25JME11Sm1tNkhfSTFQMjljTWxKV1MwdEI2NUsyOWxwVEJJYWgzMVZLUjNpMGNveE9yWXJudF9oUXMyQ3lZNjRRVjTSAYICQVVfeXFMTS1ZOUxlUk43SjhVYmVNZVc0cXUzSFc4RWZFN0lVRmJYVWx6dm9vNkRNcXBpOHhtU1hDbVhNYkdMSWl0SWR6UVVtM2F6YzR0UGJURTdRY0JOTG5pSnFtNHJ1T1JUSDJueXdjZ3ZoejAwdkxXU1R0UlVTN05xd3RjeDVaTGpLcWh2aE4wTm5iVzY0bktQMHJkaG0yaVpwcnRKU0pxZzYwSUZkaWpfbUk5dUc0OGF1X2hGSjFCRUxVbDRhbi1MeTQzSThKWlByMl8xb3VFcklQb3FSdThoYk9xZENweWhDZEpTMG8tY1lqVGhEeURDc2N1ZGljY3lfQVZZc253?oc=5",
-      "source": "India TV Hindi",
-      "published": "2026-12-14T11:55:28+00:00",
-      "category": "haryana",
-      "categoryName": "हरियाणा"
-    },
-    {
-      "id": "wZVRvNHBmTnp4c1lhaUFqdnFXRHZUcENxZXo0oc5",
-      "title": "डीएसएसएसबी एमटीएस रिजल्ट 2026 जल्द (DSSSB MTS Result 2026 Soon in Hindi)- डाउनलोड स्टेप्स, लिंक - Careers360",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmRzBoTndwUUkwQmJhUE5NOXFrTk5LcmdCLWFCR2ozR2ZJN0otVWI1MURqMVVBSW85VWVDWERLN192NVpHQTVIM2pJNk0zWERkaEZKT2FXODV4aC1wZVRvNHBmTnp4c1lhaUFqdnFXRHZUcENxZXo0?oc=5",
-      "source": "Careers360",
-      "published": "2026-12-14T06:52:00+00:00",
-      "category": "jobs",
-      "categoryName": "सरकारी नौकरी"
-    },
-    {
       "id": "xINFRVbTBmdmR2V1NWZUFzTXFsR1lJZjZ4Qmcoc5",
       "title": "भारत-कनाडा के बीच ट्रेड डील पर हुई वार्ता की अहम बातें क्या हैं? - BBC",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxNjNzV21QdmZpdjR3QWNNdGt0Q19wZ0pESENCQ25wMVlhQ1JDQ2xsc1Q0OEl0blcwTGVKaWVZcXVhVXk4M2s0czVJWGc4Z2VLX0MxbnZwdW01Ulh50gFiQVVfeXFMTV9fM1BENmNEenZ2UHZuU0tESWJvZHVXMEp0M3ZEd29GY2F2NXhyS1NoQVNaUWpFc2ZucHZTNklLSVBLbG14S2xINFRVbTBmdmR2V1NWZUFzTXFsR1lJZjZ4Qmc?oc=5",
       "source": "BBC",
       "published": "2026-12-14T06:35:10+00:00",
+      "category": "india",
+      "categoryName": "देश"
+    },
+    {
+      "id": "NhREFuNURWWmdqM3pHVXZLMTlwVXNQNk4wd0Eoc5",
+      "title": "आरआरबी पैरामेडिकल भर्ती 2026 (RRB Paramedical Recruitment 2026) - आंसर की (जारी), आपत्ति लिंक - Careers360",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3RBckxWNFp3Q29qSmllRVBYZ28wTUxpTnQ1QUtNU1JnNW5ob3FlTGtVZXViLTFSd3dveWRIdVNiYm5ud2Nwc2FEX1VhOE55QmVoTEQwdVBvVGQxUkdGaGFRSFFvT19sSkwwb3ZHa1VYQURoOUkxbXFBUlRmTS1uZXhtMnZxRjhabHU1b3JLdWE5NFVxX2VaR1N6a0hXdnpVUnpXNTRMZmJYZHM3RERaZFJYZ0NhREFuNURWWmdqM3pHVXZLMTlwVXNQNk4wd0E?oc=5",
+      "source": "Careers360",
+      "published": "2026-12-14T05:18:00+00:00",
+      "category": "jobs",
+      "categoryName": "सरकारी नौकरी"
+    },
+    {
+      "id": "sZjNRWlpvb1FWSHlJemJGRHBIVmZyR0ptUlpRoc5",
+      "title": "Meta Outage: WhatsApp, Instagram और Facebook हुए ठप, भारत समेत कई देशों के यूजर्स परेशान - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPel9pWExrQVZPc3k4dk83dTRINzM1emdPSUVDUnExLWdaOWFMUUdOcmdPTkxGT2NBRWdLWE9JZjZEMFlmb3JOeUtBTnZwd1BsdnhyeVQ4QVg1WVhMSHhodUh4eVFUN3g2TURJajdodEpGQi1fWXRjVzc1YkNkMmRvSE1hVDZ1T3JsTWtxSm5IUFRlNGctU0RIZ0Z1UFVWMjhXVVZCd2RyMWJBMW5pM0I4Tl9xZVJ5UHBKWHQ2eE1HdWFDSV82bDRsZjNRWlpvb1FWSHlJemJGRHBIVmZyR0ptUlpR?oc=5",
+      "source": "Upstox",
+      "published": "2026-12-14T04:56:21+00:00",
       "category": "india",
       "categoryName": "देश"
     },
@@ -328,15 +319,6 @@
       "published": "2026-12-14T04:47:37+00:00",
       "category": "jobs",
       "categoryName": "सरकारी नौकरी"
-    },
-    {
-      "id": "lqTGZka3pSZmlGLUN0bnJMVkR1Zk9sazhxVUEoc5",
-      "title": "भारत की बड़ी उपलब्धि: करीब 50 करोड़ लोगों को गरीबी से बाहर निकालने का दावा, जे.पी. नड्डा ने साझा की विकास की तस्वीर - AIMA Media",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GaWdWVEh5amhWVEFRdFRzUGVKMDRZMG1WTTRZRmhKdi14UzdjZjZNZkdLLUd2dGxibE55LUZfRnRRZDlqTGZka3pSZmlGLUN0bnJMVkR1Zk9sazhxVUE?oc=5",
-      "source": "AIMA Media",
-      "published": "2026-12-13T20:09:00+00:00",
-      "category": "india",
-      "categoryName": "देश"
     },
     {
       "id": "lBWLWVXRUFxS0NMbG9sbV9hUVVTcjkwMzNNTQoc5",
@@ -375,29 +357,29 @@
       "categoryName": "हरियाणा"
     },
     {
-      "id": "CNHlhS3VvbThNdmhmalRRV2xRM1ItanEwTFhJoc5",
-      "title": "'जी राम जी' योजना में 40 लाख जॉब कार्डधारकों को मिला काम, 5 करोड़ श्रमदिवस सृजित कर देश में पांचवें स्थान पर पहुंचा बंगाल - bengal reached fifth place in the country by generating five crore mandays in five months - Jagran",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONV9IZDU1RFUzY29tU0w4YjVqWkMxQWxheTFrQjlxSXByalZRX0RtbWlGV2R4NDIxLXJQeGdhSHowektBRHhPdEJWaWVyamtlX2ZxWUx6cnVHZHdlSzFyOUVvMGhkWTV2NGdlRGR6cHJmOGhyVjk5RkxCdk4yX21GUktGN2E4Yi1XR1VxRkQ4TUxZQ3hQbVB5Y1RTajN2eXRHSUw0OXYxbVVvVndZeUZzVFlseW5LaWhBa0pLZnFEUEFnQ0hCNHlhS3VvbThNdmhmalRRV2xRM1ItanEwTFhJ?oc=5",
-      "source": "Jagran",
-      "published": "2026-12-13T11:04:00+00:00",
-      "category": "schemes",
-      "categoryName": "सरकारी योजनाएँ"
-    },
-    {
-      "id": "1dRV2tTWF9nNGtWUEloRk5RaHVQSklOa0ExZAoc5",
-      "title": "विनेश फोगाट को दिल्ली हाईकोर्ट से मिली राहत! अब हो सकेंगी हरियाणा राज्य कुश्ती ट्रायल के 'वेट-इन' में शामिल - Navbharat Live",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOazU5V29oRlZPaHBwaWZtMmZmdE05MlE4U0tDOUdDUTMza2RySEZhUWdRWHVSUDNvdEJYaDdweWw0YWxyX0RfSlNfcEExTWFVS0tvd1ZuNmE3UEdvNWtSTC0zMU1RWlBNaHo1UTZRSkRKbjhHMW56cVp6X1ZpNnZNRHFuUy1jbXM0ZEE1eksxTEs1dWhNZHFiR2FwbjJFYVprY2k3eDNnSVphMWdQcmVCSXQtUXBxd05jQ3BwU3BqLTJrcHpPZTJNbUs2YjE5UzU5bFZLeHF1NDFhbUnSAegBQVVfeXFMTVNJM0JrQXBlRXZETnVtTUFuOHN1ekF3UW9KUUNEcDVuWFFkMTJYcjl4S3ZLSXRsdzZUZ01oQllhT2hFSjEwWFE0OFFrQWhEcjhrTmRsNUtnS1h1UHlnb3MwQkRUeVljR1VoajJmSmFINkRTaHdqNHo3RjQ2enZGMzNsbTJySGd5R05EWUQ3WHY5QV95Rk56Z0dfU0xzZWdjM1FGcWVSSXVQSlJHQURzQ1FvS3I4OURWNjNZWmRSVkdLU25ZOFd3ODQ2ZDZON1dRV2tTWF9nNGtWUEloRk5RaHVQSklOa0ExZA?oc=5",
-      "source": "Navbharat Live",
-      "published": "2026-12-13T09:16:02+00:00",
-      "category": "haryana",
-      "categoryName": "हरियाणा"
-    },
-    {
       "id": "4UThUUDJqMEtoeWlrRlp2ekVFUm9hRE1QUk5roc5",
       "title": "अकादमिक बैंक ऑफ क्रेडिट और APAAR - Press Information Bureau",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lcGtlMEJVZ0h4VmFkTGNsQXdoclUxUmNKRXgtb3Z3MTZ2WVU0QXQ3UThUSlRXOHFGWmhkdXplTWhNSFB3dEp2ZW1GYjZCRWw1Z1g3WGFJekFicVF4UThUUDJqMEtoeWlrRlp2ekVFUm9hRE1QUk5r?oc=5",
       "source": "Press Information Bureau",
       "published": "2026-12-13T08:08:01+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "1WMWVzbXEwMnBrbFRaU1N6eHpkNm5Mcy1VakEoc5",
+      "title": "सरकारी योजनाओं तक पहुंच आसान, ‘सामाजिक सहायक’ एआई चैटबॉट 22 भाषाओं में करेगा मदद - The CSR Journal",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRHVMN2xzWFByUDBaY2U3VTlRQWZYNjF0RGY4S3JfVllFWVlNSHFoOWtYa2pYT19hX0luMUx5SGNBQXp6S3BTbXZGUmRQb3JoeU5LMkJ6eTFwNW1WMWVzbXEwMnBrbFRaU1N6eHpkNm5Mcy1VakE?oc=5",
+      "source": "The CSR Journal",
+      "published": "2026-12-12T20:40:37+00:00",
+      "category": "schemes",
+      "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "pY0QwMUZBYjUtQzlxcTJHeVZPd2dRU2lFdjc4oc5",
+      "title": "विश्वविद्यालयों की स्वायत्तता से ही शिक्षा और शोध को मिलेगा बढ़ावा: डॉ. माणिकराव सालुंखे - Dainik Hawk",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOTI4T2pBWi1yZi1hZkVoOWM2Y2Vpdk9IOEhqWmQ2SllBMkNaVXJWRy00cElTeThzUEF4SThBMGtGTUdzSXpYOTFpYXBUQVpKUFZpZ0phVWlsUjRTOVhkYkV0OGIzTkNLZTljdWtQbnZRTnNNQ252ZnVWeHlCMDFkXzhQY0RQM0VrVm1aR3FEVFNRdUNTM0owV1p4dGFyV05Fb2x4RXZmZVdDNS1QSWZQRjFGcmtpY0QwMUZBYjUtQzlxcTJHeVZPd2dRU2lFdjc4?oc=5",
+      "source": "Dainik Hawk",
+      "published": "2026-12-12T15:44:36+00:00",
       "category": "education",
       "categoryName": "शिक्षा"
     },
@@ -429,11 +411,20 @@
       "categoryName": "शिक्षा"
     },
     {
-      "id": "HhnZlJvUGF2ZlZjNkVzbHRxWmtRcjFSVnVDdwoc5",
-      "title": "आंगनवाड़ी भर्ती 2026 (anganwadi recruitment 2026 in hindi): यूपी आंगनवाड़ी आवेदन जारी, वेतन, पात्रता - Careers360",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80aEpFcURzZWpQYnNoSmRmel9QUWhDRnFlYVI2TTRHbk9vUXcyWV9xRTFXRms2LTJDSDRTelYyb3NNODBNaUNkdkhQQ0tXQ2ZZc1lpWGhWTTIxZjdUV3lpaDRMOHhnZlJvUGF2ZlZjNkVzbHRxWmtRcjFSVnVDdw?oc=5",
+      "id": "5jVTJMZ1B1Tl9BOTE2WGYzcHhUQnE3ZVZPMUMoc5",
+      "title": "हरियाणा में निपाह वायरस का अलर्ट, तेलंगाना से लौटे तीन लोगों की मौत; ट्रेन में ही बिगड़ी थी तबीयत - NDTV India",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSEFnQmM5NEpFdk1PdlVEejI5QmZiRjF1V0U2TndFQ2cxVy1DaDBtSThqQS04eWJGMnVzandXak9OWjFtZVk4RkFSaUx6WVN0TFc3RndxLUZFYjc1VVd2ZjFrTUJGWlMxSzNzVGVHLVp0ZmlUZU9iS253Y3o2QVd1MG1WOFg1M0NMNk9tanRRc1V3U0hRc0tBUWdSM0N6LVZ4Z2paVU5EbW1kNzRXMUpxbW5jVTJMZ1B1Tl9BOTE2WGYzcHhUQnE3ZVZPMUM?oc=5",
+      "source": "NDTV India",
+      "published": "2026-12-12T05:08:02+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
+    },
+    {
+      "id": "2TjlTU1dLb08xYnA3bkZuajVVZU13RU9SS2Q4oc5",
+      "title": "आईटीआई रिजल्ट 2026 जारी (ITI Result 2026 Out) - एनसीवीटी आईटीआई परिणाम @skillindiadigital.gov.in - Careers360",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyMl90RW9mX0MzRTlibVpLQXNBUGpOMHd6U3ZkVFJQM21xamxVaGlDM21sblZLZE9ZYkNKYS1xTnYtSGpLZ0hyUHhHMGs2TjlTU1dLb08xYnA3bkZuajVVZU13RU9SS2Q4?oc=5",
       "source": "Careers360",
-      "published": "2026-12-12T10:29:00+00:00",
+      "published": "2026-12-12T04:11:00+00:00",
       "category": "jobs",
       "categoryName": "सरकारी नौकरी"
     },
@@ -463,6 +454,15 @@
       "published": "2026-12-11T18:10:57+00:00",
       "category": "schemes",
       "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "LWDlyUTNkakpQNVE2X3d0eFZ3alpQUUdFaU8toc5",
+      "title": "राष्ट्रीय बुलेटिन - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5OW9VdkdyMzBqU1ZkUEx1aEZuZUk2MG84MjlkUS1xLTM0Y2FOT3JVYmZuT1E0TXZCNjZrN2tvOWNBa24zT3hQdnp0T2hLWDlyUTNkakpQNVE2X3d0eFZ3alpQUUdFaU8t?oc=5",
+      "source": "News On AIR",
+      "published": "2026-12-11T14:45:32+00:00",
+      "category": "india",
+      "categoryName": "देश"
     },
     {
       "id": "5d2FtY01Rbmxndm9rU2JKWXY3amc5T1AtbU9noc5",
@@ -528,29 +528,20 @@
       "categoryName": "शिक्षा"
     },
     {
-      "id": "6c2M5ODhyTjJIbmtNZU92RFg4dUIzRjFUdFNvoc5",
-      "title": "सरकारी योजनाओं का बड़ा अपडेट: आयुष्मान भारत और राज्य योजनाएं - jeevanutsahnews.in",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUkhGNGt2alQ1dzVkZDBfcnlDaWR2ZGlHTExacWprOEdsbS1RbGl2MlhHaUsxOUx0RHBkOHZ0TzlMYzZzaWlzOUNCZ09UMDNuQkdRMGJMY3p2LXhlVkE4anU5S3o1VVdIQTlGT1JoQjdCMzlsVkI2Q3FNb0c5cksyT216X2k3S2d6c2M5ODhyTjJIbmtNZU92RFg4dUIzRjFUdFNv?oc=5",
-      "source": "jeevanutsahnews.in",
-      "published": "2026-12-11T05:52:19+00:00",
-      "category": "india",
-      "categoryName": "देश"
-    },
-    {
-      "id": "FB6RF91c2o0cXByanNaaU9VLS1BaVQ1bzZ3dwoc5",
-      "title": "BSEH Exam 2027: हरियाणा बोर्ड 10वीं-12वीं की परीक्षाओं के लिए छात्रों की चेकलिस्ट जारी, त्रुटियां सुधारें - Careers360",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEJ0a3JXdFZFajVCV3NDNkVkRG82azFPUWZldVdNVlFjQU4yd1QtSEV2M1cwd3FCWEkteWJKSndyNGdCWGMzOWZBdTJCN0RCaHRHMkhvYm5PcTFhc0pOc29xb2xOckwzOFpSR2tieHluWkpKemd5NUZGN3pGRU8wTmV2UU43SWdfck1FUXB1OEdVYlgxX2NVc05PZ2ZOUV9CWC1COVV3Y3RKVk9ieXFiMzlSVElsLW0tVEdzV9IBwgFBVV95cUxNMFI5NXlEaG9lRlFOZk9NaUNoUF9EVWN4bkxIdTZJa1pvengtdy12MmJWUW5xSThHdzRSUW91aGg4WEdMR245bUt4Zmo3Nm90S25tRzk1ZXc1NlkyeE1veF9jd3N3WXVRNXZBYXpEMjIxWElPam1sRk1vMk9NV0VFSk12Skk0eHhYUlJMVmdFdXJGX01ZalZyelpmMHlsdVBOaDl3c2dDNFB6RF91c2o0cXByanNaaU9VLS1BaVQ1bzZ3dw?oc=5",
-      "source": "Careers360",
-      "published": "2026-12-10T17:13:57+00:00",
-      "category": "haryana",
-      "categoryName": "हरियाणा"
-    },
-    {
       "id": "FPWEtOd2ljQ3pDcnRpdHA2b0tpVy0tOUtHVmsoc5",
       "title": "BHU: बीएचयू का 106वां दीक्षांत समारोह 12 दिसंबर को, शिक्षा मंत्री प्रल्हाद जोशी होंगे मुख्य अतिथि - Careers360",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbHJLZHN0TkFrREpDUms2bGJoUVdkUHg1eUVjWjRIeDNJYWN4MW9mR1ZUTDNVMTlpNkVZZlFCaTNpanM3Vm53aVA2bDd6dTRFT3pCZlZfVjEtbmtKN3RGa3JhWFQ0c24xSm55VXlVRnN4Q051cmgxdl9wRHQwd2tEdURwaHlwRzlQQTU3M1c4MXFsbmx4WDRVTHRRaURKWndaWndnTUZXYUV1V1Rvcm1iNTZ0ZGRpeFJnRWI3ajN3eEQ0ZHVSSWVqLUNFSEd5aDRKbmYwaFhDdVh0SHl6WmgxSmVJWmo4aFFwLVHSAe8BQVVfeXFMUFk5SzR2NjRqWG50SDVJVmdNVFRUVmVSbEo1VXc4SGJvYWZYVmJjWTkxSWNZWURieXBFTnNoenlMUmlURGNPWXBOUi1MY2VmUk9kbTVCalk3VV9zSHRyRUN5VF9nQ1IxMEctZ21oV3BIam54YjBUQ2R3U09COWpZbmlzWkNEV1RnbGhlb1F3YU5pRTZwN1lpLVRkZTVobEs0aDh3Rkh6QXV3MUFCMkZwLVF5ZVhaN29lZzlVQkREZTgzSEc0SllEbnhPdlQ1amU0c3hObGFPWEtOd2ljQ3pDcnRpdHA2b0tpVy0tOUtHVms?oc=5",
       "source": "Careers360",
       "published": "2026-12-10T13:32:02+00:00",
+      "category": "education",
+      "categoryName": "शिक्षा"
+    },
+    {
+      "id": "NSTTFpMXdpTC1PN2NDNnktak43bXlPT21MSXgoc5",
+      "title": "एचपीयू शिमला: 23 दिसंबर से शुरू होंगी बीएड की परीक्षाएं, दो सत्रों में 5 जनवरी तक चलेंगी, डेटशीट जारी - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObl9zNFh5MWZlSDI3WXY2Y3lsQy1ObVRSZUU0azZXNVJlX0VRTUh4UWI1R3p0bGEyRExQclJyenJLVXNrZEVmbjBreDNuTXBqRGVyM3owcXYtM2RxMk8yUElyeWxXVGtDOEZpSEo3SEZaU1VEc1VQeDEzZ0lQOTZvY1pCbkYwN2RVNkEzNWNIMXBRTDE1U0VQS3JvNWhhSzJJaWFEaGNLaFNlamh0VTVjeDRkckNJUUZWYkNBRnM4NEJCVXlIWV9tV3JYNGNPd1JHYUs0V3dzVmlfRW9uWkN1cl90cEhzZTN4OVhvR01mMnpIUTjSAfgBQVVfeXFMTW5mT1VxWld6blJuaUk5dFJjZmpHM2p6QVFrZ3JYN1MxOFUwU2VCaUtjN1pxOWRTWWw3bzU5TFFNRUdtLWgyT2N0dGo2RkZlOEtENGwwUDc1V2tGNzZVLVNJYllCTXd4QzFjZFAyODZ4NzBuekF1aUtsRVg0cHdTT1hyVTA4a29meTNITDhfMlJzUGdPaXMtRUFFUE9qaVQybFJyb0NYc2ktWGZIdThQTGlITV84dnM4dnkzemJ4ZUpMOWIyNjEzM2lST3BQTjBnR1ctNUloV1AzaWhPZDNSTTFpMXdpTC1PN2NDNnktak43bXlPT21MSXg?oc=5",
+      "source": "Amar Ujala",
+      "published": "2026-12-10T12:39:14+00:00",
       "category": "education",
       "categoryName": "शिक्षा"
     },
@@ -589,6 +580,15 @@
       "published": "2026-12-10T08:51:57+00:00",
       "category": "schemes",
       "categoryName": "सरकारी योजनाएँ"
+    },
+    {
+      "id": "XLWFtR3NDb0hLRDJTVkpSd0QzdFByOThNakNRoc5",
+      "title": "Sonipat News: अब दूर नहीं दिल्ली मेट्रो का सफर, कुंडली-नाथूपुर में लगे स्टेशन के बोर्ड - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNXVtZnRsSW1Ja29fRi1LcHo4RjBZMURCdWtjdnNadkl3S245RWNteUNTZllZem9VYnFsTVhLZ2RPNkg2dDZvcnRBaW9mQVh4ektjclJFUE5UWC03UEtueHNRUXBRUkRYejR6clNyU0ktMldhZ2NYYVJudGVjX0RnVlR2UHZscktyakVwMmNNQnZqWjgwdm51TzJPaUd4eVk1UnpGOWkycW5jNG52WUsxV1JWTmdmZ0RQRHpNVmxvRW1zVzdkVWJ1cHE0bWF4M2llN2dIOHdYbDHSAd4BQVVfeXFMT0xoRW9uWk5SVU9weEZiNnN3ZXBrNE03dS1IOHBRR3ZFaVhhY1htbUxxWkRGendyMmlJX1VPUXFkdGlvWHFLUHdVYjFIZUthQjdmSDJNVmF5ZXBEa29xS2kyeS1aWk9XYTNlTVFaSkl6ZWFfRnYyUzFLZm5PRnJ2d055UWRiTFhEbXp4eHZhRVJRbEoySHBMcVJSaVhXeENjcm1SbURCOER4NGRRdzhPSTRtQ3lONlRFVno4a25vcmRTamNXLWFtR3NDb0hLRDJTVkpSd0QzdFByOThNakNR?oc=5",
+      "source": "Amar Ujala",
+      "published": "2026-12-09T20:30:27+00:00",
+      "category": "haryana",
+      "categoryName": "हरियाणा"
     },
     {
       "id": "g1eEdOelJielhVbG1NSnZCVjA5aEFqZVdYeWsoc5",
