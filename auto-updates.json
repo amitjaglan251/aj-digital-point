@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T15:49:03+00:00",
+  "generated_at": "2026-12-25T09:14:43+00:00",
   "description": "Automatically detected links from configured official websites. These are leads; read the original notice before acting.",
-  "total_new_links_this_run": 70,
+  "total_new_links_this_run": 64,
   "sources_checked": 182,
   "sources_configured": 184,
   "sources_disabled": 2,
@@ -9,12 +9,21 @@
   "sources_failed": 95,
   "updates": [
     {
+      "source": "Haryana Staff Selection Commission — Advertisements / Recruitment Notices",
+      "source_url": "https://www.hssc.gov.in/advertisement",
+      "category": "Haryana Jobs / Official Advertisements / Results",
+      "title": "Official source page updated: Haryana Staff Selection Commission — Advertisements / Recruitment Notices",
+      "url": "https://www.hssc.gov.in/advertisement",
+      "detected_at": "2026-12-25T09:14:43+00:00",
+      "type": "page-change"
+    },
+    {
       "source": "National Testing Agency",
       "source_url": "https://nta.ac.in/",
       "category": "Admissions / Exams / Results",
       "title": "Official source page updated: National Testing Agency",
       "url": "https://nta.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -23,7 +32,7 @@
       "category": "Higher Education Notices",
       "title": "Official source page updated: University Grants Commission",
       "url": "https://www.ugc.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -32,7 +41,7 @@
       "category": "Haryana Admissions",
       "title": "Official source page updated: Department of Higher Education Haryana",
       "url": "https://highereduhry.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -41,7 +50,7 @@
       "category": "University Results",
       "title": "Official source page updated: Bharathiar University Results",
       "url": "https://b-u.ac.in/143/results",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -50,7 +59,7 @@
       "category": "Haryana Board Results / Notices / Admit Cards",
       "title": "Official source page updated: Board of School Education Haryana (BSEH) — Recent News / Results / Admit Cards — official source",
       "url": "https://bseh.org.in/recent-news",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -59,7 +68,7 @@
       "category": "Board / Entrance Results / Notices",
       "title": "Official source page updated: Other State Boards — Official Results Gateway — official source",
       "url": "https://boardresults.education.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -68,16 +77,8 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: Chaudhary Devi Lal University (CDLU), Sirsa — official source",
       "url": "https://cdlu.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
-    },
-    {
-      "source": "Chaudhary Devi Lal University (CDLU), Sirsa — official source",
-      "source_url": "https://cdlu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "Notification regarding Coordinator of the Department of Nursing, CDLU, Sirsa- 22.12.26",
-      "url": "https://cdlu.ac.in/assets/admin/miscellaneous/Notification(Coordinator) (1).pdf",
-      "detected_at": "2026-12-24T15:49:03+00:00"
     },
     {
       "source": "Central University of Haryana — official source",
@@ -85,7 +86,7 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: Central University of Haryana — official source",
       "url": "https://www.cuh.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -94,7 +95,7 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: Bhagat Phool Singh Mahila Vishwavidyalaya (BPSMV) — official source",
       "url": "https://www.bpsmvedp.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -103,7 +104,7 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: Indira Gandhi University, Meerpur (IGU) — official source",
       "url": "https://igu.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -112,7 +113,7 @@
       "category": "Board / Entrance Results / Notices",
       "title": "Official source page updated: Haryana State Board of Technical Education (HSBTE) — official source",
       "url": "https://hsbte.org.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -121,7 +122,7 @@
       "category": "Board / Entrance Results / Notices",
       "title": "Official source page updated: NIOS — Secondary & Senior Secondary Results — official source",
       "url": "https://results.nios.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -130,7 +131,7 @@
       "category": "Board / Entrance Results / Notices",
       "title": "Official source page updated: PSEB — Matriculation & Senior Secondary — official source",
       "url": "https://www.pseb.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -139,7 +140,16 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: University of Delhi — UG/PG Semester Results — official source",
       "url": "https://www.du.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
+      "type": "page-change"
+    },
+    {
+      "source": "Panjab University, Chandigarh — official source",
+      "source_url": "https://puchd.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Official source page updated: Panjab University, Chandigarh — official source",
+      "url": "https://puchd.ac.in/",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -148,7 +158,7 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: Punjabi University, Patiala — official source",
       "url": "https://www.punjabiuniversity.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -157,7 +167,7 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: Jamia Millia Islamia — Examination Results — official source",
       "url": "https://www.jmi.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -166,7 +176,7 @@
       "category": "Board / Entrance Results / Notices",
       "title": "Official source page updated: Meghalaya Board (MBOSE) — SSLC & HSSLC — official source",
       "url": "https://www.mbose.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -175,16 +185,8 @@
       "category": "Board / Entrance Results / Notices",
       "title": "Official source page updated: Mizoram Board (MBSE) — HSLC & HSSLC — official source",
       "url": "https://www.mbse.edu.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
-    },
-    {
-      "source": "Mizoram Board (MBSE) — HSLC & HSSLC — official source",
-      "source_url": "https://www.mbse.edu.in/",
-      "category": "Board / Entrance Results / Notices",
-      "title": "NOTICE -Common Question Examinations, 2027",
-      "url": "https://www.mbse.edu.in/wp-content/uploads/2026/11/Common-Question-Examinations-2027-Notice.pdf",
-      "detected_at": "2026-12-24T15:49:03+00:00"
     },
     {
       "source": "NBSE — HSLC & HSSLC Results — official source",
@@ -192,16 +194,8 @@
       "category": "Board / Entrance Results / Notices",
       "title": "Official source page updated: NBSE — HSLC & HSSLC Results — official source",
       "url": "https://nbsenl.edu.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
-    },
-    {
-      "source": "NBSE — HSLC & HSSLC Results — official source",
-      "source_url": "https://nbsenl.edu.in/",
-      "category": "Board / Entrance Results / Notices",
-      "title": "PM-USP Central Sector Scheme of Scholarship for College and University student (CSSS) 27-11-2026 • Head Of Institution Notification",
-      "url": "https://nbsenl.edu.in/cms/document/604/notifications",
-      "detected_at": "2026-12-24T15:49:03+00:00"
     },
     {
       "source": "Education Department, Sikkim — Board Results — official source",
@@ -209,16 +203,7 @@
       "category": "Board / Entrance Results / Notices",
       "title": "Official source page updated: Education Department, Sikkim — Board Results — official source",
       "url": "https://education.sikkim.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
-      "type": "page-change"
-    },
-    {
-      "source": "Arunachal Pradesh — School Examination Updates — official source",
-      "source_url": "https://apdhte.nic.in/",
-      "category": "University Results / Notices",
-      "title": "Official source page updated: Arunachal Pradesh — School Examination Updates — official source",
-      "url": "https://apdhte.nic.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -227,16 +212,8 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: University of Lucknow — Results — official source",
       "url": "https://www.lkouniv.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
-    },
-    {
-      "source": "University of Lucknow — Results — official source",
-      "source_url": "https://www.lkouniv.ac.in/",
-      "category": "University Results / Notices",
-      "title": "Leftover Practical exam schedule [ Notice ]",
-      "url": "https://www.lkouniv.ac.in/site/writereaddata/UploadNews/pdf/C_202612241604358842.pdf",
-      "detected_at": "2026-12-24T15:49:03+00:00"
     },
     {
       "source": "University of Lucknow — Examination Notices & Results — official source",
@@ -244,16 +221,7 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: University of Lucknow — Examination Notices & Results — official source",
       "url": "https://www.lkouniv.ac.in/en/news?Newslistslug=en-examination-schedule&cd=OAA1AA%3D%3D",
-      "detected_at": "2026-12-24T15:49:03+00:00",
-      "type": "page-change"
-    },
-    {
-      "source": "Chaudhary Charan Singh University (CCSU), Meerut — official source",
-      "source_url": "https://www.ccsuniversity.ac.in/",
-      "category": "University Results / Notices",
-      "title": "Official source page updated: Chaudhary Charan Singh University (CCSU), Meerut — official source",
-      "url": "https://www.ccsuniversity.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -262,8 +230,65 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: Allahabad University — Examination Results — official source",
       "url": "https://www.allduniv.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Official source page updated: University of Rajasthan, Jaipur — official source",
+      "url": "https://www.uniraj.ac.in/",
+      "detected_at": "2026-12-25T09:14:43+00:00",
+      "type": "page-change"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Regarding the Annual Progress Report for the year 2026-27",
+      "url": "https://www.uniraj.ac.in/circular/notice/10176-24-12-2026.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Information Regarding the list of provisionally selected players for the All India Inter-University Shooting 10 mtr. Pistol and Rifle Shooting (Men/Women) Team 2026.",
+      "url": "https://www.uniraj.ac.in/circular/notice/2093-24-12-2026.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Information Regarding the list of provisionally selected players for the All India Inter-University Shooting 25 mtr. and 50 mtr. Pistol and Rifle Shooting (Men/Women) Team 2026.",
+      "url": "https://www.uniraj.ac.in/circular/notice/2995-24-12-2026.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "National Symposium on Emerging Frontiers in Nano, Bio-Info, Cogno and Artificial Intelligence \"Convergence2026\" on 28�29 November 2026 at University of Rajasthan, Jaipur",
+      "url": "https://www.uniraj.ac.in/circular/notice/symp-cct-19-11.26.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Admission Notification regarding admission to the Doctor of Science (D.Sc.)/ Doctor of Literature (D.Litt.) degree programs for the 2026-27 admission session, beginning November 12, 2026, Research Section, UoR, Jaipur.",
+      "url": "https://www.uniraj.ac.in/circular/notice/2584-29.10.2026.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "advertisement for the recruitment of a Project Assistant under the ANRF (erstwhile SERB) sponsored research project (SUR/2022/003056), Department of Botany, University of Rajasthan, Jaipur",
+      "url": "https://www.uniraj.ac.in/circular/notice/Advertisement_for_PA-26.11.26.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
@@ -271,7 +296,7 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: University of Rajasthan, Jaipur — official source",
       "url": "https://result.uniraj.ac.in/index.php",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -279,96 +304,96 @@
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.A. (HONS) PART-III EXAM.-2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=tpfOxNEcfbVleehRsFV7LW9uS2NrakdVb0NzVQ==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=cMCJls/WzNHM8A/iIrNVMEt0Skc0bGlzcWttRQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B. Com. Part-III - 2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=sq9eTpl2KeaxFuO8A8RZKFU5Vm9SRWVTMmVTRQ==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=FzskHsIacMVy0EZYJ1Bc0HBLUW1OTC82SG9uVA==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.A. PART-III EXAM.-2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=CGCplrmRszs3kfav7cLUsHN4bW5Xc0xqckw5Mg==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=wIuIOjpJZFuS1Z3sa+kueFFYczJiRU5WWXg4WQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.SC. (HONS) PART-III EXAM.-2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=lXmFKq6Ab/dR8FD5PBclGXppN0tKT2N6dFZTQw==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=mpE7Cg7qqLq8YjURNCejG0ExRGRnK25adVVNSg==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.Sc. Part-III - 2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=ehyDDeb4J2kzNyBnRYNmZDYyMkEyaFgxZHVnWA==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=9SxOYeVdZZ6YnvEgVSzRNmNENU9kZmhDbG1BaQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "BA PART-III (Deaf & Dumb)-EXAM.-2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=SUG/a6i/OcJgNSqPfA817m53Nk9RTUNNUXdscg==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=y3T/wsDYPDRCWcUXqkaOGzNUdFY5U09qdEJpcA==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.A. LL.B. (HONS) IV SEM (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=I8EDA3OGkhuYDnyFTO1pS2U1UGhwSE9Mb09seg==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=BO3l+YsXmpKfOkcBURlmzklwQ3phZUZtWHpjSQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.A. LL.B. (HONS) II SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=ubDjDoQpEPtfK0iuFqL2sFE1SmlyRG1FeU5hKw==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=IXmog/8V8K1zrnBFBnyhe2llSWQwb09VdE9rYw==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.A. LL.B. (HONS) VI SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=X8U55iW8fdb3O/MZbgDmalJPMTZlNmpaQ0Y1ag==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=7yiD2/Ex/Z17yBG1gYy/+G1jSGh1RWpWakhlWQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.A. LL.B. (HONS) VIII SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=uSaFCdPDHlUFTujVlIZ9uzlZNE1QNXV6cFhrWg==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=F6344dksZFe57KMdQkXMN2VCM3dGV2NpbWpscA==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.A. LL.B. (HONS) X SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=LeAzZYockoJacI0xaFhl+zk0MGp0RjNzTzFDTQ==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=Z4GcQIZdA1S1c5AdTwzDClZJNG9qRy9nVUpLcw==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
       "category": "University Results / Notices",
       "title": "B.A. LL.B. IV SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=z8NWf7atDwvW9840Nj83wTRwN2xKMEs5bTAveA==",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "url": "https://result.uniraj.ac.in/index.php?rid=4QvA3GEc8u0YgWAVMsvcezh5ZFhKdjExMWtRUw==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "Rani Durgavati Vishwavidyalaya (RDVV), Jabalpur — official source",
@@ -376,66 +401,25 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: Rani Durgavati Vishwavidyalaya (RDVV), Jabalpur — official source",
       "url": "https://rdunijbpin.org/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
-      "source": "Savitribai Phule Pune University (SPPU) — official source",
-      "source_url": "https://onlineresults.unipune.ac.in/Result/Dashboard/Default",
+      "source": "JNTU Hyderabad (JNTUH) — Results — official source",
+      "source_url": "https://jntuh.ac.in/",
       "category": "University Results / Notices",
-      "title": "Official source page updated: Savitribai Phule Pune University (SPPU) — official source",
-      "url": "https://onlineresults.unipune.ac.in/Result/Dashboard/Default",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "title": "Official source page updated: JNTU Hyderabad (JNTUH) — Results — official source",
+      "url": "https://jntuh.ac.in/",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
-      "source": "Visvesvaraya Technological University (VTU) — official source",
-      "source_url": "https://vtu.ac.in/",
+      "source": "University of Madras — UG/PG Results — official source",
+      "source_url": "https://www.unom.ac.in/",
       "category": "University Results / Notices",
-      "title": "Official source page updated: Visvesvaraya Technological University (VTU) — official source",
-      "url": "https://vtu.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
-      "type": "page-change"
-    },
-    {
-      "source": "Visvesvaraya Technological University (VTU) — official source",
-      "source_url": "https://vtu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "NOTIFICATION – Schedule of Events for Dec.2026/Jan.2027 Examinations for the ELIGIBLE candidates -reg.",
-      "url": "https://vtu.ac.in/2026/12/42371/",
-      "detected_at": "2026-12-24T15:49:03+00:00"
-    },
-    {
-      "source": "Visvesvaraya Technological University (VTU) — official source",
-      "source_url": "https://vtu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "Time Table for Theory and Practical Examinations for PGDISH programme for the academic year 2025-2026 of BIISM course.",
-      "url": "https://vtu.ac.in/2026/12/42368/",
-      "detected_at": "2026-12-24T15:49:03+00:00"
-    },
-    {
-      "source": "Visvesvaraya Technological University (VTU) — official source",
-      "source_url": "https://vtu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "Time Table for only Eligible Students of B.Sc. (Interior Design) – III Semester, Semester End Examination, Dec.2026/Jan.2027",
-      "url": "https://vtu.ac.in/2026/12/42365/",
-      "detected_at": "2026-12-24T15:49:03+00:00"
-    },
-    {
-      "source": "Visvesvaraya Technological University (VTU) — official source",
-      "source_url": "https://vtu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "CIRCULAR – Revised Time Table for V-Semester of B.Planning Examinations, Dec.2026/Jan.2027",
-      "url": "https://vtu.ac.in/2026/12/42362/",
-      "detected_at": "2026-12-24T15:49:03+00:00"
-    },
-    {
-      "source": "University of Kerala — Examination Results — official source",
-      "source_url": "https://www.keralauniversity.ac.in/",
-      "category": "University Results / Notices",
-      "title": "Official source page updated: University of Kerala — Examination Results — official source",
-      "url": "https://www.keralauniversity.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "title": "Official source page updated: University of Madras — UG/PG Results — official source",
+      "url": "https://www.unom.ac.in/",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -444,16 +428,25 @@
       "category": "University Results / Notices",
       "title": "Official source page updated: Shivaji University, Kolhapur — Merit & Rank Lists — official source",
       "url": "https://www.unishivaji.ac.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
-      "source": "National Career Service — Government job portal",
-      "source_url": "https://www.ncs.gov.in/",
-      "category": "Government + Private Jobs",
-      "title": "Official source page updated: National Career Service — Government job portal",
-      "url": "https://www.ncs.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "source": "Haryana Staff Selection Commission — Public Notices / Answer Keys / Results",
+      "source_url": "https://www.hssc.gov.in/index.php/publicNotice",
+      "category": "Haryana Jobs / Public Notices / Answer Keys / Results",
+      "title": "Official source page updated: Haryana Staff Selection Commission — Public Notices / Answer Keys / Results",
+      "url": "https://www.hssc.gov.in/index.php/publicNotice",
+      "detected_at": "2026-12-25T09:14:43+00:00",
+      "type": "page-change"
+    },
+    {
+      "source": "Haryana Staff Selection Commission — Official Home / CET / Recruitment / Results",
+      "source_url": "https://hssc.gov.in/",
+      "category": "Haryana CET / HSSC Jobs / Admit Cards / Answer Keys / Results",
+      "title": "Official source page updated: Haryana Staff Selection Commission — Official Home / CET / Recruitment / Results",
+      "url": "https://hssc.gov.in/",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -462,7 +455,7 @@
       "category": "Private Jobs / Employer Careers",
       "title": "Official source page updated: Wipro Careers",
       "url": "https://careers.wipro.com/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -471,16 +464,7 @@
       "category": "State / UT Government Jobs / Recruitment Notifications",
       "title": "Official source page updated: Kerala Public Service Commission",
       "url": "https://www.keralapsc.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
-      "type": "page-change"
-    },
-    {
-      "source": "Nagaland Public Service Commission",
-      "source_url": "https://npsc.nagaland.gov.in/",
-      "category": "State / UT Government Jobs / Recruitment Notifications",
-      "title": "Official source page updated: Nagaland Public Service Commission",
-      "url": "https://npsc.nagaland.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -489,7 +473,7 @@
       "category": "State / UT Government Jobs / Recruitment Notifications",
       "title": "Official source page updated: Odisha Public Service Commission",
       "url": "https://opsc.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -498,24 +482,24 @@
       "category": "State / UT Government Jobs / Recruitment Notifications",
       "title": "Official source page updated: Uttar Pradesh Public Service Commission",
       "url": "https://uppsc.up.nic.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
       "source": "Uttar Pradesh Public Service Commission",
       "source_url": "https://uppsc.up.nic.in/",
       "category": "State / UT Government Jobs / Recruitment Notifications",
-      "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),..",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "title": "GENERAL NOTICE",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZfY/PVPnkJy",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "Uttar Pradesh Public Service Commission",
       "source_url": "https://uppsc.up.nic.in/",
       "category": "State / UT Government Jobs / Recruitment Notifications",
-      "title": "24 Jan 2027 RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY), ASSISTANT PROFESSOR ANESTHESIOLOGY, S-08/45",
-      "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdVM8EvZkNeAb",
-      "detected_at": "2026-12-24T15:49:03+00:00"
+      "title": "25 Jan 2027 GENERAL NOTICE",
+      "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdW/zsP+Unt/E",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "source": "Delhi Subordinate Services Selection Board",
@@ -523,7 +507,7 @@
       "category": "State / UT Government Jobs / Recruitment Notifications",
       "title": "Official source page updated: Delhi Subordinate Services Selection Board",
       "url": "https://dsssb.delhi.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -532,7 +516,7 @@
       "category": "State / UT Government Jobs / Recruitment Notifications",
       "title": "Official source page updated: Lakshadweep Administration Recruitment",
       "url": "https://lakshadweep.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -541,24 +525,7 @@
       "category": "State / UT Government Jobs / Recruitment Notifications",
       "title": "Official source page updated: Dadra and Nagar Haveli and Daman and Diu Administration Recruitment",
       "url": "https://ddd.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
-      "type": "page-change"
-    },
-    {
-      "source": "Dadra and Nagar Haveli and Daman and Diu Administration Recruitment",
-      "source_url": "https://ddd.gov.in/",
-      "category": "State / UT Government Jobs / Recruitment Notifications",
-      "title": "Department of Social Welfare / Women and Child Development : Advertisement of the various post on short term contract basis",
-      "url": "https://ddd.gov.in/notice/department-of-social-welfare-women-and-child-development-advertisement-of-the-various-post-on-short-term-contract-basis/",
-      "detected_at": "2026-12-24T15:49:03+00:00"
-    },
-    {
-      "source": "Employment News — Government of India",
-      "source_url": "https://employmentnews.gov.in/",
-      "category": "Central / State Government Recruitment",
-      "title": "Official source page updated: Employment News — Government of India",
-      "url": "https://employmentnews.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -567,25 +534,7 @@
       "category": "Banking Jobs / Recruitment",
       "title": "Official source page updated: SBI Careers",
       "url": "https://sbi.co.in/web/careers",
-      "detected_at": "2026-12-24T15:49:03+00:00",
-      "type": "page-change"
-    },
-    {
-      "source": "India Post — Recruitment",
-      "source_url": "https://indiapost.gov.in/",
-      "category": "Postal Department Recruitment",
-      "title": "Official source page updated: India Post — Recruitment",
-      "url": "https://indiapost.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
-      "type": "page-change"
-    },
-    {
-      "source": "Haryana School Education Department",
-      "source_url": "https://schooleducationharyana.gov.in/",
-      "category": "Haryana Teacher / Education Recruitment",
-      "title": "Official source page updated: Haryana School Education Department",
-      "url": "https://schooleducationharyana.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     },
     {
@@ -594,16 +543,8 @@
       "category": "Haryana Health / Medical Recruitment",
       "title": "Official source page updated: Haryana Health Department",
       "url": "https://haryanahealth.gov.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
-    },
-    {
-      "source": "Haryana Health Department",
-      "source_url": "https://haryanahealth.gov.in/",
-      "category": "Haryana Health / Medical Recruitment",
-      "title": "Regarding Pwd category of Medical doctors 450 biometric",
-      "url": "https://haryanahealth.gov.in/notice/regarding-pwd-category-of-medical-doctors-450-biometric/",
-      "detected_at": "2026-12-24T15:49:03+00:00"
     },
     {
       "source": "Haryana Power Utilities",
@@ -611,156 +552,20 @@
       "category": "Haryana Power / Engineer / Technical Recruitment",
       "title": "Official source page updated: Haryana Power Utilities",
       "url": "https://www.hpgcl.org.in/",
-      "detected_at": "2026-12-24T15:49:03+00:00",
+      "detected_at": "2026-12-25T09:14:43+00:00",
+      "type": "page-change"
+    },
+    {
+      "source": "Haryana Forest Department",
+      "source_url": "https://haryanaforest.gov.in/",
+      "category": "Haryana Forest / Field Staff Recruitment",
+      "title": "Official source page updated: Haryana Forest Department",
+      "url": "https://haryanaforest.gov.in/",
+      "detected_at": "2026-12-25T09:14:43+00:00",
       "type": "page-change"
     }
   ],
   "all_updates": [
-    {
-      "source": "Gurugram University — official source",
-      "source_url": "https://gurugramuniversity.ac.in/",
-      "category": "University Results / Notices",
-      "title": "Re-Evaluation Result of Exams held in December 2025 January 2026 Notification No. 2601-27 2026-11-20",
-      "url": "https://gurugramuniversity.ac.in/Notice/Re-evaluation result of exams held in december-2025 january 2026 notification no. 2601-27.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Gurugram University — official source",
-      "source_url": "https://gurugramuniversity.ac.in/",
-      "category": "University Results / Notices",
-      "title": "Sessional exmination Date Sheet sessional B. Pharm 2026-11-20",
-      "url": "https://gurugramuniversity.ac.in/Notice/Date Sheet sessional B. Pharm.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Indira Gandhi University, Meerpur (IGU) — official source",
-      "source_url": "https://igu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "20-11-2026 : LL.B. 3 years practical examiner list. (UG/PG)",
-      "url": "https://igu.ac.in//storage/1720/DOC-20261115-WA0020.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Indira Gandhi University, Meerpur (IGU) — official source",
-      "source_url": "https://igu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "20-11-2026 : Panel of Practical Examiners - PG course in Biotechnology (PG)",
-      "url": "https://igu.ac.in//storage/1717/M.Sc.-Biotech_Practical-Examiners-Panel-2026.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Indira Gandhi University, Meerpur (IGU) — official source",
-      "source_url": "https://igu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "20-11-2026 : Panel of Practical Examiners - UG Biotechnology (UG)",
-      "url": "https://igu.ac.in//storage/1716/UG-Biotech_Practical-Examiners-Panel-2026.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Indira Gandhi University, Meerpur (IGU) — official source",
-      "source_url": "https://igu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "20-11-2026 : Panel of Practical Examiners - Economics (PG)",
-      "url": "https://igu.ac.in//storage/1715/Panel-of-Experts.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Indira Gandhi University, Meerpur (IGU) — official source",
-      "source_url": "https://igu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "20-11-2026 : UG Programme in the subject of Mathematics Panel of Practical Examiners (UG)",
-      "url": "https://igu.ac.in//storage/1711/UG-Programme-in-the-Subject-Mathematics-Practical-of-Examiners.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Indira Gandhi University, Meerpur (IGU) — official source",
-      "source_url": "https://igu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "20-11-2026 : Panel of Practical Examiners 2026-27 Department of Psychology (PG)",
-      "url": "https://igu.ac.in//storage/1710/Panel-of-Examiners-2026-27-Department-of-Psychology.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Indira Gandhi University, Meerpur (IGU) — official source",
-      "source_url": "https://igu.ac.in/",
-      "category": "University Results / Notices",
-      "title": "19-11-2026 : Panel of External Practical Examination of BCA, B.Sc. (CS) & other UG Course (UG)",
-      "url": "https://igu.ac.in//storage/1709/Panel-of-External-Practical-Examination-of-BCA,-BSc(Computer-Science)-and-other-UG-courses.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Maharashtra State Board — SSC & HSC — official source",
-      "source_url": "https://mahahsscboard.in/",
-      "category": "Board / Entrance Results / Notices",
-      "title": "Official source page updated: Maharashtra State Board — SSC & HSC — official source",
-      "url": "https://mahahsscboard.in/",
-      "detected_at": "2026-11-20T20:14:22+00:00",
-      "type": "page-change"
-    },
-    {
-      "source": "University of Lucknow — Results — official source",
-      "source_url": "https://www.lkouniv.ac.in/",
-      "category": "University Results / Notices",
-      "title": "Ph. D. Merit List",
-      "url": "https://www.lkouniv.ac.in/en/article/phd-merit-list-2026",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "Allahabad University — Examination Results — official source",
-      "source_url": "https://www.allduniv.ac.in/",
-      "category": "University Results / Notices",
-      "title": "20 Nov 2026 Notice for Teachers, officers, and staff whose children/wards are appearing in the University or College Exams",
-      "url": "https://www.allduniv.ac.in/public/upload/news/Wards to avoid from exam confidential work, 20.11.2026.pdf",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "University of Rajasthan, Jaipur — official source",
-      "source_url": "https://result.uniraj.ac.in/index.php",
-      "category": "University Results / Notices",
-      "title": "M.A. (Final) ENGLISH 2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=jrvikho93hc7s6Ghy8lkBEFZVnJiVGFyeUl6SQ==",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "University of Rajasthan, Jaipur — official source",
-      "source_url": "https://result.uniraj.ac.in/index.php",
-      "category": "University Results / Notices",
-      "title": "M.A. (FINAL) DRAWING AND PAINTING 2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=TcjSuhcLn6cedTFBnRECYzhTeHFYc2ZIeWhCOQ==",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "University of Rajasthan, Jaipur — official source",
-      "source_url": "https://result.uniraj.ac.in/index.php",
-      "category": "University Results / Notices",
-      "title": "M.A. (FINAL) ECONOMICS 2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=G+9pa5JokkUm7Sh6hW6PU21GK1pDNUViZDFGKw==",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "University of Rajasthan, Jaipur — official source",
-      "source_url": "https://result.uniraj.ac.in/index.php",
-      "category": "University Results / Notices",
-      "title": "M.A. (Final) HINDI 2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=KP7Cd16ehICg3FggSrSSHU1ZdStZcWxnWXRXQQ==",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "University of Rajasthan, Jaipur — official source",
-      "source_url": "https://result.uniraj.ac.in/index.php",
-      "category": "University Results / Notices",
-      "title": "M.A. (FINAL) INDIAN MUSIC 2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=Es2Us5IYZL2jiT2qcrOrTkFITGhUejBaR0xncg==",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
-    {
-      "source": "University of Rajasthan, Jaipur — official source",
-      "source_url": "https://result.uniraj.ac.in/index.php",
-      "category": "University Results / Notices",
-      "title": "M.A. (Final) SANSKRIT 2026 (Reval.)",
-      "url": "https://result.uniraj.ac.in/index.php?rid=pFg86Wt2AlCW9y8Yrvu6knNtcUtrVmd2VXdoRg==",
-      "detected_at": "2026-11-20T20:14:22+00:00"
-    },
     {
       "source": "University of Rajasthan, Jaipur — official source",
       "source_url": "https://result.uniraj.ac.in/index.php",
@@ -24696,6 +24501,150 @@
       "title": "Regarding Pwd category of Medical doctors 450 biometric",
       "url": "https://haryanahealth.gov.in/notice/regarding-pwd-category-of-medical-doctors-450-biometric/",
       "detected_at": "2026-12-24T15:49:03+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Regarding the Annual Progress Report for the year 2026-27",
+      "url": "https://www.uniraj.ac.in/circular/notice/10176-24-12-2026.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Information Regarding the list of provisionally selected players for the All India Inter-University Shooting 10 mtr. Pistol and Rifle Shooting (Men/Women) Team 2026.",
+      "url": "https://www.uniraj.ac.in/circular/notice/2093-24-12-2026.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Information Regarding the list of provisionally selected players for the All India Inter-University Shooting 25 mtr. and 50 mtr. Pistol and Rifle Shooting (Men/Women) Team 2026.",
+      "url": "https://www.uniraj.ac.in/circular/notice/2995-24-12-2026.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://www.uniraj.ac.in/",
+      "category": "University Results / Notices",
+      "title": "Admission Notification regarding admission to the Doctor of Science (D.Sc.)/ Doctor of Literature (D.Litt.) degree programs for the 2026-27 admission session, beginning November 12, 2026, Research Section, UoR, Jaipur.",
+      "url": "https://www.uniraj.ac.in/circular/notice/2584-29.10.2026.pdf",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.A. (HONS) PART-III EXAM.-2026 (Reval.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=cMCJls/WzNHM8A/iIrNVMEt0Skc0bGlzcWttRQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B. Com. Part-III - 2026 (Reval.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=FzskHsIacMVy0EZYJ1Bc0HBLUW1OTC82SG9uVA==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.A. PART-III EXAM.-2026 (Reval.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=wIuIOjpJZFuS1Z3sa+kueFFYczJiRU5WWXg4WQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.SC. (HONS) PART-III EXAM.-2026 (Reval.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=mpE7Cg7qqLq8YjURNCejG0ExRGRnK25adVVNSg==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.Sc. Part-III - 2026 (Reval.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=9SxOYeVdZZ6YnvEgVSzRNmNENU9kZmhDbG1BaQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "BA PART-III (Deaf & Dumb)-EXAM.-2026 (Reval.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=y3T/wsDYPDRCWcUXqkaOGzNUdFY5U09qdEJpcA==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.A. LL.B. (HONS) IV SEM (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=BO3l+YsXmpKfOkcBURlmzklwQ3phZUZtWHpjSQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.A. LL.B. (HONS) II SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=IXmog/8V8K1zrnBFBnyhe2llSWQwb09VdE9rYw==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.A. LL.B. (HONS) VI SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=7yiD2/Ex/Z17yBG1gYy/+G1jSGh1RWpWakhlWQ==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.A. LL.B. (HONS) VIII SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=F6344dksZFe57KMdQkXMN2VCM3dGV2NpbWpscA==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.A. LL.B. (HONS) X SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=Z4GcQIZdA1S1c5AdTwzDClZJNG9qRy9nVUpLcw==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "University of Rajasthan, Jaipur — official source",
+      "source_url": "https://result.uniraj.ac.in/index.php",
+      "category": "University Results / Notices",
+      "title": "B.A. LL.B. IV SEM. (FIVE YEAR) INTEGRATED COURSE EXAM. MAY-2026 (REVAL.)",
+      "url": "https://result.uniraj.ac.in/index.php?rid=4QvA3GEc8u0YgWAVMsvcezh5ZFhKdjExMWtRUw==",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "Uttar Pradesh Public Service Commission",
+      "source_url": "https://uppsc.up.nic.in/",
+      "category": "State / UT Government Jobs / Recruitment Notifications",
+      "title": "GENERAL NOTICE",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZfY/PVPnkJy",
+      "detected_at": "2026-12-25T09:14:43+00:00"
+    },
+    {
+      "source": "Uttar Pradesh Public Service Commission",
+      "source_url": "https://uppsc.up.nic.in/",
+      "category": "State / UT Government Jobs / Recruitment Notifications",
+      "title": "25 Jan 2027 GENERAL NOTICE",
+      "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdW/zsP+Unt/E",
+      "detected_at": "2026-12-25T09:14:43+00:00"
     }
   ],
   "source_health": [
@@ -24704,14 +24653,14 @@
       "url": "https://upsc.gov.in/whats-new",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Staff Selection Commission",
       "url": "https://ssc.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Haryana Staff Selection Commission — Advertisements / Recruitment Notices",
@@ -24724,7 +24673,7 @@
       "url": "https://hpsc.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "National Testing Agency",
@@ -24743,35 +24692,35 @@
       "url": "https://results.cbse.nic.in/",
       "status": "error",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "CBSE Main Website",
       "url": "https://www.cbse.gov.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "IBPS",
       "url": "https://www.ibps.in/",
       "status": "error",
       "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Railway Recruitment Board Chandigarh",
       "url": "https://www.rrbcdg.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Indian Railways",
       "url": "https://indianrailways.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "IGNOU",
@@ -24808,14 +24757,14 @@
       "url": "https://exams.nta.nic.in/nchm-jee/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Osmania University",
       "url": "https://osmania.ac.in/examination-results.php",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "University of Calicut Results",
@@ -24840,7 +24789,7 @@
       "url": "https://exams.keralauniversity.ac.in/Login/check8",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Shivaji University Results",
@@ -24853,7 +24802,7 @@
       "url": "https://results.cbse.nic.in/archive/",
       "status": "error",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "CISCE — ICSE Class X & ISC Class XII — official source",
@@ -24866,7 +24815,7 @@
       "url": "https://cisce.org/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Board of School Education Haryana (BSEH) — Recent News / Results / Admit Cards — official source",
@@ -24879,7 +24828,7 @@
       "url": "https://results.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Other State Boards — Official Results Gateway — official source",
@@ -24892,7 +24841,7 @@
       "url": "https://www.nta.ac.in/NoticeBoardArchive",
       "status": "error",
       "error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Maharshi Dayanand University (MDU), Rohtak — official source",
@@ -24905,7 +24854,7 @@
       "url": "https://kuk.ac.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Gurugram University — official source",
@@ -24917,14 +24866,14 @@
       "name": "Chaudhary Devi Lal University (CDLU), Sirsa — official source",
       "url": "https://cdlu.ac.in/",
       "status": "ok",
-      "new_links": 1
+      "new_links": 0
     },
     {
       "name": "Chaudhary Ranbir Singh University (CRSU), Jind — official source",
       "url": "https://crsu.ac.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Guru Jambheshwar University (GJUST), Hisar — official source",
@@ -24973,7 +24922,7 @@
       "url": "https://www.education.gov.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "NIOS — Secondary & Senior Secondary Results — official source",
@@ -24986,21 +24935,21 @@
       "url": "https://nios.ac.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "UPMSP — Class 10 & Class 12 Results — official source",
       "url": "https://upmsp.edu.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "RBSE — Secondary & Senior Secondary Results — official source",
       "url": "https://rajeduboard.rajasthan.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "PSEB — Matriculation & Senior Secondary — official source",
@@ -25024,8 +24973,8 @@
       "name": "MPBSE — Class 10 & Class 12 Results — official source",
       "url": "https://mpbse.nic.in/",
       "status": "error",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "error": "<urlopen error timed out>",
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Maharashtra State Board — SSC & HSC — official source",
@@ -25038,14 +24987,14 @@
       "url": "https://wbbse.wb.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "West Bengal Board Results — official source",
       "url": "https://wbchse.wb.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "University of Delhi — UG/PG Semester Results — official source",
@@ -25082,105 +25031,105 @@
       "url": "https://www.amu.ac.in/",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "National Testing / Technical Institute Results — official source",
       "url": "https://www.aicte-india.org/",
       "status": "error",
       "error": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Karnataka — SSLC & II PUC Results — official source",
       "url": "https://karresults.nic.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Karnataka — SSLC & II PUC Results — official source",
       "url": "https://kseab.karnataka.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Tamil Nadu — SSLC & Higher Secondary — official source",
       "url": "https://www.dge.tn.gov.in/results.html",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Tamil Nadu — SSLC & Higher Secondary — official source",
       "url": "https://www.dge.tn.gov.in/",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Kerala — SSLC Results — official source",
       "url": "https://pareekshabhavan.kerala.gov.in/index.php/sslc-results",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Kerala — SSLC Results — official source",
       "url": "https://sslcexam.kerala.gov.in/",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Kerala — HSE / VHSE Results — official source",
       "url": "https://result.kerala.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno -5] No address associated with hostname>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Kerala — HSE / VHSE Results — official source",
       "url": "https://dhsekerala.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Telangana — SSC Public & Advanced Supplementary — official source",
       "url": "https://bse.telangana.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Telangana — SSC Public & Advanced Supplementary — official source",
       "url": "https://bse.telangana.gov.in/SSC_links.aspx",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Andhra Pradesh — SSC Public Examination — official source",
       "url": "https://results.bse.ap.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Andhra Pradesh — SSC Public Examination — official source",
       "url": "https://bse.ap.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "GSEB — SSC & HSC Results — official source",
       "url": "https://result.gseb.org/",
       "status": "error",
       "error": "HTTP Error 500: Internal Server Error",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "GSEB — SSC & HSC Results — official source",
@@ -25193,35 +25142,35 @@
       "url": "https://cg.results.nic.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "CGBSE — Class 10 & Class 12 Results — official source",
       "url": "https://cgbse.nic.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Odisha Results — CHSE, BSE & University Results — official source",
       "url": "https://results.odisha.gov.in/",
       "status": "error",
       "error": "[Errno 104] Connection reset by peer",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Odisha Results — CHSE, BSE & University Results — official source",
       "url": "https://chseodisha.nic.in/results/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "HPBOSE — Matric & Plus Two Results — official source",
       "url": "https://hpbose.org/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "JAC — Class 10, Class 12 & Other Results — official source",
@@ -25234,28 +25183,28 @@
       "url": "https://gbshse.in/",
       "status": "error",
       "error": "<urlopen error [Errno -5] No address associated with hostname>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "ASSEB — HSLC & Higher Secondary Results — official source",
       "url": "https://site.sebaonline.org/",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "ASSEB — HSLC & Higher Secondary Results — official source",
       "url": "https://ahsec.assam.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "TBSE — Madhyamik & Higher Secondary Results — official source",
       "url": "https://tbse.tripura.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Meghalaya Board (MBOSE) — SSLC & HSSLC — official source",
@@ -25267,7 +25216,7 @@
       "name": "Mizoram Board (MBSE) — HSLC & HSSLC — official source",
       "url": "https://www.mbse.edu.in/",
       "status": "ok",
-      "new_links": 1
+      "new_links": 0
     },
     {
       "name": "COHSEM & BOSEM — Class 10 and Class 12 — official source",
@@ -25285,7 +25234,7 @@
       "name": "NBSE — HSLC & HSSLC Results — official source",
       "url": "https://nbsenl.edu.in/",
       "status": "ok",
-      "new_links": 1
+      "new_links": 0
     },
     {
       "name": "Education Department, Sikkim — Board Results — official source",
@@ -25303,21 +25252,21 @@
       "name": "University of Lucknow — Results — official source",
       "url": "https://www.lkouniv.ac.in/",
       "status": "ok",
-      "new_links": 1
+      "new_links": 0
     },
     {
       "name": "University of Lucknow — Odd Semester Result 2025-26 — official result portal",
       "url": "https://result.lkouniv.ac.in/Results/LU_OddResult2026",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "University of Lucknow — Even Semester Result 2025-26 — official result portal",
       "url": "https://result.lkouniv.ac.in/Results/EvenResult2026",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "University of Lucknow — Examination Notices & Results — official source",
@@ -25330,7 +25279,7 @@
       "url": "https://aktu.ac.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Dr. Ram Manohar Lohia Avadh University — official source",
@@ -25359,9 +25308,8 @@
     {
       "name": "University of Rajasthan, Jaipur — official source",
       "url": "https://www.uniraj.ac.in/",
-      "status": "error",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "status": "ok",
+      "new_links": 6
     },
     {
       "name": "University of Rajasthan, Jaipur — official source",
@@ -25374,14 +25322,14 @@
       "url": "https://www.rtu.ac.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Devi Ahilya Vishwavidyalaya (DAVV), Indore — official source",
       "url": "https://www.dauniv.ac.in/",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Rani Durgavati Vishwavidyalaya (RDVV), Jabalpur — official source",
@@ -25394,21 +25342,21 @@
       "url": "https://results.andhrauniversity.edu.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Andhra University — Examination Results — official source",
       "url": "https://www.andhrauniversity.edu.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Rayalaseema University, Kurnool — Results — official source",
       "url": "https://ruk.ac.in/results/",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "JNTU Hyderabad (JNTUH) — Results — official source",
@@ -25444,14 +25392,14 @@
       "name": "Visvesvaraya Technological University (VTU) — official source",
       "url": "https://vtu.ac.in/",
       "status": "ok",
-      "new_links": 4
+      "new_links": 0
     },
     {
       "name": "Osmania University — Examination Results — official source",
       "url": "https://www.osmania.ac.in/res07/20260802.jsp",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "University of Madras — UG/PG Results — official source",
@@ -25462,9 +25410,8 @@
     {
       "name": "University of Madras — UG/PG Results — official source",
       "url": "https://www.unom.ac.in/",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "status": "ok",
+      "new_links": 0
     },
     {
       "name": "University of Kerala — Examination Results — official source",
@@ -25507,21 +25454,21 @@
       "url": "https://www.apprenticeshipindia.gov.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "TCS Careers",
       "url": "https://www.tcs.com/careers",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Infosys Careers",
       "url": "https://www.infosys.com/careers/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Wipro Careers",
@@ -25534,7 +25481,7 @@
       "url": "https://www.hcltech.com/careers",
       "status": "error",
       "error": "The read operation timed out",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Reliance Careers",
@@ -25553,56 +25500,56 @@
       "url": "https://psc.ap.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Arunachal Pradesh Public Service Commission",
       "url": "https://appsc.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Assam Public Service Commission",
       "url": "https://apsc.nic.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Bihar Public Service Commission",
       "url": "https://bpsc.bih.nic.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Chhattisgarh Public Service Commission",
       "url": "https://psc.cg.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Goa Public Service Commission",
       "url": "https://gpsc.goa.gov.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Gujarat Public Service Commission",
       "url": "https://gpsc.gujarat.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno 101] Network is unreachable>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Himachal Pradesh Public Service Commission",
       "url": "https://hppsc.hp.gov.in/",
       "status": "error",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "error": "<urlopen error timed out>",
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Jharkhand Public Service Commission",
@@ -25614,8 +25561,8 @@
       "name": "Karnataka Public Service Commission",
       "url": "https://kpsc.kar.nic.in/",
       "status": "error",
-      "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1148)>",
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Kerala Public Service Commission",
@@ -25628,7 +25575,7 @@
       "url": "https://mppsc.mp.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Maharashtra Public Service Commission",
@@ -25647,20 +25594,21 @@
       "url": "https://mpsc.nic.in/",
       "status": "error",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Mizoram Public Service Commission",
       "url": "https://mpsc.mizoram.gov.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Nagaland Public Service Commission",
       "url": "https://npsc.nagaland.gov.in/",
-      "status": "ok",
-      "new_links": 0
+      "status": "error",
+      "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>",
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Odisha Public Service Commission",
@@ -25673,42 +25621,42 @@
       "url": "https://ppsc.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Rajasthan Public Service Commission",
       "url": "https://rpsc.rajasthan.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno 101] Network is unreachable>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Sikkim Public Service Commission",
       "url": "https://spsc.sikkim.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Tamil Nadu Public Service Commission",
       "url": "https://www.tnpsc.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Telangana Public Service Commission",
       "url": "https://www.tgpsc.gov.in/",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Tripura Public Service Commission",
       "url": "https://tpsc.tripura.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Uttar Pradesh Public Service Commission",
@@ -25721,21 +25669,21 @@
       "url": "https://psc.uk.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "West Bengal Public Service Commission",
       "url": "https://psc.wb.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Jammu and Kashmir Public Service Commission",
       "url": "https://jkpsc.nic.in/",
       "status": "error",
       "error": "<urlopen error [Errno 101] Network is unreachable>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Delhi Subordinate Services Selection Board",
@@ -25748,7 +25696,7 @@
       "url": "https://chdrectt.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Puducherry Government Recruitment",
@@ -25761,14 +25709,14 @@
       "url": "https://ladakh.nic.in/",
       "status": "error",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Andaman and Nicobar Administration Recruitment",
       "url": "https://andaman.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Lakshadweep Administration Recruitment",
@@ -25780,7 +25728,7 @@
       "name": "Dadra and Nagar Haveli and Daman and Diu Administration Recruitment",
       "url": "https://ddd.gov.in/",
       "status": "ok",
-      "new_links": 1
+      "new_links": 0
     },
     {
       "name": "Employment News — Government of India",
@@ -25793,7 +25741,7 @@
       "url": "https://nats.education.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "SBI Careers",
@@ -25804,8 +25752,9 @@
     {
       "name": "India Post — Recruitment",
       "url": "https://indiapost.gov.in/",
-      "status": "ok",
-      "new_links": 0
+      "status": "error",
+      "error": "The read operation timed out",
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "AIIMS Exams / Recruitment",
@@ -25818,14 +25767,14 @@
       "url": "https://www.esic.gov.in/recruitments",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Haryana Police — Official Portal",
       "url": "https://haryanapolice.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Haryana School Education Department",
@@ -25837,7 +25786,7 @@
       "name": "Haryana Health Department",
       "url": "https://haryanahealth.gov.in/",
       "status": "ok",
-      "new_links": 1
+      "new_links": 0
     },
     {
       "name": "Haryana Power Utilities",
@@ -25850,7 +25799,7 @@
       "url": "https://phedharyana.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno 111] Connection refused>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Haryana Forest Department",
@@ -25863,28 +25812,28 @@
       "url": "https://delhipolice.gov.in/",
       "status": "error",
       "error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Indian Army Recruitment",
       "url": "https://joinindianarmy.nic.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Indian Navy Recruitment",
       "url": "https://www.joinindiannavy.gov.in/",
       "status": "error",
       "error": "<urlopen error timed out>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     },
     {
       "name": "Indian Air Force Recruitment",
       "url": "https://agnipathvayu.cdac.in/",
       "status": "error",
       "error": "<urlopen error [Errno -2] Name or service not known>",
-      "checked_at": "2026-12-24T15:49:03+00:00"
+      "checked_at": "2026-12-25T09:14:43+00:00"
     }
   ]
 }
